@@ -1,0 +1,72 @@
+name: Release
+
+# Every commit to data/, scripts/ or module/ that lands on main builds the
+# packs and publishes a release that Foundry's "Install Module" page can use:
+#   manifest: https://github.com/<repo>/releases/latest/download/module.json
+# The version is <major>.<minor> from module/module.json plus the workflow run
+# number as the patch (0.1.0 in the file -> 0.1.7 on the 7th run), so each
+# release gets a unique tag. Bump major/minor by editing module.json.
+
+on:
+  push:
+    branches: [main]
+    # Only content, build, or module changes make a release.
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "module/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/package-lock.json
+
+      - name: Set release version
+        id: version
+        run: |
+          node -e '
+            const fs = require("fs");
+            const file = "module/module.json";
+            const m = JSON.parse(fs.readFileSync(file, "utf8"));
+            const [major, minor] = m.version.split(".");
+            const version = `${major}.${minor}.${process.env.GITHUB_RUN_NUMBER}`;
+            const repo = process.env.GITHUB_REPOSITORY;
+            const base = `https://github.com/${repo}/releases`;
+            m.version = version;
+            m.manifest = `${base}/latest/download/module.json`;
+            m.download = `${base}/download/v${version}/module.zip`;
+            fs.writeFileSync(file, JSON.stringify(m, null, 2) + "\n");
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `version=${version}\n`);
+          '
+
+      - name: Install dependencies
+        run: npm ci
+        working-directory: scripts
+
+      - name: Build and package
+        run: npm run package
+        working-directory: scripts
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${{ steps.version.outputs.version }}" \
+            dist/module.zip dist/module.json \
+            --target "$GITHUB_SHA" \
+            --title "v${{ steps.version.outputs.version }}" \
+            --generate-notes
