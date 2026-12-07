@@ -5,19 +5,22 @@
   "type": "Spell",
   "img": "icons/svg/daze.svg",
   "system": {
-    "description": "<p>You fling a dark rune of necrotic energy at a target in range.</p><p>The target takes 1d4 damage.</p><p>This damage increases to 2d4 when you reach 5th level.</p><p>Undead creatures are unharmed by this spell.</p><p>Priest Law Priests who worship a lawful deity can choose from the below spells in addition to standard priest spells.</p>",
+    "description": "<p>You fling a dark rune of necrotic energy at a target in range.</p><p>The target takes 1d4 damage.</p><p>This damage increases to 2d4 when you reach 5th level.</p><p>Undead creatures are unharmed by this spell.</p>",
     "tier": 1,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "far"
+    "range": "far",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "5ajNcqAk0snCi7Gx",
   "sort": 0,
   "ownership": {
     "default": 0

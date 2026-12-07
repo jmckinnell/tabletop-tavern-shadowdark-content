@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>Elves raised you to know art, beauty, and magic</p>"
+    "description": "<p>Elves raised you to know art, beauty, and magic</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "erczCFSI5OCJHnP0",
   "sort": 0,
   "ownership": {
     "default": 0

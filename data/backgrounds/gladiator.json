@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You survived the arena and have a few local fans</p>"
+    "description": "<p>You survived the arena and have a few local fans</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "3yttp5CUFOlqRAR2",
   "sort": 0,
   "ownership": {
     "default": 0

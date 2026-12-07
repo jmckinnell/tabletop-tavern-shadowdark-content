@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You were a wizard apprentice at Gedgarrin</p>"
+    "description": "<p>You were a wizard apprentice at Gedgarrin</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "kZrToiEYD9UlvDKV",
   "sort": 0,
   "ownership": {
     "default": 0

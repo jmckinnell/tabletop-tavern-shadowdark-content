@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You can easily spot the bog&#x27;s hidden dangers</p>"
+    "description": "<p>You can easily spot the bog&#x27;s hidden dangers</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "IENxU77CDl9UceLj",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -8,16 +8,19 @@
     "description": "<p>You throw the divining bones or peer into the blackness between the stars, seeking a portent.</p><p>You can ask the GM one yes or no question. The GM truthfully answers &quot;yes&quot; or &quot;no.&quot; If you cast this spell more than once in 24 hours, treat a failed spellcasting check for it as a critical failure instead.</p>",
     "tier": 3,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "7JY43s6P7Uk8JZPo",
   "sort": 0,
   "ownership": {
     "default": 0

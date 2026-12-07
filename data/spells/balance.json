@@ -8,16 +8,19 @@
     "description": "<p>One creature you touch of LV 10 or less becomes partially or fully petrified in the exact manner of your choosing (for instance, one limb, both eyes, whole body).</p><p>You also become petrified in the exact same way.</p>",
     "tier": 5,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "1Udd3g6yvojOeE39",
   "sort": 0,
   "ownership": {
     "default": 0

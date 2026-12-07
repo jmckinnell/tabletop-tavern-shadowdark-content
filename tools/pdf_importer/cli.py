@@ -21,6 +21,7 @@ from .extract import (extract_ancestry_text, extract_class_text,
                       extract_text)
 from .parsers import ancestries, backgrounds, classes, gods, gear, monsters, prose, spells
 from .dedupe import differences
+from .ids import module_id
 from .system_index import SystemIndex
 from .textutil import slugify
 
@@ -66,6 +67,8 @@ def main(argv=None):
                          "system already ships (same type and name, same stats) are "
                          "skipped; same-name entries with different stats are written "
                          "with a warning.")
+    ap.add_argument("--overwrite", action="store_true",
+                    help="Replace files that already exist (their IDs are kept)")
     ap.add_argument("--dry-run", action="store_true",
                     help="Parse and report, but write no JSON files")
     args = ap.parse_args(argv)
@@ -99,10 +102,59 @@ def main(argv=None):
     out_dir.mkdir(parents=True, exist_ok=True)
 
     index = SystemIndex(args.system_packs) if args.system_packs else None
+    if args.type == "spells":
+        # Spells link to their classes by UUID: the system's class if it has
+        # one (needs --system-packs), otherwise the module's own.
+        resolver = index or SystemIndex(None)
+        resolver.add_module_classes(REPO_ROOT / "data" / "classes", module_id())
+        for entry in entries:
+            uuids = [resolver.class_uuid(c) for c in entry.get("classes", [])]
+            missing = [c for c, u in zip(entry.get("classes", []), uuids) if not u]
+            if missing:
+                warnings.append(f"{entry['name']}: no class document for {missing}; "
+                                "left as plain names")
+            else:
+                entry["class_uuids"] = uuids
     if args.type in ("weapons", "armor"):
         for entry in entries:
             gear.apply_properties(entry, index, args.type.rstrip("s"))
     written = []
+
+    seen_folders = set()
+
+    def emit(doc, directory, name=None):
+        """Write one document; returns False if it was skipped."""
+        directory.mkdir(parents=True, exist_ok=True)
+        path = directory / f"{name or slugify(doc['name'])}.json"
+        if path.exists():
+            if not args.overwrite:
+                warnings.append(f"{doc['name']}: {path.name} already exists - skipped "
+                                "(delete the file first, or pass --overwrite)")
+                return False
+            # Keep the existing ID so anything stored against it stays valid.
+            old = json.loads(path.read_text(encoding="utf-8"))
+            prefix = doc["_key"].rsplit("!", 1)[0]
+            doc["_id"], doc["_key"] = old["_id"], f"{prefix}!{old['_id']}"
+        if not args.dry_run:
+            path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n",
+                            encoding="utf-8")
+        written.append(f"{directory.name}/{path.name}" if directory != out_dir else path.name)
+        return True
+
+    def ensure_folder(folder, directory, spell=None):
+        """Write a folder document once. Folder files start with '_' so they
+        sort first and can't collide with a document's file name."""
+        if folder["_id"] in seen_folders:
+            return
+        seen_folders.add(folder["_id"])
+        if spell:  # spell folders: class, then "<class>-tier-N"
+            parts = [spell["classes"][0]] + (["tier", str(spell["tier"])]
+                                             if folder["folder"] else [])
+            name = "_folder-" + slugify(" ".join(parts))
+        else:
+            name = "_folder-" + slugify(folder["name"])
+        emit(folder, directory, name=name)
+
     for entry in entries:
         doc = build(entry)
         if index:
@@ -114,15 +166,17 @@ def main(argv=None):
                     continue
                 warnings.append(f"{doc['name']}: also in the system but differs "
                                 f"({'; '.join(diffs)}) - written")
-        path = out_dir / f"{slugify(doc['name'])}.json"
-        if path.exists():
-            warnings.append(f"{doc['name']}: {path.name} already exists - skipped "
-                            "(delete the file first to re-import)")
+        if not emit(doc, out_dir):
             continue
-        if not args.dry_run:
-            path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n",
-                            encoding="utf-8")
-        written.append(path.name)
+        for folder in schema.folder_docs_for(args.type, entry):
+            ensure_folder(folder, out_dir, entry if args.type == "spells" else None)
+        if args.type == "patrons":
+            table = schema.boon_table_doc(entry)
+            if table:
+                tables_dir = REPO_ROOT / "data" / "rollable-tables"
+                for folder in schema.boon_table_folder_docs():
+                    ensure_folder(folder, tables_dir)
+                emit(table, tables_dir)
 
     verb = "would write" if args.dry_run else "wrote"
     print(f"{len(entries)} entrie(s) parsed; {verb} {len(written)} file(s) to {out_dir}")

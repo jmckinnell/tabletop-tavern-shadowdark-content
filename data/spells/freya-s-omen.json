@@ -8,16 +8,19 @@
     "description": "<p>Duration: 1d6 rounds.</p><p>For the spell&#x27;s duration, you do not lose the ability to cast a spell if you fail its spellcasting check.</p><p>If you critically fail a spellcasting check, you may reroll your check once. You must use the new result.</p>",
     "tier": 4,
     "class": [
-      "seer"
+      "Compendium.shadowdark.classes.Item.xdjod5gPhNPIkLth"
     ],
     "duration": {
       "type": "rounds",
       "value": -1
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "VdhIVZ5VZ2AHymKs",
   "sort": 0,
   "ownership": {
     "default": 0

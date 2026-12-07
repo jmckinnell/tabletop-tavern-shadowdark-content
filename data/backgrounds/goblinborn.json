@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>A tribe of goblins reared you as one of their own</p>"
+    "description": "<p>A tribe of goblins reared you as one of their own</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "uUBU0YTeNU8tWcG5",
   "sort": 0,
   "ownership": {
     "default": 0

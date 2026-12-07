@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You&#x27;ve seen a lost city deep within the jungle</p>"
+    "description": "<p>You&#x27;ve seen a lost city deep within the jungle</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "aIu0N95PLSMDVUq6",
   "sort": 0,
   "ownership": {
     "default": 0

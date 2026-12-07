@@ -1,0 +1,93 @@
+{
+  "_id": "bwL0oPVYVqQH4YQx",
+  "_key": "!tables!bwL0oPVYVqQH4YQx",
+  "name": "Patron Boons: Oatali",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 duplicate = +1 use per day, 8-9 = reroll if all taken",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "1x6ndqCOmnpH5foG",
+      "_key": "!tables.results!bwL0oPVYVqQH4YQx.1x6ndqCOmnpH5foG",
+      "type": "text",
+      "name": "",
+      "description": "1/day, turn into a couatl for 5 rounds",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "um7bRkAVwLpCaOYG",
+      "_key": "!tables.results!bwL0oPVYVqQH4YQx.um7bRkAVwLpCaOYG",
+      "type": "text",
+      "name": "",
+      "description": "Gain +2 to one stat or the ability to walk on water",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "xMXdYYhd4lBO4sv9",
+      "_key": "!tables.results!bwL0oPVYVqQH4YQx.xMXdYYhd4lBO4sv9",
+      "type": "text",
+      "name": "",
+      "description": "You are immune to: 1. fire, 2. poison, or 3. electricity",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "XRik1PU7nZGly1AK",
+      "_key": "!tables.results!bwL0oPVYVqQH4YQx.XRik1PU7nZGly1AK",
+      "type": "text",
+      "name": "",
+      "description": "You sprout multi-hued, iridescent scales and gain +1 AC",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "EwemFfMni1e8tZwE",
+      "_key": "!tables.results!bwL0oPVYVqQH4YQx.EwemFfMni1e8tZwE",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "hsidolx9WpShubWl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -8,16 +8,19 @@
     "description": "<p>You merge slightly with the ethereal plane, freeing yourself from physical hindrances.</p><p>You may ignore any effect that would impact your movement for the spell&#x27;s duration.</p>",
     "tier": 2,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "z1TEDQOq23VxF4gS",
   "sort": 0,
   "ownership": {
     "default": 0

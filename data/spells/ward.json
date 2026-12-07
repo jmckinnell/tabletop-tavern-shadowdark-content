@@ -5,19 +5,22 @@
   "type": "Spell",
   "img": "icons/svg/daze.svg",
   "system": {
-    "description": "<p>You ward yourself with a magical charm against ambush.</p><p>For the spell&#x27;s duration, you can&#x27;t be surprised (you roll initiative during surprise rounds and are treated as aware of all enemies).</p><p>Sorc Chaotic wizards can choose from the below spells in addition to standard wizard spells.</p>",
+    "description": "<p>You ward yourself with a magical charm against ambush.</p><p>For the spell&#x27;s duration, you can&#x27;t be surprised (you roll initiative during surprise rounds and are treated as aware of all enemies).</p>",
     "tier": 1,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",
       "value": 10
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "ehiKyCCV5mq0og5D",
   "sort": 0,
   "ownership": {
     "default": 0

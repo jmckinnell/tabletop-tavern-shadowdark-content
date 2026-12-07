@@ -8,16 +8,19 @@
     "description": "<p>You transform a willing creature you touch of LV 10 or less into an undead creature of equal level or less for the spell&#x27;s duration.</p><p>Any gear the target carries melds into its new form. It can&#x27;t cast spells while under the effects of this one.</p><p>In place of the above effect, you can permanently restore a shape-changed creature back to its original form.</p>",
     "tier": 4,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "rounds",
       "value": 10
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "G927KesrKOLDPZNa",
   "sort": 0,
   "ownership": {
     "default": 0

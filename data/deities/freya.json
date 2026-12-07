@@ -5,10 +5,14 @@
   "type": "Patron",
   "img": "icons/svg/eye.svg",
   "system": {
-    "description": "<p>The neutral Old God of love and hatred. The Queen of Shield Maidens whose valkyries carry worthy souls who died in battle to the Great Feast in Valhalla.</p><p>The First Seer who places her omens in bones, blood, and entrails. Freya inspires the poets with creative passion and then torments them with its lack.</p><h3>Freya Boons</h3><table><tr><th>2d6</th><th>Effect (2 duplicate = reroll)</th></tr><tr><td>2</td><td>When you use a luck token, add +1d4 to the roll</td></tr><tr><td>3-7</td><td>Gain +1 to melee or ranged attacks and damage</td></tr><tr><td>8-9</td><td>+2 to Charisma or Wisdom stat or +1 to spellcasting checks</td></tr><tr><td>10-11</td><td>Learn a seer spell, tier = half your level. Cast it with WIS</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Allow poetry and song to surge from you in a crucial moment.</p><p>2. Uncover a great prophecy and witness it come to pass.</p><p>3. Shatter or mend the heart of a worthy individual.</p><h3>In the Reaches</h3><p>Freya is the mother of the nords; she hands each of their souls over at birth and decides if they are worthy of Valhalla when they die. While worshippers of Odin and Loki are often at odds, all nords give deference to Freya and the omens she imparts.</p>"
+    "description": "<p>The neutral Old God of love and hatred. The Queen of Shield Maidens whose valkyries carry worthy souls who died in battle to the Great Feast in Valhalla.</p><p>The First Seer who places her omens in bones, blood, and entrails. Freya inspires the poets with creative passion and then torments them with its lack.</p><h3>Demands</h3><p>1. Allow poetry and song to surge from you in a crucial moment.</p><p>2. Uncover a great prophecy and witness it come to pass.</p><p>3. Shatter or mend the heart of a worthy individual.</p><h3>In the Reaches</h3><p>Freya is the mother of the nords; she hands each of their souls over at birth and decides if they are worthy of Valhalla when they die. While worshippers of Odin and Loki are often at odds, all nords give deference to Freya and the omens she imparts.</p>",
+    "boonTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.ytYov1x8zNlGCnIO",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "OOHaH0o3KMKyIIGM",
   "sort": 0,
   "ownership": {
     "default": 0

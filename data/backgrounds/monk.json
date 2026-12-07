@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You were a student in the Monastery of Yag-Kesh</p>"
+    "description": "<p>You were a student in the Monastery of Yag-Kesh</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "uUBU0YTeNU8tWcG5",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -8,16 +8,19 @@
     "description": "<p>You draw an arcane symbol on an object that imparts one of the following magical effects:</p><p>• Bind. A reader of LV 6 or less is paralyzed for 1 hour.</p><p>• Harm. The reader takes 3d6 damage.</p><p>• Message. The reader hears a brief mental message.</p><p>• Teleportation Sigil. Treat the object as a teleportation sigil per the teleport spell.</p><p>The glyph disappears once activated.</p>",
     "tier": 4,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "days",
       "value": 7
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "f8cCZpC3LHaI4e05",
   "sort": 0,
   "ownership": {
     "default": 0

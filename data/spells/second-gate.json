@@ -8,16 +8,19 @@
     "description": "<p>You render one creature in range mute for the spell&#x27;s duration. It cannot speak and has DISADV on spellcasting checks.</p><p>In place of the above effect, you can restore the lost speech and/ or thought of one creature in range for the spell&#x27;s duration.</p>",
     "tier": 2,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "focus",
       "value": -1
     },
-    "range": "near"
+    "range": "near",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "hLt8DmA1N7i16H2b",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -8,16 +8,19 @@
     "description": "<p>You connect your mind with the earth&#x27;s vast fungi network.</p><p>Ask the GM one question of up to 15 words. The GM answers truthfully using up to 15 words.</p><p>If you cast this spell more than once in 24 hours, treat a failed spellcasting check for it as a critical failure instead.</p>",
     "tier": 4,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "f8cCZpC3LHaI4e05",
   "sort": 0,
   "ownership": {
     "default": 0

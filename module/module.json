@@ -30,69 +30,102 @@
       }
     ]
   },
+  "flags": {
+    "shadowdark": {
+      "sources": {
+        "shadowdark-custom-content": "Shadowdark Custom Content"
+      }
+    }
+  },
   "packs": [
     {
       "name": "classes",
-      "label": "SDCC Classes",
+      "label": "Classes",
       "path": "packs/classes",
       "type": "Item",
       "system": "shadowdark"
     },
     {
       "name": "ancestries",
-      "label": "SDCC Ancestries",
+      "label": "Ancestries",
       "path": "packs/ancestries",
       "type": "Item",
       "system": "shadowdark"
     },
     {
       "name": "backgrounds",
-      "label": "SDCC Backgrounds",
+      "label": "Backgrounds",
       "path": "packs/backgrounds",
       "type": "Item",
       "system": "shadowdark"
     },
     {
       "name": "spells",
-      "label": "SDCC Spells",
+      "label": "Spells",
       "path": "packs/spells",
       "type": "Item",
       "system": "shadowdark"
     },
     {
       "name": "monsters",
-      "label": "SDCC Monsters",
+      "label": "Monsters",
       "path": "packs/monsters",
       "type": "Actor",
       "system": "shadowdark"
     },
     {
       "name": "gear",
-      "label": "SDCC Gear",
+      "label": "Gear",
       "path": "packs/gear",
       "type": "Item",
       "system": "shadowdark"
     },
     {
       "name": "magic-items",
-      "label": "SDCC Magic Items",
+      "label": "Magic Items",
       "path": "packs/magic-items",
       "type": "Item",
       "system": "shadowdark"
     },
     {
       "name": "properties",
-      "label": "SDCC Properties",
+      "label": "Properties",
       "path": "packs/properties",
       "type": "Item",
       "system": "shadowdark"
     },
     {
       "name": "deities",
-      "label": "SDCC Gods & Patrons",
+      "label": "Gods & Patrons",
       "path": "packs/deities",
       "type": "Item",
       "system": "shadowdark"
+    },
+    {
+      "name": "rollable-tables",
+      "label": "Rollable Tables",
+      "path": "packs/rollable-tables",
+      "type": "RollTable",
+      "system": "shadowdark"
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Shadowdark Custom Content",
+      "sorting": "m",
+      "color": "#3b2f4a",
+      "packs": [
+        "classes",
+        "ancestries",
+        "backgrounds",
+        "spells",
+        "monsters",
+        "gear",
+        "magic-items",
+        "properties",
+        "deities",
+        "rollable-tables"
+      ]
     }
   ]
 }

@@ -8,16 +8,19 @@
     "description": "<p>You enter a supernatural rage.</p><p>For the spell&#x27;s duration, you have ADV on melee attacks, and your attacks deal +1d8 damage.</p><p>You must make a melee attack against the creature nearest to you on your turn, even if it&#x27;s an ally. If you cannot, the spell ends.</p><p>If your deity is Ramlaat, cast this spell with ADV.</p>",
     "tier": 3,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "ie8cTnPRwlewZT9r",
   "sort": 0,
   "ownership": {
     "default": 0

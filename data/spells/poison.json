@@ -8,16 +8,19 @@
     "description": "<p>One worn or carried object you touch becomes toxic for the spell&#x27;s duration. Any creature in contact with the object at the start of its turn takes 1d6 damage.</p>",
     "tier": 2,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "it6mcT5WhFbAIGgV",
   "sort": 0,
   "ownership": {
     "default": 0

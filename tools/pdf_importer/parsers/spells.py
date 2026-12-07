@@ -75,6 +75,30 @@ def _starts_spell(lines, i):
     return j > i and j < len(lines) and bool(_TIER.match(lines[j]))
 
 
+_CHOOSE = re.compile(r"can choose", re.IGNORECASE)
+_TERMINAL = (".", "!", "?", ":", ")")
+
+
+def _strip_section_intro(body):
+    """Drop a class-section intro from the end of a spell's body.
+
+    Each section ends with its own heading and blurb ("Priest" / "Law" /
+    "Priests who worship a lawful deity can choose from the below spells...")
+    before the TIER index, and it would otherwise be glued onto the last
+    spell of the previous section.
+    """
+    k = next((i for i in range(len(body) - 1, max(len(body) - 10, -1), -1)
+              if _CHOOSE.search(body[i])), None)
+    if k is None:
+        return body
+    start = k
+    while start > 0 and not body[start - 1].endswith(_TERMINAL) and k - start < 4:
+        start -= 1
+    while start > 0 and len(body[start - 1]) <= 12 and not body[start - 1].endswith(_TERMINAL):
+        start -= 1
+    return body[:start]
+
+
 def parse(text):
     """Returns (entries, warnings)."""
     entries = []
@@ -111,6 +135,8 @@ def parse(text):
     while i < len(lines):
         line = lines[i]
         if _INDEX.match(line):
+            if current is not None:
+                body[:] = _strip_section_intro(body)
             flush()
             in_index = True
             i += 1

@@ -8,16 +8,19 @@
     "description": "<p>Duration: 1d6 rounds.</p><p>For the spell&#x27;s duration, add your level as an additional bonus to your Wisdom checks and spellcasting checks.</p>",
     "tier": 4,
     "class": [
-      "seer"
+      "Compendium.shadowdark.classes.Item.xdjod5gPhNPIkLth"
     ],
     "duration": {
       "type": "rounds",
       "value": -1
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "VdhIVZ5VZ2AHymKs",
   "sort": 0,
   "ownership": {
     "default": 0

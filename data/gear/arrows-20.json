@@ -17,10 +17,13 @@
       "free_carry": 0
     },
     "quantity": 1,
-    "treasure": false
+    "treasure": false,
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "xbbNfpDvvjFR9dtE",
   "sort": 0,
   "ownership": {
     "default": 0

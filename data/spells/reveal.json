@@ -8,16 +8,19 @@
     "description": "<p>End all invisibility effects out to a near distance from you.</p><p>You also become aware of the location of any hiding creatures within range.</p>",
     "tier": 1,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "near"
+    "range": "near",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "ehiKyCCV5mq0og5D",
   "sort": 0,
   "ownership": {
     "default": 0

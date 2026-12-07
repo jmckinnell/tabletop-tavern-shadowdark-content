@@ -5,10 +5,14 @@
   "type": "Patron",
   "img": "icons/svg/eye.svg",
   "system": {
-    "description": "<p>A demon of the outer darkness who dwells within a massive labyrinth below a temple in the desert. Here, Molek&#x27;s priestesses conduct the same inscrutable rituals they have practiced for centuries, and the demon lies quiescent. Yet his cult dwindles, and his sleep grows long. Soon, his eye will open once again.</p><h3>Molek Boons</h3><table><tr><th>2d6</th><th>Effect (10-11 = reroll if all taken)</th></tr><tr><td>2</td><td>Choose one stat to increase to 18 or gain 2d4 HP</td></tr><tr><td>3-7</td><td>+2 to Strength or Intelligence stat or +1 to melee attacks</td></tr><tr><td>8-9</td><td>Learn a sorcerer spell, tier = half your level. Cast it with INT</td></tr><tr><td>10-11</td><td>You become immune to: 1. fire, 2. drowning, or 3. poison</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Leave a human sacrifice in the central chamber of my labyrinth.</p><p>2. Restore fear of Molek&#x27;s name. Make kings cower to hear it.</p><p>3. Bring great wealth to my temple. Overflow its coffers.</p><h3>In the Reaches</h3><p>Molek&#x27;s priestesses once wielded immense power, but their influence waned over the centuries as the light of civilization drove back the primordial darkness of old. Still, ancient people of the desert fear the memory of Molek&#x27;s wrath.</p>"
+    "description": "<p>A demon of the outer darkness who dwells within a massive labyrinth below a temple in the desert. Here, Molek&#x27;s priestesses conduct the same inscrutable rituals they have practiced for centuries, and the demon lies quiescent. Yet his cult dwindles, and his sleep grows long. Soon, his eye will open once again.</p><h3>Demands</h3><p>1. Leave a human sacrifice in the central chamber of my labyrinth.</p><p>2. Restore fear of Molek&#x27;s name. Make kings cower to hear it.</p><p>3. Bring great wealth to my temple. Overflow its coffers.</p><h3>In the Reaches</h3><p>Molek&#x27;s priestesses once wielded immense power, but their influence waned over the centuries as the light of civilization drove back the primordial darkness of old. Still, ancient people of the desert fear the memory of Molek&#x27;s wrath.</p>",
+    "boonTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.UEABp0xfWTJSXQPS",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "OOHaH0o3KMKyIIGM",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -8,16 +8,19 @@
     "description": "<p>You magically change your physical form, gaining one feature that modifies your existing anatomy.</p><p>For example, you can grow functional gills on your neck or bear claws on your fingers. This spell can’t grow wings or limbs.</p>",
     "tier": 2,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "it6mcT5WhFbAIGgV",
   "sort": 0,
   "ownership": {
     "default": 0

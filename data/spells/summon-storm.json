@@ -8,16 +8,19 @@
     "description": "<p>You summon a violent storm that affects an area around you out to one mile for the duration.</p><p>The storm brings darkened skies, severe wind, and driving rain.</p><p>For the duration of the spell, you can cast control water (Shadowdark RPG pg. 57), even if you do not know the spell.</p><p>For the duration of the spell, you can cast lightning bolt (Shadowdark RPG pg. 64), even if you do not know the spell.</p>",
     "tier": 4,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",
       "value": 10
     },
-    "range": "1 mile"
+    "range": "1 mile",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "f8cCZpC3LHaI4e05",
   "sort": 0,
   "ownership": {
     "default": 0

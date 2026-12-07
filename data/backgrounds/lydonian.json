@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You grew up in Lydonia and have contacts there</p>"
+    "description": "<p>You grew up in Lydonia and have contacts there</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "erczCFSI5OCJHnP0",
   "sort": 0,
   "ownership": {
     "default": 0

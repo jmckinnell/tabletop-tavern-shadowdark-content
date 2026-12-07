@@ -8,16 +8,19 @@
     "description": "<p>You magically beguile one humanoid of level 2 or less within near range.</p><p>The target is overcome with a compulsion to commit harmful mischief for the spell&#x27;s duration.</p><p>Each round, it tries to commit a sneaky, cruel act that would hinder or inconvenience its nearest ally.</p><p>The spell ends if you or your allies do anything to hurt the target that it notices.</p>",
     "tier": 1,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "near"
+    "range": "near",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "ehiKyCCV5mq0og5D",
   "sort": 0,
   "ownership": {
     "default": 0

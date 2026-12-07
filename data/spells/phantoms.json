@@ -8,16 +8,19 @@
     "description": "<p>You conjure a terrifying illusion that appears in the mind of one target of LV 3 or less in range.</p><p>The target must immediately make a morale check.</p>",
     "tier": 2,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "near"
+    "range": "near",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "z1TEDQOq23VxF4gS",
   "sort": 0,
   "ownership": {
     "default": 0

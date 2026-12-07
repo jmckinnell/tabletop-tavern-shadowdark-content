@@ -8,16 +8,19 @@
     "description": "<p>A creature you touch becomes fragile. It takes double damage for the spell&#x27;s duration.</p>",
     "tier": 4,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "focus",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "NXFttwjyESoZHiTS",
   "sort": 0,
   "ownership": {
     "default": 0

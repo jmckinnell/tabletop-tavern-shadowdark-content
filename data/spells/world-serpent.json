@@ -8,16 +8,19 @@
     "description": "<p>The torturous venom of the World Serpent drips from the weapons of a creature you touch.</p><p>The target deals x2 damage with each attack (x4 on a critical hit) for the spell&#x27;s duration.</p>",
     "tier": 5,
     "class": [
-      "seer"
+      "Compendium.shadowdark.classes.Item.xdjod5gPhNPIkLth"
     ],
     "duration": {
       "type": "focus",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "3TlgMD7uvkaDUMDM",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You wandered into town as a ragged, lost child</p>"
+    "description": "<p>You wandered into town as a ragged, lost child</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "erczCFSI5OCJHnP0",
   "sort": 0,
   "ownership": {
     "default": 0

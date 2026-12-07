@@ -8,16 +8,19 @@
     "description": "<p>Duration: 1d8 days.</p><p>Two creatures you can see within near of you become enchanted with each other for 1d8 days.</p><p>Each time one of the affected creatures takes damage, it may make a DC 15 Charisma check.</p><p>On a success, the spell ends.</p>",
     "tier": 3,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "days",
       "value": -1
     },
-    "range": "near"
+    "range": "near",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "7JY43s6P7Uk8JZPo",
   "sort": 0,
   "ownership": {
     "default": 0

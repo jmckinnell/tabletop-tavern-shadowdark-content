@@ -8,16 +8,19 @@
     "description": "<p>One creature of LV 7 or less you can see in range turns on its allies, regarding them as hostile enemies for the spell&#x27;s duration.</p>",
     "tier": 3,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "focus",
       "value": -1
     },
-    "range": "near"
+    "range": "near",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "1jZVYQqzBxK2sCA4",
   "sort": 0,
   "ownership": {
     "default": 0
