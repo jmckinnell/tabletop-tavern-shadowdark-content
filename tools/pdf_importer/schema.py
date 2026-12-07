@@ -450,6 +450,11 @@ def class_extras(entry):
     # Class features -> Talents (talentClass "class"); active ones also Abilities.
     for f in entry.get("features", []):
         f = {**f, "text": link_tables(f["text"])}
+        weapon = entry.get("weapon_links", {}).get(f["name"].lower())
+        if weapon:  # "See its details below." -> link to the weapon itself
+            f["text"] = [re.sub(r"See its details below\.?",
+                                f"See @UUID[{weapon}]{{{f['name']}}}.", p)
+                         for p in f["text"]]
         out["talents"].append(_talent_doc(name, "class", f["name"], f["text"],
                                           "class", "Class", name))
         if f.get("active"):
