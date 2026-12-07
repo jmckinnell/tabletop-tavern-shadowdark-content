@@ -127,6 +127,20 @@ def main(argv=None):
         written.append(f"{directory.name}/{path.name}" if directory != out_dir else path.name)
         return True
 
+    def ensure_folder(folder, directory, spell=None):
+        """Write a folder document once. Folder files start with '_' so they
+        sort first and can't collide with a document's file name."""
+        if folder["_id"] in seen_folders:
+            return
+        seen_folders.add(folder["_id"])
+        if spell:  # spell folders: class, then "<class>-tier-N"
+            parts = [spell["classes"][0]] + (["tier", str(spell["tier"])]
+                                             if folder["folder"] else [])
+            name = "_folder-" + slugify(" ".join(parts))
+        else:
+            name = "_folder-" + slugify(folder["name"])
+        emit(folder, directory, name=name)
+
     for entry in entries:
         doc = build(entry)
         if index:
@@ -140,18 +154,15 @@ def main(argv=None):
                                 f"({'; '.join(diffs)}) - written")
         if not emit(doc, out_dir):
             continue
-        if args.type == "spells":
-            for folder in schema.spell_folder_docs(entry):
-                # Folder files sort first and can't collide with a spell name.
-                if folder["_id"] not in seen_folders:
-                    seen_folders.add(folder["_id"])
-                    parts = [entry["classes"][0]] + (["tier", str(entry["tier"])]
-                                                     if folder["folder"] else [])
-                    emit(folder, out_dir, name="_folder-" + slugify(" ".join(parts)))
+        for folder in schema.folder_docs_for(args.type, entry):
+            ensure_folder(folder, out_dir, entry if args.type == "spells" else None)
         if args.type == "patrons":
             table = schema.boon_table_doc(entry)
             if table:
-                emit(table, REPO_ROOT / "data" / "rollable-tables")
+                tables_dir = REPO_ROOT / "data" / "rollable-tables"
+                for folder in schema.boon_table_folder_docs():
+                    ensure_folder(folder, tables_dir)
+                emit(table, tables_dir)
 
     verb = "would write" if args.dry_run else "wrote"
     print(f"{len(entries)} entrie(s) parsed; {verb} {len(written)} file(s) to {out_dir}")

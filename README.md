@@ -74,6 +74,23 @@ and the links survive re-imports. Properties the system already has
 (Finesse, Thrown, ...) link to the system's documents instead when you
 pass `--system-packs`.
 
+### Folders
+
+Every compendium is organised into folders; the importer writes the folder
+documents (`_folder-*.json`) next to the entries they hold, with IDs derived
+from the folder's name so they are stable across re-imports:
+
+| Compendium | Folders |
+|---|---|
+| Spells | class, then tier |
+| Gear | Weapons / Armor / Basic Gear |
+| Properties | Weapon / Armor |
+| Gods & Patrons | Patrons (and Deities) |
+| Rollable Tables | Patron Boons |
+| Backgrounds | the book's biome headings |
+| Classes | Spellcasters / Martial |
+| Ancestries, Magic Items, Monsters | one folder each |
+
 ### Spell folders
 
 `--type spells` also writes folder documents (`data/spells/_folder-*.json`)
