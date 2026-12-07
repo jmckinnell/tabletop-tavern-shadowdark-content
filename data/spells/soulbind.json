@@ -8,16 +8,19 @@
     "description": "<p>You seal the soul of a living creature, preventing magic from leeching into it.</p><p>One creature you touch becomes nearly impervious to all magic. For the spell&#x27;s duration, all other spells targeting the creature (harmful or helpful) are DC 18 to cast.</p><p>This spell ends as soon as the target is affected by another spell.</p>",
     "tier": 2,
     "class": [
-      "seer"
+      "Compendium.shadowdark.classes.Item.xdjod5gPhNPIkLth"
     ],
     "duration": {
       "type": "focus",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "cVVfUWz66sXp1iyz",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -8,16 +8,19 @@
     "description": "<p>Duration: 1d4 rounds.</p><p>You call out the berserk rage locked inside someone.</p><p>One willing humanoid you touch enters a berserk state. The target is immune to morale checks, has ADV on STR checks and melee attacks, and deals +1d4 damage for the spell&#x27;s duration.</p><p>If the target does not attack another creature on its turn, the spell ends.</p>",
     "tier": 1,
     "class": [
-      "seer"
+      "Compendium.shadowdark.classes.Item.xdjod5gPhNPIkLth"
     ],
     "duration": {
       "type": "rounds",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "xcVxdktTYPvnDR2F",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -15,7 +15,7 @@ packs. Embedded items only need `_id`.
 import html
 import re
 
-from .ids import foundry_id, stable_id
+from .ids import foundry_id, module_id, module_source, stable_id
 from .textutil import paragraphs_to_html
 
 
@@ -23,7 +23,13 @@ from .textutil import paragraphs_to_html
 # generic wrappers
 
 
+def _tag_source(system):
+    """Tag a document as belonging to the module's single source."""
+    return {**system, "source": {"title": module_source()}}
+
+
 def _base_item(name, item_type, system, img):
+    system = _tag_source(system)
     _id = foundry_id()
     return {
         "_id": _id,
@@ -41,6 +47,7 @@ def _base_item(name, item_type, system, img):
 
 
 def _embedded_item(name, item_type, system, img):
+    system = _tag_source(system)
     return {
         "_id": foundry_id(),
         "name": name,
@@ -55,6 +62,7 @@ def _embedded_item(name, item_type, system, img):
 
 
 def _base_actor(name, actor_type, system, items, img):
+    system = _tag_source(system)
     _id = foundry_id()
     return {
         "_id": _id,
@@ -93,15 +101,115 @@ def _slots(entry):
 # item builders
 
 
+_FOLDER_COLORS = {"class": "#22252b", "tier": "#262626"}
+
+
+def _spell_folder_ids(entry):
+    """(class folder id, tier folder id) for a spell, or None without a class.
+
+    Mirrors the system's spell compendium: a folder per class, holding a
+    folder per tier. A spell several classes share goes in the first class's
+    folder (a document can only live in one).
+    """
+    if not entry.get("classes"):
+        return None
+    klass = entry["classes"][0]
+    return (stable_id(f"folder:spells:{klass}"),
+            stable_id(f"folder:spells:{klass}:{entry.get('tier', 1)}"))
+
+
+def _folder_doc(folder_id, name, parent, color, doc_type="Item"):
+    return {
+        "_id": folder_id,
+        "_key": f"!folders!{folder_id}",
+        "color": color,
+        "description": "",
+        "flags": {},
+        "folder": parent,
+        "name": name,
+        "sorting": "a",
+        "type": doc_type,
+    }
+
+
+def _folder_id(scope, name):
+    return stable_id(f"folder:{scope}:{name.lower()}")
+
+
+def _with_folder(doc, scope, name):
+    doc["folder"] = _folder_id(scope, name)
+    return doc
+
+
+def _simple_folder(scope, name, doc_type="Item"):
+    return _folder_doc(_folder_id(scope, name), name, None,
+                       _FOLDER_COLORS["class"], doc_type)
+
+
+def folder_docs_for(kind, entry):
+    """Folder documents the entry's compendium document lives in.
+
+    Groupings follow the system's own compendiums where it has one (gear by
+    Weapons/Armor/Basic Gear, properties by item type, Deities vs Patrons);
+    backgrounds are grouped by the book's biome headings.
+    """
+    if kind == "spells":
+        return spell_folder_docs(entry)
+    scope, name = {
+        "weapons": ("gear", "Weapons"),
+        "armor": ("gear", "Armor"),
+        "gear": ("gear", "Basic Gear"),
+        "properties": ("properties", entry.get("item_type", "").title()),
+        "deities": ("deities", "Deities"),
+        "patrons": ("deities", "Patrons"),
+        "backgrounds": ("backgrounds", entry.get("biome", "")),
+        "classes": ("classes", _class_group(entry)),
+        "ancestries": ("ancestries", "Ancestries"),
+        "magic-items": ("magic-items", "Magic Items"),
+        "monsters": ("monsters", "Monsters"),
+    }.get(kind, (None, None))
+    doc_type = "Actor" if kind == "monsters" else "Item"
+    return [_simple_folder(scope, name, doc_type)] if name else []
+
+
+def _class_group(entry):
+    """Spellcasters (have a spells-known table) vs everyone else."""
+    casters = any(t["title"].lower().endswith("spells known")
+                  for t in entry.get("tables", []))
+    return "Spellcasters" if casters else "Martial"
+
+
+def boon_table_folder_docs():
+    return [_simple_folder("rollable-tables", "Patron Boons", "RollTable")]
+
+
+def spell_folder_docs(entry):
+    """The class and tier folder documents a spell needs."""
+    ids = _spell_folder_ids(entry)
+    if not ids:
+        return []
+    klass, tier = ids
+    return [
+        _folder_doc(klass, entry["classes"][0].title(), None, _FOLDER_COLORS["class"]),
+        _folder_doc(tier, f"Tier {entry.get('tier', 1)}", klass, _FOLDER_COLORS["tier"]),
+    ]
+
+
 def spell_doc(entry):
     system = {
         "description": paragraphs_to_html(entry.get("description", [])),
         "tier": entry.get("tier", 1),
-        "class": entry.get("classes", []),
+        # The system links a spell's classes by compendium UUID; plain names
+        # are only a fallback when the class couldn't be resolved.
+        "class": entry.get("class_uuids") or entry.get("classes", []),
         "duration": entry.get("duration", {"type": "instant", "value": -1}),
         "range": entry.get("range", ""),
     }
-    return _base_item(entry["name"], "Spell", system, "icons/svg/daze.svg")
+    doc = _base_item(entry["name"], "Spell", system, "icons/svg/daze.svg")
+    ids = _spell_folder_ids(entry)
+    if ids:
+        doc["folder"] = ids[1]
+    return doc
 
 
 def property_doc(entry):
@@ -114,10 +222,10 @@ def property_doc(entry):
         "description": paragraphs_to_html(entry.get("description", [])),
         "itemType": entry["item_type"],
         "properties": [],
-        "source": {"title": "western-reaches"},
     }
     doc = _base_item(entry["name"], "Property", system,
                      "icons/sundries/documents/document-torn-diagram-tan.webp")
+    _with_folder(doc, "properties", entry["item_type"].title())
     doc["_id"] = property_id(entry["item_type"], entry["name"])
     doc["_key"] = f"!items!{doc['_id']}"
     return doc
@@ -142,7 +250,8 @@ def weapon_doc(entry):
         "slots": _slots(entry),
         "quantity": 1,
     }
-    return _base_item(entry["name"], "Weapon", system, "icons/svg/sword.svg")
+    return _with_folder(_base_item(entry["name"], "Weapon", system, "icons/svg/sword.svg"),
+                        "gear", "Weapons")
 
 
 def armor_doc(entry):
@@ -158,7 +267,8 @@ def armor_doc(entry):
         "cost": _cost(entry),
         "slots": _slots(entry),
     }
-    return _base_item(entry["name"], "Armor", system, "icons/svg/shield.svg")
+    return _with_folder(_base_item(entry["name"], "Armor", system, "icons/svg/shield.svg"),
+                        "gear", "Armor")
 
 
 def basic_doc(entry):
@@ -169,7 +279,8 @@ def basic_doc(entry):
         "quantity": entry.get("quantity", 1),
         "treasure": False,
     }
-    return _base_item(entry["name"], "Basic", system, "icons/svg/item-bag.svg")
+    return _with_folder(_base_item(entry["name"], "Basic", system, "icons/svg/item-bag.svg"),
+                        "gear", "Basic Gear")
 
 
 def magic_item_doc(entry):
@@ -183,7 +294,8 @@ def magic_item_doc(entry):
         "quantity": 1,
         "treasure": True,
     }
-    return _base_item(entry["name"], "Basic", system, "icons/svg/stoned.svg")
+    return _with_folder(_base_item(entry["name"], "Basic", system, "icons/svg/stoned.svg"),
+                        "magic-items", "Magic Items")
 
 
 def _grid_html(table):
@@ -227,7 +339,8 @@ def class_doc(entry):
         "talents": [],
         "titles": [],
     }
-    return _base_item(entry["name"], "Class", system, "icons/svg/combat.svg")
+    return _with_folder(_base_item(entry["name"], "Class", system, "icons/svg/combat.svg"),
+                        "classes", _class_group(entry))
 
 
 def ancestry_doc(entry):
@@ -237,14 +350,18 @@ def ancestry_doc(entry):
         "description": description,
         "talents": [],
     }
-    return _base_item(entry["name"], "Ancestry", system, "icons/svg/oak.svg")
+    return _with_folder(_base_item(entry["name"], "Ancestry", system, "icons/svg/oak.svg"),
+                        "ancestries", "Ancestries")
 
 
 def background_doc(entry):
     system = {
         "description": paragraphs_to_html(entry.get("description", [])),
     }
-    return _base_item(entry["name"], "Background", system, "icons/svg/village.svg")
+    doc = _base_item(entry["name"], "Background", system, "icons/svg/village.svg")
+    if entry.get("biome"):
+        _with_folder(doc, "backgrounds", entry["biome"])
+    return doc
 
 
 def deity_doc(entry):
@@ -254,7 +371,12 @@ def deity_doc(entry):
         "alignment": entry.get("alignment", ""),
         "description": description,
     }
-    return _base_item(entry["name"], "Deity", system, "icons/svg/angel.svg")
+    return _with_folder(_base_item(entry["name"], "Deity", system, "icons/svg/angel.svg"),
+                        "deities", "Deities")
+
+
+def boon_table_id(patron_name):
+    return stable_id(f"rolltable:patron-boons:{patron_name}")
 
 
 def patron_doc(entry):
@@ -263,7 +385,54 @@ def patron_doc(entry):
     system = {
         "description": description,
     }
-    return _base_item(entry["name"], "Patron", system, "icons/svg/eye.svg")
+    if entry.get("boons"):
+        system["boonTable"] = (f"Compendium.{module_id()}.rollable-tables.RollTable."
+                               f"{boon_table_id(entry['name'])}")
+    return _with_folder(_base_item(entry["name"], "Patron", system, "icons/svg/eye.svg"),
+                        "deities", "Patrons")
+
+
+def boon_table_doc(entry):
+    """The patron's boon table as a RollTable (None if the page has none).
+
+    IDs are derived from the patron name so the patron's boonTable link
+    survives re-imports. Results are plain text: the system's own boon
+    tables link Talent documents, which this module doesn't have.
+    """
+    boons = entry.get("boons")
+    if not boons:
+        return None
+    table_id = boon_table_id(entry["name"])
+    results = []
+    for i, (low, high, text) in enumerate(boons["rows"]):
+        result_id = stable_id(f"{table_id}:{i}")
+        results.append({
+            "_id": result_id,
+            "_key": f"!tables.results!{table_id}.{result_id}",
+            "type": "text",
+            "name": "",
+            "description": text,
+            "img": "icons/svg/d20-black.svg",
+            "range": [low, high],
+            "weight": 1,
+            "drawn": False,
+            "flags": {},
+        })
+    return {
+        "_id": table_id,
+        "_key": f"!tables!{table_id}",
+        "name": f"Patron Boons: {entry['name']}",
+        "img": "icons/svg/d20-black.svg",
+        "description": boons["note"],
+        "formula": boons["formula"],
+        "replacement": True,
+        "displayRoll": True,
+        "results": results,
+        "folder": _folder_id("rollable-tables", "Patron Boons"),
+        "sort": 0,
+        "ownership": {"default": 0},
+        "flags": {},
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -330,6 +499,6 @@ def npc_doc(entry):
         "spellcastingAbility": "",
         "darkAdapted": True,
     }
-    return _base_actor(
-        entry["name"], "NPC", system, items, "icons/svg/mystery-man.svg"
-    )
+    return _with_folder(
+        _base_actor(entry["name"], "NPC", system, items, "icons/svg/mystery-man.svg"),
+        "monsters", "Monsters")

@@ -8,16 +8,19 @@
     "description": "<p>You whisper into another creature&#x27;s ear, planting a false memory in its mind.</p><p>You describe one brief, false memory that the target believes is true going forward.</p><p>If you fail this spellcasting check, the GM chooses a short, false memory to plant in your mind instead.</p>",
     "tier": 3,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "7JY43s6P7Uk8JZPo",
   "sort": 0,
   "ownership": {
     "default": 0

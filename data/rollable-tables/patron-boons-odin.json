@@ -1,0 +1,93 @@
+{
+  "_id": "S2IY2qGB4gIuI5xW",
+  "_key": "!tables!S2IY2qGB4gIuI5xW",
+  "name": "Patron Boons: Odin",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 or 10-11 duplicate = reroll",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "pCKzoZbFpeWghQzE",
+      "_key": "!tables.results!S2IY2qGB4gIuI5xW.pCKzoZbFpeWghQzE",
+      "type": "text",
+      "name": "",
+      "description": "1/day, use your action to pray and be restored to full HP",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9WQa1qFW3A9tfVyd",
+      "_key": "!tables.results!S2IY2qGB4gIuI5xW.9WQa1qFW3A9tfVyd",
+      "type": "text",
+      "name": "",
+      "description": "Gain +1 to melee attacks and damage",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Nar4uw5tlKJXQKCi",
+      "_key": "!tables.results!S2IY2qGB4gIuI5xW.Nar4uw5tlKJXQKCi",
+      "type": "text",
+      "name": "",
+      "description": "+2 to Strength or Intelligence stat or +1 to melee damage",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "LGSt683DmOyChyH2",
+      "_key": "!tables.results!S2IY2qGB4gIuI5xW.LGSt683DmOyChyH2",
+      "type": "text",
+      "name": "",
+      "description": "Increase the damage die of a weapon you wield to a d12",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0VMd79e8s99Dczyv",
+      "_key": "!tables.results!S2IY2qGB4gIuI5xW.0VMd79e8s99Dczyv",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "hsidolx9WpShubWl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

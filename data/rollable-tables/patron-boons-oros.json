@@ -1,0 +1,93 @@
+{
+  "_id": "chykJZ2pZFCATLun",
+  "_key": "!tables!chykJZ2pZFCATLun",
+  "name": "Patron Boons: Oros",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 duplicate = +1 use per day, 10-11 duplicate = reroll",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "aabyzBhWl3hqzUH3",
+      "_key": "!tables.results!chykJZ2pZFCATLun.aabyzBhWl3hqzUH3",
+      "type": "text",
+      "name": "",
+      "description": "1/day, double all damage you deal for 3 rounds",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "hkACkSTWGnU1bYLz",
+      "_key": "!tables.results!chykJZ2pZFCATLun.hkACkSTWGnU1bYLz",
+      "type": "text",
+      "name": "",
+      "description": "+1 to melee attacks and +2 to melee damage",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "65pqRQSThFluQfyl",
+      "_key": "!tables.results!chykJZ2pZFCATLun.65pqRQSThFluQfyl",
+      "type": "text",
+      "name": "",
+      "description": "Gain +2 to Strength or Constitution stat or +1d6 HP",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6YVXgUbjkxO8vJFr",
+      "_key": "!tables.results!chykJZ2pZFCATLun.6YVXgUbjkxO8vJFr",
+      "type": "text",
+      "name": "",
+      "description": "When you kill a foe, your next hit becomes a critical hit",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "H8Bo5o2WA8O8U04n",
+      "_key": "!tables.results!chykJZ2pZFCATLun.H8Bo5o2WA8O8U04n",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "hsidolx9WpShubWl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

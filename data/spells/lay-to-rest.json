@@ -8,16 +8,19 @@
     "description": "<p>You instantly send an undead creature you touch to its final afterlife, destroying it utterly.</p><p>You can target an undead creature of LV 9 or less.</p>",
     "tier": 3,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "fvId5zHDzbBVCQ1f",
   "sort": 0,
   "ownership": {
     "default": 0

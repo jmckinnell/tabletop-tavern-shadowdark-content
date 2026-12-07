@@ -8,16 +8,19 @@
     "description": "<p>One weapon you wield is imbued with life force. It becomes a +1 weapon for the spell&#x27;s duration.</p><p>If the weapon is a staff, it deals d6 damage instead of d4.</p>",
     "tier": 1,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "ehiKyCCV5mq0og5D",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>Someone brought your spirit back from death</p>"
+    "description": "<p>Someone brought your spirit back from death</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "kZrToiEYD9UlvDKV",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You made a risky bargain with a swamp demon</p>"
+    "description": "<p>You made a risky bargain with a swamp demon</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "IENxU77CDl9UceLj",
   "sort": 0,
   "ownership": {
     "default": 0

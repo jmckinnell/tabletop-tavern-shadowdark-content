@@ -8,16 +8,19 @@
     "description": "<p>Choose one creature within range of LV 3 or less. It must make a morale check (creatures immune to morale checks are not affected by this spell).</p>",
     "tier": 2,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "near"
+    "range": "near",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "z1TEDQOq23VxF4gS",
   "sort": 0,
   "ownership": {
     "default": 0

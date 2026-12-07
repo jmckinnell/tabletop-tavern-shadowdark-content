@@ -74,6 +74,60 @@ and the links survive re-imports. Properties the system already has
 (Finesse, Thrown, ...) link to the system's documents instead when you
 pass `--system-packs`.
 
+### Folders
+
+Every compendium is organised into folders; the importer writes the folder
+documents (`_folder-*.json`) next to the entries they hold, with IDs derived
+from the folder's name so they are stable across re-imports:
+
+| Compendium | Folders |
+|---|---|
+| Spells | class, then tier |
+| Gear | Weapons / Armor / Basic Gear |
+| Properties | Weapon / Armor |
+| Gods & Patrons | Patrons (and Deities) |
+| Rollable Tables | Patron Boons |
+| Backgrounds | the book's biome headings |
+| Classes | Spellcasters / Martial |
+| Ancestries, Magic Items, Monsters | one folder each |
+
+### Spell folders
+
+`--type spells` also writes folder documents (`data/spells/_folder-*.json`)
+so the Spells compendium is organised like the system's: a folder per class,
+holding a folder per tier. A spell several classes share goes in the first
+class's folder. Folder IDs are derived from the class and tier, so they are
+stable across re-imports.
+
+### Spell classes
+
+A spell's `class` field links to class documents by UUID, as in the system.
+With `--system-packs`, wizard/priest/witch/seer link to the system's own
+classes and anything else (Necromancer) links to this module's `classes`
+pack, so import classes before spells. Without `--system-packs` only the
+module's classes can be linked; the rest stay as plain names with a warning.
+
+### Patron boon tables
+
+`--type patrons` also writes each patron's boon table to
+`data/rollable-tables/` and links it from the patron's `boonTable` field
+(compendium `rollable-tables`). IDs are derived from the patron's name, so
+the link survives re-imports.
+
+### Sources
+
+Every document in the module is tagged `system.source.title =
+shadowdark-custom-content`, and `module.json` registers that source under
+`flags.shadowdark.sources`, so the system's source filter treats the whole
+module as one source. The importer sets it on new documents and
+`scripts/build-packs.mjs` enforces it when packing. To rename the source's
+display name, edit the label in `module.json`.
+
+### Re-importing
+
+Existing files are skipped unless you pass `--overwrite`, which replaces
+them but keeps their IDs.
+
 ### When extraction is messy (it will be, sometimes)
 
 PDF layout extraction is heuristic. The intended loop for a stubborn

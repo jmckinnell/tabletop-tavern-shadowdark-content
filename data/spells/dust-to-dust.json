@@ -8,16 +8,19 @@
     "description": "<p>You command the spirits of the dead to seek their final rest.</p><p>All undead creatures of LV 10 or less within range must make a DC 15 CHA check. On a failure, they are destroyed.</p>",
     "tier": 5,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "near"
+    "range": "near",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "nEs9OxI9TZqHfOeU",
   "sort": 0,
   "ownership": {
     "default": 0

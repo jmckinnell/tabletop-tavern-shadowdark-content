@@ -8,16 +8,19 @@
     "description": "<p>An ordinary stick you touch turns into a loyal cobra.</p><p>The cobra acts on your turn and follows simple instructions you give it, such as &quot;attack&quot; or &quot;wait.&quot; When the spell ends, the cobra slithers away.</p>",
     "tier": 3,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "ie8cTnPRwlewZT9r",
   "sort": 0,
   "ownership": {
     "default": 0

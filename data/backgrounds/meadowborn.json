@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>Halflings treat you as a cousin or good friend</p>"
+    "description": "<p>Halflings treat you as a cousin or good friend</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "RMzmnpqIW6xDtQwB",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -10,10 +10,13 @@
     "armor": [],
     "weapons": [],
     "talents": [],
-    "titles": []
+    "titles": [],
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "F6i1Q79sz0Olma3E",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -1,0 +1,93 @@
+{
+  "_id": "uQJCQphnzRa9TCsj",
+  "_key": "!tables!uQJCQphnzRa9TCsj",
+  "name": "Patron Boons: Rathgamnon",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 duplicate = reroll, 8-9 = reroll if no options",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "rQlZVRWeDgDvOyhr",
+      "_key": "!tables.results!uQJCQphnzRa9TCsj.rQlZVRWeDgDvOyhr",
+      "type": "text",
+      "name": "",
+      "description": "Hostile magical effects that target you are DC 18 to cast",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "jUql0OX2B7M1XmUi",
+      "_key": "!tables.results!uQJCQphnzRa9TCsj.jUql0OX2B7M1XmUi",
+      "type": "text",
+      "name": "",
+      "description": "Gain +2 to Intelligence, Wisdom, or Charisma",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0JtcWj8EGJuTQ1PX",
+      "_key": "!tables.results!uQJCQphnzRa9TCsj.0JtcWj8EGJuTQ1PX",
+      "type": "text",
+      "name": "",
+      "description": "Learn a lawful priest spell, tier = half your LV. Cast it with WIS",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "zBo0JoBmP8KSsQK8",
+      "_key": "!tables.results!uQJCQphnzRa9TCsj.zBo0JoBmP8KSsQK8",
+      "type": "text",
+      "name": "",
+      "description": "Move as many points as you wish from one stat to another",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "DIK9mHP5pFuIjPt6",
+      "_key": "!tables.results!uQJCQphnzRa9TCsj.DIK9mHP5pFuIjPt6",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "hsidolx9WpShubWl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

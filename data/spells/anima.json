@@ -8,16 +8,19 @@
     "description": "<p>You animate the life force of one natural object you touch the size of a horse or less.</p><p>The object becomes a loyal creature for the spell&#x27;s duration using the below stats. Its level is equal to yours.</p><p>The creature acts on your turn.</p><p>You may use your action to command it, which it obeys.</p><p>Otherwise, it does not act.</p><p>AC 10 + LV, HP 4.5 x LV, ATK 2 bash +7 (1d12), MV near, S +4, D +0, C +0, I -4, W +0, Ch +0, AL N, LV *</p>",
     "tier": 3,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "focus",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "1jZVYQqzBxK2sCA4",
   "sort": 0,
   "ownership": {
     "default": 0

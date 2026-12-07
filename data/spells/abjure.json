@@ -8,16 +8,19 @@
     "description": "<p>You and one creature you touch both die.</p>",
     "tier": 5,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "instant",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "7S7lqLmmk25vifzb",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -8,16 +8,19 @@
     "description": "<p>One humanoid creature of LV 2 or less you touch becomes ensnared by your movements.</p><p>On your turn, the creature mimics all your movements.</p><p>If mimicking you would cause the creature to directly harm itself or an ally, it can make a DC 15 Charisma check. On a success, it resists mimicking you.</p>",
     "tier": 1,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "focus",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "dgYhwOaKPV6Nh1PG",
   "sort": 0,
   "ownership": {
     "default": 0

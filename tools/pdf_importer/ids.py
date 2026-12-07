@@ -30,3 +30,15 @@ def module_id() -> str:
     """The module's id from module/module.json (used in compendium UUIDs)."""
     path = Path(__file__).resolve().parents[2] / "module" / "module.json"
     return json.loads(path.read_text(encoding="utf-8"))["id"]
+
+
+def module_source() -> str:
+    """Source key every document in the module is tagged with.
+
+    The Shadowdark system filters compendium content by system.source.title;
+    modules register their own source under flags.shadowdark.sources in
+    module.json. The first (only) registered key is the module's source.
+    """
+    path = Path(__file__).resolve().parents[2] / "module" / "module.json"
+    sources = json.loads(path.read_text(encoding="utf-8"))["flags"]["shadowdark"]["sources"]
+    return next(iter(sources))

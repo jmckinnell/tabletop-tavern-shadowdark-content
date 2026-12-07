@@ -8,16 +8,19 @@
     "description": "<p>You touch one humanoid’s remains, and it rises as a zombie or skeleton under your control.</p><p>The remains must have at least three limbs and its head intact.</p><p>The undead creature acts on your turn. After 1 day, the creature collapses into grave dust.</p>",
     "tier": 3,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "days",
       "value": 1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "fvId5zHDzbBVCQ1f",
   "sort": 0,
   "ownership": {
     "default": 0

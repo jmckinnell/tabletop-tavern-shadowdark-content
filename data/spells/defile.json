@@ -8,16 +8,19 @@
     "description": "<p>When you cast this spell, a near- sized circle of earth around you disintegrates into infertile ash.</p><p>For this spell&#x27;s duration, treat all tier 1-3 spells you successfully cast as critical successes.</p><p>You cannot cast this spell while under its effects.</p>",
     "tier": 3,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "1jZVYQqzBxK2sCA4",
   "sort": 0,
   "ownership": {
     "default": 0

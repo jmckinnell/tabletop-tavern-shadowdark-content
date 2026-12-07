@@ -8,16 +8,19 @@
     "description": "<p>You say a prayer over one creature, granting it resolve.</p><p>The next time the target fails an attack roll during this spell&#x27;s duration, it succeeds instead and this spell ends.</p><p>You cannot target the same creature with this spell again until its effects end.</p>",
     "tier": 1,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "zx0Giotf9g2idT2M",
   "sort": 0,
   "ownership": {
     "default": 0

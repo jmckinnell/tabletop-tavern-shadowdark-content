@@ -8,16 +8,19 @@
     "description": "<p>Your skin hardens into tough tree bark. Your AC becomes 15 (18 on a critical spellcasting check) for the spell&#x27;s duration.</p><p>You take double damage from fire while you are under the spell&#x27;s effects.</p>",
     "tier": 2,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "days",
       "value": 1
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "z1TEDQOq23VxF4gS",
   "sort": 0,
   "ownership": {
     "default": 0

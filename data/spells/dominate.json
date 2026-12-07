@@ -8,16 +8,19 @@
     "description": "<p>You subjugate the will of one creature of LV 9 or less that you can see within range.</p><p>The creature cannot act except to follow your commands for the spell&#x27;s duration.</p><p>On your turn, you can command the creature to take actions and move.</p><p>The creature acts and moves on its turn, following any instructions you gave it.</p>",
     "tier": 4,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "focus",
       "value": -1
     },
-    "range": "near"
+    "range": "near",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "f8cCZpC3LHaI4e05",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -8,16 +8,19 @@
     "description": "<p>A brilliant halo of golden light appears over your head.</p><p>Hostile spells that target you are DC 18 to cast for this spell&#x27;s duration.</p>",
     "tier": 4,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",
       "value": 10
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "b6r0W5RenvSthjha",
   "sort": 0,
   "ownership": {
     "default": 0

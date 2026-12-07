@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You tend to the ancient tombs and burial mounds</p>"
+    "description": "<p>You tend to the ancient tombs and burial mounds</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "RMzmnpqIW6xDtQwB",
   "sort": 0,
   "ownership": {
     "default": 0

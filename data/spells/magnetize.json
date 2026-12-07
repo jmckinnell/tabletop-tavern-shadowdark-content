@@ -8,16 +8,19 @@
     "description": "<p>One object you touch up to the size of a horse becomes powerfully magnetized.</p><p>It attracts all smaller magnetic objects within near.</p><p>If it can move, it is pulled toward larger magnetic objects within near. A metal creature must pass a STR check equal to your spellcasting check to resist.</p>",
     "tier": 2,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "z1TEDQOq23VxF4gS",
   "sort": 0,
   "ownership": {
     "default": 0

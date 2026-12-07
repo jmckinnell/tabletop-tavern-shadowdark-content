@@ -8,16 +8,19 @@
     "description": "<p>One dead body you touch becomes sealed against necromantic energy.</p><p>This body cannot be used to create an undead creature or be possessed by a dead spirit.</p>",
     "tier": 1,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "permanent",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "5ajNcqAk0snCi7Gx",
   "sort": 0,
   "ownership": {
     "default": 0

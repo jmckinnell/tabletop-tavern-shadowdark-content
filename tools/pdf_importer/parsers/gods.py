@@ -36,6 +36,28 @@ def _join_numbered(lines):
     return items
 
 
+_ROLL = re.compile(r"^(\d+)(?:-(\d+))?$")
+_DIE = re.compile(r"^(\d*d\d+)$", re.IGNORECASE)
+
+
+def _boons(name, table, warnings):
+    """Header '2d6 | Effect (2 duplicate = reroll)' + rows '3-7 | text'."""
+    die, effect = (table["cells_header"] + ["", ""])[:2]
+    formula = die.lower() if _DIE.match(die) else "2d6"
+    if not _DIE.match(die):
+        warnings.append(f"{name}: boon table header '{die}' is not a dice formula; using 2d6")
+    note = re.sub(r"^Effect\s*\(?|\)$", "", effect).strip()
+    rows = []
+    for cells in table["cells"]:
+        m = _ROLL.match(cells[0])
+        if not m or len(cells) < 2:
+            warnings.append(f"{name}: unreadable boon row {cells}")
+            continue
+        low = int(m.group(1))
+        rows.append((low, int(m.group(2) or low), cells[1]))
+    return {"formula": formula, "note": note, "rows": rows}
+
+
 def parse(text):
     """Returns (entries, warnings)."""
     entries, warnings = [], []
@@ -81,8 +103,14 @@ def parse(text):
             tables.append({"title": s["title"], "cells_header": s["header"],
                            "cells": s["rows"], "text": _join_numbered(s["lines"]),
                            "header": [], "rows": []})
+        # A "<Name> Boons" table becomes a RollTable the patron links to, so it
+        # is taken out of the description.
+        boon = next((t for t in tables if t["title"].lower().endswith("boons")), None)
+        if boon:
+            tables.remove(boon)
+            e["boons"] = _boons(e["name"], boon, warnings)
         e["tables"] = tables
-        if not any(t["cells"] for t in tables):
+        if not any(t["cells"] for t in tables) and not boon:
             warnings.append(f"{e['name']}: no table found")
         if not e["description"]:
             warnings.append(f"{e['name']}: empty description")

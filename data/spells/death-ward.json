@@ -8,16 +8,19 @@
     "description": "<p>You touch a living creature, sealing its life force against death itself.</p><p>The target of this spell cannot go below 1 HP for the duration.</p>",
     "tier": 5,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "1Udd3g6yvojOeE39",
   "sort": 0,
   "ownership": {
     "default": 0

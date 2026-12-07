@@ -5,10 +5,13 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>Bitter cold does not affect you as it does others</p>"
+    "description": "<p>Bitter cold does not affect you as it does others</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "uUBU0YTeNU8tWcG5",
   "sort": 0,
   "ownership": {
     "default": 0

@@ -1,0 +1,93 @@
+{
+  "_id": "Bcf8G5wLweRp5QEB",
+  "_key": "!tables!Bcf8G5wLweRp5QEB",
+  "name": "Patron Boons: Obe-Ixx of Azarumme",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "7BzaLuCh57TR9F9U",
+      "_key": "!tables.results!Bcf8G5wLweRp5QEB.7BzaLuCh57TR9F9U",
+      "type": "text",
+      "name": "",
+      "description": "You gain +2 upgrades for your warbands (see pg. 250)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dnn54vcUOcUsoqtT",
+      "_key": "!tables.results!Bcf8G5wLweRp5QEB.dnn54vcUOcUsoqtT",
+      "type": "text",
+      "name": "",
+      "description": "Gain an additional warband of skeletons (free to maintain)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "csoKdcXcOEXvu2mt",
+      "_key": "!tables.results!Bcf8G5wLweRp5QEB.csoKdcXcOEXvu2mt",
+      "type": "text",
+      "name": "",
+      "description": "Your warbands each gain a LV (+8 HP, +1 attack bonus)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "NqTgpvRSZYIwbI1J",
+      "_key": "!tables.results!Bcf8G5wLweRp5QEB.NqTgpvRSZYIwbI1J",
+      "type": "text",
+      "name": "",
+      "description": "You can command 1 additional warband (see pg. 248)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5BkQrVPCGwPs5Jvl",
+      "_key": "!tables.results!Bcf8G5wLweRp5QEB.5BkQrVPCGwPs5Jvl",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "hsidolx9WpShubWl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

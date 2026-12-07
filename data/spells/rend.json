@@ -8,16 +8,19 @@
     "description": "<p>You become a conduit of pure chaos, shredding all organized magic around you.</p><p>For the spell&#x27;s duration, you are immune to all spells and magical effects from lawful sources.</p><p>If your deity is Memnon, cast this spell with ADV.</p>",
     "tier": 3,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",
       "value": 5
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
-  "folder": null,
+  "folder": "ie8cTnPRwlewZT9r",
   "sort": 0,
   "ownership": {
     "default": 0

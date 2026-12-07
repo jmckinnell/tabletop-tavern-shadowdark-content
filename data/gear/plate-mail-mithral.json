@@ -24,10 +24,13 @@
       "slots_used": 2,
       "per_slot": 1,
       "free_carry": 0
+    },
+    "source": {
+      "title": "shadowdark-custom-content"
     }
   },
   "effects": [],
-  "folder": null,
+  "folder": "oNHLAZ01RqJk4Hcg",
   "sort": 0,
   "ownership": {
     "default": 0
