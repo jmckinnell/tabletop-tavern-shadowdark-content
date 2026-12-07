@@ -5,7 +5,10 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>The Ras-Godai assassins have a contract to kill you</p>"
+    "description": "<p>The Ras-Godai assassins have a contract to kill you</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

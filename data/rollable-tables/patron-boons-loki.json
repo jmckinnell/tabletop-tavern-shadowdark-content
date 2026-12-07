@@ -1,0 +1,93 @@
+{
+  "_id": "wTW52n92s4fgJXMm",
+  "_key": "!tables!wTW52n92s4fgJXMm",
+  "name": "Patron Boons: Loki",
+  "img": "icons/svg/d20-black.svg",
+  "description": "10-11 duplicate = reroll, 3-7 duplicate = +2 rounds",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "apKz9cMz5recHDsO",
+      "_key": "!tables.results!wTW52n92s4fgJXMm.apKz9cMz5recHDsO",
+      "type": "text",
+      "name": "",
+      "description": "1/day, turn invisible for 3 rounds (reroll if duplicate)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "kYpmCXLtqarH1eYF",
+      "_key": "!tables.results!wTW52n92s4fgJXMm.kYpmCXLtqarH1eYF",
+      "type": "text",
+      "name": "",
+      "description": "Create an illusory duplicate of yourself for up to 5 rds/day",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a7K8LfY3si4R4QVy",
+      "_key": "!tables.results!wTW52n92s4fgJXMm.a7K8LfY3si4R4QVy",
+      "type": "text",
+      "name": "",
+      "description": "+2 to Dexterity or Charisma stat or +1 to weapon damage",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "kK62OniA7R9TFKPg",
+      "_key": "!tables.results!wTW52n92s4fgJXMm.kK62OniA7R9TFKPg",
+      "type": "text",
+      "name": "",
+      "description": "If you use a luck token on a DEX/CHA check, regain it",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "CRnJikdpH7JI5LzA",
+      "_key": "!tables.results!wTW52n92s4fgJXMm.CRnJikdpH7JI5LzA",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

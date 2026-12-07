@@ -14,7 +14,10 @@
       "type": "rounds",
       "value": -1
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

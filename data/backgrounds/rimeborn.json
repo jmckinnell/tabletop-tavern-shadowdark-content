@@ -5,7 +5,10 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>Bitter cold does not affect you as it does others</p>"
+    "description": "<p>Bitter cold does not affect you as it does others</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

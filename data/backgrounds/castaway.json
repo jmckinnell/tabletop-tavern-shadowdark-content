@@ -5,7 +5,10 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>Your ship and crew sank off the jungle&#x27;s shore</p>"
+    "description": "<p>Your ship and crew sank off the jungle&#x27;s shore</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

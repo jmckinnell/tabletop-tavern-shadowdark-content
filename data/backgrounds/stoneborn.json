@@ -5,7 +5,10 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>The dwarves of Stonehall raised you proudly</p>"
+    "description": "<p>The dwarves of Stonehall raised you proudly</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

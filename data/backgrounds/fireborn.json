@@ -5,7 +5,10 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You can endure volcanic heat better than anyone</p>"
+    "description": "<p>You can endure volcanic heat better than anyone</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

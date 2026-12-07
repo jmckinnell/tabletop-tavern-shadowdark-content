@@ -14,7 +14,10 @@
       "type": "days",
       "value": 7
     },
-    "range": "close"
+    "range": "close",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

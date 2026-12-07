@@ -5,7 +5,10 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>Brief, apocalyptic visions haunt your dreams</p>"
+    "description": "<p>Brief, apocalyptic visions haunt your dreams</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

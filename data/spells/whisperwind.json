@@ -14,7 +14,10 @@
       "type": "instant",
       "value": -1
     },
-    "range": "far"
+    "range": "far",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

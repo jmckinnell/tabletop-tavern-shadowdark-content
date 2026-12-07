@@ -1,0 +1,93 @@
+{
+  "_id": "5xVS1I4vSkXDU1rV",
+  "_key": "!tables!5xVS1I4vSkXDU1rV",
+  "name": "Patron Boons: Yag-Kesh",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 duplicate = reroll, 10-11 = reroll if +3 total",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "AfOMlBP6WqKuAi9O",
+      "_key": "!tables.results!5xVS1I4vSkXDU1rV.AfOMlBP6WqKuAi9O",
+      "type": "text",
+      "name": "",
+      "description": "Your Wisdom stat becomes 20 (+5)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "WCxkXmvil1kQVTUb",
+      "_key": "!tables.results!5xVS1I4vSkXDU1rV.WCxkXmvil1kQVTUb",
+      "type": "text",
+      "name": "",
+      "description": "Gain +2 to Strength, Dexterity, or Wisdom stat",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9WdOtjOjZBRdCyBU",
+      "_key": "!tables.results!5xVS1I4vSkXDU1rV.9WdOtjOjZBRdCyBU",
+      "type": "text",
+      "name": "",
+      "description": "Increase the damage die of your strikes 1 step (reroll if d12)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eDSShWlDyvjOhl96",
+      "_key": "!tables.results!5xVS1I4vSkXDU1rV.eDSShWlDyvjOhl96",
+      "type": "text",
+      "name": "",
+      "description": "All weapons you wield gain an additional +1 magical bonus",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "jt1EV2Z4CJgzqvyz",
+      "_key": "!tables.results!5xVS1I4vSkXDU1rV.jt1EV2Z4CJgzqvyz",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -5,7 +5,10 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You have helpful contacts in the City-State of Alkesh</p>"
+    "description": "<p>You have helpful contacts in the City-State of Alkesh</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

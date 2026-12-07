@@ -5,7 +5,10 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>You&#x27;ve seen The Lost; you possess terrible knowledge</p>"
+    "description": "<p>You&#x27;ve seen The Lost; you possess terrible knowledge</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

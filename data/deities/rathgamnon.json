@@ -5,7 +5,11 @@
   "type": "Patron",
   "img": "icons/svg/eye.svg",
   "system": {
-    "description": "<p>The first being Madeera the Covenant drew from a pillar of marble was Rathgamnon. Since that moment, the Alabaster Lion has watched over the endless reverberations of cause and effect that have played out on a cosmic scale. He is the first witness of creation and serves as its most stalwart guardian.</p><h3>Rathgamnon Boons</h3><table><tr><th>2d6</th><th>Effect (2 duplicate = reroll, 8-9 = reroll if no options)</th></tr><tr><td>2</td><td>Hostile magical effects that target you are DC 18 to cast</td></tr><tr><td>3-7</td><td>Gain +2 to Intelligence, Wisdom, or Charisma</td></tr><tr><td>8-9</td><td>Learn a lawful priest spell, tier = half your LV. Cast it with WIS</td></tr><tr><td>10-11</td><td>Move as many points as you wish from one stat to another</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Restore a just and rightful ruler to the leadership they have lost.</p><p>2. Undo a great calamity caused by agents of Chaos.</p><p>3. Defend a bastion of Law from a major attack or incursion.</p><h3>In the Reaches</h3><p>Rathgamnon dwells on the highest mountain peak in the most remote part of the Reaches. He waits for those who are capable enough to find him, knowing these champions are worthy of Madeera&#x27;s investiture as guardians of Law itself.</p>"
+    "description": "<p>The first being Madeera the Covenant drew from a pillar of marble was Rathgamnon. Since that moment, the Alabaster Lion has watched over the endless reverberations of cause and effect that have played out on a cosmic scale. He is the first witness of creation and serves as its most stalwart guardian.</p><h3>Demands</h3><p>1. Restore a just and rightful ruler to the leadership they have lost.</p><p>2. Undo a great calamity caused by agents of Chaos.</p><p>3. Defend a bastion of Law from a major attack or incursion.</p><h3>In the Reaches</h3><p>Rathgamnon dwells on the highest mountain peak in the most remote part of the Reaches. He waits for those who are capable enough to find him, knowing these champions are worthy of Madeera&#x27;s investiture as guardians of Law itself.</p>",
+    "boonTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.uQJCQphnzRa9TCsj",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

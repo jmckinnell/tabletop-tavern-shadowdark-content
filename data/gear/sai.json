@@ -28,7 +28,10 @@
       "per_slot": 1,
       "free_carry": 0
     },
-    "quantity": 1
+    "quantity": 1,
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

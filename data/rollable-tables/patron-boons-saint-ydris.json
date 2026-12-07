@@ -1,0 +1,93 @@
+{
+  "_id": "b8zaqHX3a4eFzcBk",
+  "_key": "!tables!b8zaqHX3a4eFzcBk",
+  "name": "Patron Boons: Saint Ydris",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "iPmWPlI3Vf3Fzmul",
+      "_key": "!tables.results!b8zaqHX3a4eFzcBk.iPmWPlI3Vf3Fzmul",
+      "type": "text",
+      "name": "",
+      "description": "Learn two witch spells of different tiers up to tier 3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "lfA0G82dd5kmTuGJ",
+      "_key": "!tables.results!b8zaqHX3a4eFzcBk.lfA0G82dd5kmTuGJ",
+      "type": "text",
+      "name": "",
+      "description": "Learn one witch spell of a tier you can cast (tier 1 if none)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "hKYd2EU4sEVSPv1f",
+      "_key": "!tables.results!b8zaqHX3a4eFzcBk.hKYd2EU4sEVSPv1f",
+      "type": "text",
+      "name": "",
+      "description": "+2 to Strength, Constitution, or Charisma stat",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a4G6zI0vvQ4ryYmq",
+      "_key": "!tables.results!b8zaqHX3a4eFzcBk.a4G6zI0vvQ4ryYmq",
+      "type": "text",
+      "name": "",
+      "description": "Gain an additional hit points die or +1 to spellcasting checks",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "HsMX4o7JttpRF7My",
+      "_key": "!tables.results!b8zaqHX3a4eFzcBk.HsMX4o7JttpRF7My",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

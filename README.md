@@ -74,6 +74,27 @@ and the links survive re-imports. Properties the system already has
 (Finesse, Thrown, ...) link to the system's documents instead when you
 pass `--system-packs`.
 
+### Patron boon tables
+
+`--type patrons` also writes each patron's boon table to
+`data/rollable-tables/` and links it from the patron's `boonTable` field
+(compendium `rollable-tables`). IDs are derived from the patron's name, so
+the link survives re-imports.
+
+### Sources
+
+Every document in the module is tagged `system.source.title =
+shadowdark-custom-content`, and `module.json` registers that source under
+`flags.shadowdark.sources`, so the system's source filter treats the whole
+module as one source. The importer sets it on new documents and
+`scripts/build-packs.mjs` enforces it when packing. To rename the source's
+display name, edit the label in `module.json`.
+
+### Re-importing
+
+Existing files are skipped unless you pass `--overwrite`, which replaces
+them but keeps their IDs.
+
 ### When extraction is messy (it will be, sometimes)
 
 PDF layout extraction is heuristic. The intended loop for a stubborn

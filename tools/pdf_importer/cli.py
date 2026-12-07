@@ -66,6 +66,8 @@ def main(argv=None):
                          "system already ships (same type and name, same stats) are "
                          "skipped; same-name entries with different stats are written "
                          "with a warning.")
+    ap.add_argument("--overwrite", action="store_true",
+                    help="Replace files that already exist (their IDs are kept)")
     ap.add_argument("--dry-run", action="store_true",
                     help="Parse and report, but write no JSON files")
     args = ap.parse_args(argv)
@@ -103,6 +105,26 @@ def main(argv=None):
         for entry in entries:
             gear.apply_properties(entry, index, args.type.rstrip("s"))
     written = []
+
+    def emit(doc, directory):
+        """Write one document; returns False if it was skipped."""
+        directory.mkdir(parents=True, exist_ok=True)
+        path = directory / f"{slugify(doc['name'])}.json"
+        if path.exists():
+            if not args.overwrite:
+                warnings.append(f"{doc['name']}: {path.name} already exists - skipped "
+                                "(delete the file first, or pass --overwrite)")
+                return False
+            # Keep the existing ID so anything stored against it stays valid.
+            old = json.loads(path.read_text(encoding="utf-8"))
+            prefix = doc["_key"].rsplit("!", 1)[0]
+            doc["_id"], doc["_key"] = old["_id"], f"{prefix}!{old['_id']}"
+        if not args.dry_run:
+            path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n",
+                            encoding="utf-8")
+        written.append(f"{directory.name}/{path.name}" if directory != out_dir else path.name)
+        return True
+
     for entry in entries:
         doc = build(entry)
         if index:
@@ -114,15 +136,11 @@ def main(argv=None):
                     continue
                 warnings.append(f"{doc['name']}: also in the system but differs "
                                 f"({'; '.join(diffs)}) - written")
-        path = out_dir / f"{slugify(doc['name'])}.json"
-        if path.exists():
-            warnings.append(f"{doc['name']}: {path.name} already exists - skipped "
-                            "(delete the file first to re-import)")
-            continue
-        if not args.dry_run:
-            path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n",
-                            encoding="utf-8")
-        written.append(path.name)
+        emit(doc, out_dir)
+        if args.type == "patrons":
+            table = schema.boon_table_doc(entry)
+            if table:
+                emit(table, REPO_ROOT / "data" / "rollable-tables")
 
     verb = "would write" if args.dry_run else "wrote"
     print(f"{len(entries)} entrie(s) parsed; {verb} {len(written)} file(s) to {out_dir}")

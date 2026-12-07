@@ -5,7 +5,11 @@
   "type": "Patron",
   "img": "icons/svg/eye.svg",
   "system": {
-    "description": "<p>A chaotic Old God. The Deceiver who wins with wit and wile.</p><p>The wolf who disguises himself as a sheep. Loki is glib and infuriating; his words cut like steel, and his laughter howls like a gale. His followers do not seek rest in the halls of Valhalla, for they know it will fall when Ragnarok comes.</p><h3>Loki Boons</h3><table><tr><th>2d6</th><th>Effect (10-11 duplicate = reroll, 3-7 duplicate = +2 rounds)</th></tr><tr><td>2</td><td>1/day, turn invisible for 3 rounds (reroll if duplicate)</td></tr><tr><td>3-7</td><td>Create an illusory duplicate of yourself for up to 5 rds/day</td></tr><tr><td>8-9</td><td>+2 to Dexterity or Charisma stat or +1 to weapon damage</td></tr><tr><td>10-11</td><td>If you use a luck token on a DEX/CHA check, regain it</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Weave a potent lie that sows dismay, confusion, and chaos.</p><p>2. Steal a powerful artifact from where it is carefully guarded.</p><p>3. Slay a mighty foe using trickery and deception.</p><h3>In the Reaches</h3><p>All nords treat worshippers of Loki with a measure of caution.</p><p>The trickster god eventually betrays everyone, for that is his nature; only a fool would blindly trust one of his devotees. Still, Loki is an Old God, and the nords hold deep respect for his guile.</p>"
+    "description": "<p>A chaotic Old God. The Deceiver who wins with wit and wile.</p><p>The wolf who disguises himself as a sheep. Loki is glib and infuriating; his words cut like steel, and his laughter howls like a gale. His followers do not seek rest in the halls of Valhalla, for they know it will fall when Ragnarok comes.</p><h3>Demands</h3><p>1. Weave a potent lie that sows dismay, confusion, and chaos.</p><p>2. Steal a powerful artifact from where it is carefully guarded.</p><p>3. Slay a mighty foe using trickery and deception.</p><h3>In the Reaches</h3><p>All nords treat worshippers of Loki with a measure of caution.</p><p>The trickster god eventually betrays everyone, for that is his nature; only a fool would blindly trust one of his devotees. Still, Loki is an Old God, and the nords hold deep respect for his guile.</p>",
+    "boonTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.wTW52n92s4fgJXMm",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

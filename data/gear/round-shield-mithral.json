@@ -26,6 +26,9 @@
       "slots_used": 0,
       "per_slot": 1,
       "free_carry": 0
+    },
+    "source": {
+      "title": "shadowdark-custom-content"
     }
   },
   "effects": [],

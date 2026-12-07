@@ -15,7 +15,7 @@ packs. Embedded items only need `_id`.
 import html
 import re
 
-from .ids import foundry_id, stable_id
+from .ids import foundry_id, module_id, module_source, stable_id
 from .textutil import paragraphs_to_html
 
 
@@ -23,7 +23,13 @@ from .textutil import paragraphs_to_html
 # generic wrappers
 
 
+def _tag_source(system):
+    """Tag a document as belonging to the module's single source."""
+    return {**system, "source": {"title": module_source()}}
+
+
 def _base_item(name, item_type, system, img):
+    system = _tag_source(system)
     _id = foundry_id()
     return {
         "_id": _id,
@@ -41,6 +47,7 @@ def _base_item(name, item_type, system, img):
 
 
 def _embedded_item(name, item_type, system, img):
+    system = _tag_source(system)
     return {
         "_id": foundry_id(),
         "name": name,
@@ -55,6 +62,7 @@ def _embedded_item(name, item_type, system, img):
 
 
 def _base_actor(name, actor_type, system, items, img):
+    system = _tag_source(system)
     _id = foundry_id()
     return {
         "_id": _id,
@@ -114,7 +122,6 @@ def property_doc(entry):
         "description": paragraphs_to_html(entry.get("description", [])),
         "itemType": entry["item_type"],
         "properties": [],
-        "source": {"title": "western-reaches"},
     }
     doc = _base_item(entry["name"], "Property", system,
                      "icons/sundries/documents/document-torn-diagram-tan.webp")
@@ -257,13 +264,63 @@ def deity_doc(entry):
     return _base_item(entry["name"], "Deity", system, "icons/svg/angel.svg")
 
 
+def boon_table_id(patron_name):
+    return stable_id(f"rolltable:patron-boons:{patron_name}")
+
+
 def patron_doc(entry):
     description = paragraphs_to_html(entry.get("description", [])) + "".join(
         _table_html(t) for t in entry.get("tables", []))
     system = {
         "description": description,
     }
+    if entry.get("boons"):
+        system["boonTable"] = (f"Compendium.{module_id()}.rollable-tables.RollTable."
+                               f"{boon_table_id(entry['name'])}")
     return _base_item(entry["name"], "Patron", system, "icons/svg/eye.svg")
+
+
+def boon_table_doc(entry):
+    """The patron's boon table as a RollTable (None if the page has none).
+
+    IDs are derived from the patron name so the patron's boonTable link
+    survives re-imports. Results are plain text: the system's own boon
+    tables link Talent documents, which this module doesn't have.
+    """
+    boons = entry.get("boons")
+    if not boons:
+        return None
+    table_id = boon_table_id(entry["name"])
+    results = []
+    for i, (low, high, text) in enumerate(boons["rows"]):
+        result_id = stable_id(f"{table_id}:{i}")
+        results.append({
+            "_id": result_id,
+            "_key": f"!tables.results!{table_id}.{result_id}",
+            "type": "text",
+            "name": "",
+            "description": text,
+            "img": "icons/svg/d20-black.svg",
+            "range": [low, high],
+            "weight": 1,
+            "drawn": False,
+            "flags": {},
+        })
+    return {
+        "_id": table_id,
+        "_key": f"!tables!{table_id}",
+        "name": f"Patron Boons: {entry['name']}",
+        "img": "icons/svg/d20-black.svg",
+        "description": boons["note"],
+        "formula": boons["formula"],
+        "replacement": True,
+        "displayRoll": True,
+        "results": results,
+        "folder": None,
+        "sort": 0,
+        "ownership": {"default": 0},
+        "flags": {},
+    }
 
 
 # ---------------------------------------------------------------------------

@@ -5,7 +5,11 @@
   "type": "Patron",
   "img": "icons/svg/eye.svg",
   "system": {
-    "description": "<p>The Jeweled Snake, the Rainbow King. Oatali is a primeval force born of the jungle itself, making him the mightiest and most ancient genius loci in all the Reaches. As long as the jungle endures, so too will Oatali embody its riot of bejeweled colors, its ferocious strength, and its abundance of life and death.</p><h3>Oatali Boons</h3><table><tr><th>2d6</th><th>Effect (2 duplicate = +1 use per day, 8-9 = reroll if all taken)</th></tr><tr><td>2</td><td>1/day, turn into a couatl for 5 rounds</td></tr><tr><td>3-7</td><td>Gain +2 to one stat or the ability to walk on water</td></tr><tr><td>8-9</td><td>You are immune to: 1. fire, 2. poison, or 3. electricity</td></tr><tr><td>10-11</td><td>You sprout multi-hued, iridescent scales and gain +1 AC</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Commune peacefully with a powerful creature of the jungle.</p><p>2. Bring ferocious death to those who would harm the jungle.</p><p>3. Leave a worthy offering to Oatali beneath a rainbow&#x27;s arc.</p><h3>In the Reaches</h3><p>Before knowledge of the Nine gods came to the jungle, there was Oatali. In the times of snake- men and star-things, before mankind crawled from the mud, there was Oatali. All those of the jungle revere him; it has always been and will always be.</p>"
+    "description": "<p>The Jeweled Snake, the Rainbow King. Oatali is a primeval force born of the jungle itself, making him the mightiest and most ancient genius loci in all the Reaches. As long as the jungle endures, so too will Oatali embody its riot of bejeweled colors, its ferocious strength, and its abundance of life and death.</p><h3>Demands</h3><p>1. Commune peacefully with a powerful creature of the jungle.</p><p>2. Bring ferocious death to those who would harm the jungle.</p><p>3. Leave a worthy offering to Oatali beneath a rainbow&#x27;s arc.</p><h3>In the Reaches</h3><p>Before knowledge of the Nine gods came to the jungle, there was Oatali. In the times of snake- men and star-things, before mankind crawled from the mud, there was Oatali. All those of the jungle revere him; it has always been and will always be.</p>",
+    "boonTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.bwL0oPVYVqQH4YQx",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

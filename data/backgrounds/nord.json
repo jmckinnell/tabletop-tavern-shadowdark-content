@@ -5,7 +5,10 @@
   "type": "Background",
   "img": "icons/svg/village.svg",
   "system": {
-    "description": "<p>A warrior clan from the Isles of Andrik raised you</p>"
+    "description": "<p>A warrior clan from the Isles of Andrik raised you</p>",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

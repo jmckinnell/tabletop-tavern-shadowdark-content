@@ -11,7 +11,7 @@
  */
 
 import { compilePack } from "@foundryvtt/foundryvtt-cli";
-import { cpSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -26,20 +26,39 @@ const PACKS = [
   "gear",
   "magic-items",
   "properties",
+  "rollable-tables",
   "deities",
 ];
 
+const manifest = JSON.parse(
+  readFileSync(path.join(root, "module", "module.json"), "utf8")
+);
+// The module's single source: the system filters content by system.source.title
+// and lists sources registered under flags.shadowdark.sources.
+const SOURCE = Object.keys(manifest.flags.shadowdark.sources)[0];
+
 /**
- * Embedded documents (an actor's items) are stored under their own keys in a
- * pack, "!actors.items!<actorId>.<itemId>". The JSON library only needs the
- * top-level _key, so fill the embedded ones in here.
+ * Prepares each document for packing:
+ *  - embedded documents (an actor's items, a table's results) are stored under
+ *    their own keys, "!actors.items!<actorId>.<itemId>" and
+ *    "!tables.results!<tableId>.<resultId>". The JSON library only needs the
+ *    top-level _key, so fill the embedded ones in here.
+ *  - every item and actor is tagged with the module's source so the whole
+ *    module filters as one source, whatever the JSON says.
  */
-function addEmbeddedKeys(doc) {
+function prepareDocument(doc) {
   if (doc._key?.startsWith("!actors!") && Array.isArray(doc.items)) {
     for (const item of doc.items) {
       item._key ??= `!actors.items!${doc._id}.${item._id}`;
+      if (item.system) item.system.source = { ...item.system.source, title: SOURCE };
     }
   }
+  if (doc._key?.startsWith("!tables!") && Array.isArray(doc.results)) {
+    for (const result of doc.results) {
+      result._key ??= `!tables.results!${doc._id}.${result._id}`;
+    }
+  }
+  if (doc.system) doc.system.source = { ...doc.system.source, title: SOURCE };
 }
 
 for (const pack of PACKS) {
@@ -49,7 +68,7 @@ for (const pack of PACKS) {
   rmSync(dest, { recursive: true, force: true });
   const count = readdirSync(src).filter((f) => f.endsWith(".json")).length;
   console.log(`compiling ${pack} (${count} documents)`);
-  await compilePack(src, dest, { log: false, recursive: true, transformEntry: addEmbeddedKeys });
+  await compilePack(src, dest, { log: false, recursive: true, transformEntry: prepareDocument });
 }
 console.log("done.");
 

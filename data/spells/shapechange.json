@@ -14,7 +14,10 @@
       "type": "focus",
       "value": -1
     },
-    "range": "self"
+    "range": "self",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

@@ -14,7 +14,10 @@
       "type": "rounds",
       "value": 10
     },
-    "range": "1 mile"
+    "range": "1 mile",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

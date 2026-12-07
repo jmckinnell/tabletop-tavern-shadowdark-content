@@ -5,7 +5,11 @@
   "type": "Patron",
   "img": "icons/svg/eye.svg",
   "system": {
-    "description": "<p>Obe-Ixx is the first vampire and a fearsome warlord who once brought the Reaches to its knees with her armies of undead warriors. She will return the Azarummian empire to its former glory one day, and her generals will stand beside her in honor when she finally takes her throne as the Queen of Night.</p><h3>Obe-ixx Boons</h3><table><tr><th>2d6</th><th>Effect</th></tr><tr><td>2</td><td>You gain +2 upgrades for your warbands (see pg. 250)</td></tr><tr><td>3-7</td><td>Gain an additional warband of skeletons (free to maintain)</td></tr><tr><td>8-9</td><td>Your warbands each gain a LV (+8 HP, +1 attack bonus)</td></tr><tr><td>10-11</td><td>You can command 1 additional warband (see pg. 248)</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Destroy an army in battle and bask in your foes&#x27; lamentations.</p><p>2. Find a vampire and persuade it into an alliance with you.</p><p>3. Enact a dark ritual or rite that enhances your power.</p><h3>In the Reaches</h3><p>Obe-Ixx has been known by many names and many dark legends throughout her millennia walking the earth. She hasn&#x27;t been seen in centuries and is fading into distant myth, yet her vile deeds still haunt the oldest songs and stories.</p>"
+    "description": "<p>Obe-Ixx is the first vampire and a fearsome warlord who once brought the Reaches to its knees with her armies of undead warriors. She will return the Azarummian empire to its former glory one day, and her generals will stand beside her in honor when she finally takes her throne as the Queen of Night.</p><h3>Demands</h3><p>1. Destroy an army in battle and bask in your foes&#x27; lamentations.</p><p>2. Find a vampire and persuade it into an alliance with you.</p><p>3. Enact a dark ritual or rite that enhances your power.</p><h3>In the Reaches</h3><p>Obe-Ixx has been known by many names and many dark legends throughout her millennia walking the earth. She hasn&#x27;t been seen in centuries and is fading into distant myth, yet her vile deeds still haunt the oldest songs and stories.</p>",
+    "boonTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.Bcf8G5wLweRp5QEB",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

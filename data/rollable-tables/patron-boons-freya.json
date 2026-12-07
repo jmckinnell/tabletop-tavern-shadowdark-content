@@ -1,0 +1,93 @@
+{
+  "_id": "ytYov1x8zNlGCnIO",
+  "_key": "!tables!ytYov1x8zNlGCnIO",
+  "name": "Patron Boons: Freya",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 duplicate = reroll",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "thC6qKzYweOyYRBy",
+      "_key": "!tables.results!ytYov1x8zNlGCnIO.thC6qKzYweOyYRBy",
+      "type": "text",
+      "name": "",
+      "description": "When you use a luck token, add +1d4 to the roll",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eafextFHbpdlXWCU",
+      "_key": "!tables.results!ytYov1x8zNlGCnIO.eafextFHbpdlXWCU",
+      "type": "text",
+      "name": "",
+      "description": "Gain +1 to melee or ranged attacks and damage",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8b94sAbxQA485FNz",
+      "_key": "!tables.results!ytYov1x8zNlGCnIO.8b94sAbxQA485FNz",
+      "type": "text",
+      "name": "",
+      "description": "+2 to Charisma or Wisdom stat or +1 to spellcasting checks",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "SB87EG7kGsClUCY7",
+      "_key": "!tables.results!ytYov1x8zNlGCnIO.SB87EG7kGsClUCY7",
+      "type": "text",
+      "name": "",
+      "description": "Learn a seer spell, tier = half your level. Cast it with WIS",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dhM2evSfmcG39gYI",
+      "_key": "!tables.results!ytYov1x8zNlGCnIO.dhM2evSfmcG39gYI",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

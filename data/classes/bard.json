@@ -10,7 +10,10 @@
     "armor": [],
     "weapons": [],
     "talents": [],
-    "titles": []
+    "titles": [],
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
   },
   "effects": [],
   "folder": null,

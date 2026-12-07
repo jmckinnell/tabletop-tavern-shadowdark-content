@@ -1,0 +1,93 @@
+{
+  "_id": "zsgsGkG5QgcagSxq",
+  "_key": "!tables!zsgsGkG5QgcagSxq",
+  "name": "Patron Boons: Krraktanamak",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 and 10-11 duplicate = reroll",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "FjDi4SOrvY6JXeMv",
+      "_key": "!tables.results!zsgsGkG5QgcagSxq.FjDi4SOrvY6JXeMv",
+      "type": "text",
+      "name": "",
+      "description": "You grow functional gills and can swim effortlessly",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "evez0YN9qWJmeeOm",
+      "_key": "!tables.results!zsgsGkG5QgcagSxq.evez0YN9qWJmeeOm",
+      "type": "text",
+      "name": "",
+      "description": "Your skin hardens; gain +1 AC (reroll if at +3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "x3mvTO1ElllovZY3",
+      "_key": "!tables.results!zsgsGkG5QgcagSxq.x3mvTO1ElllovZY3",
+      "type": "text",
+      "name": "",
+      "description": "+2 to Strength or Constitution stat or +1 to melee attacks",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Wd9ntVpbaryZse8E",
+      "_key": "!tables.results!zsgsGkG5QgcagSxq.Wd9ntVpbaryZse8E",
+      "type": "text",
+      "name": "",
+      "description": "Your arm turns into a crab claw you can wield (melee, d8)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "v0gQPlqxbykTMT6C",
+      "_key": "!tables.results!zsgsGkG5QgcagSxq.v0gQPlqxbykTMT6C",
+      "type": "text",
+      "name": "",
+      "description": "Choose one option or 2 points to distribute to stats",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}
