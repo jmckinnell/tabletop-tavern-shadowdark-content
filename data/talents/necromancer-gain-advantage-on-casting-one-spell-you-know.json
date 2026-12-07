@@ -1,0 +1,23 @@
+{
+  "_id": "YaQs1Q5uag1Kugae",
+  "_key": "!items!YaQs1Q5uag1Kugae",
+  "name": "Gain advantage on casting one spell you know",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Gain advantage on casting one spell you know</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "XPcCmZoTeT6QERNW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

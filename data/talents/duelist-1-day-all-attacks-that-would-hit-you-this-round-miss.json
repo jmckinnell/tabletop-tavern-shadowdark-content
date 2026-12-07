@@ -1,0 +1,23 @@
+{
+  "_id": "ECOcP8e9pDu0AhHN",
+  "_key": "!items!ECOcP8e9pDu0AhHN",
+  "name": "1/day, all attacks that would hit you this round miss...",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>1/day, all attacks that would hit you this round miss instead</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "X65NxcOxD4T24kqJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -5,12 +5,165 @@
   "type": "Class",
   "img": "icons/svg/combat.svg",
   "system": {
-    "description": "<p>Green-clad knights of the deep wood with armor of antler and bone. Protectors of Gede&#x27;s realm from the unnatural, the demonic, and the destructive.</p><p>Weapons: Bastard sword, crossbow, dagger, greataxe, greatsword, handaxe, spear, staff</p><p>Armor: All armor and shields</p><p>Hit Points: 1d6 per level</p><p>Deity. Your deity is Gede.</p><p>Languages. You know Sylvan.</p><p>Rooted. 3/day, activate on your turn. Negate all damage you take until your next turn begins.</p><p>Spellcasting. You can cast druid spells you know (see pg. 166).</p><p>Each time you gain a level, you choose new druid spells to learn according to the Druid Spells Known table.</p><p>You use your Wisdom modifier to cast druid spells. The DC is 10 + the spell&#x27;s tier.</p><p>If you fail a spellcasting check, you can&#x27;t cast that spell again until you complete a rest. If you roll a natural 1 on a spellcasting check, you can&#x27;t cast that spell again until you complete penance in accordance with Gede&#x27;s demands (see pg. 194).</p><h3>Green Knight Talents</h3><p>2d6 Effect (2 duplicate = +1 use per day)</p><table><tr><td>2</td><td>1/day, step into a tree and exit from another within far</td></tr><tr><td>3-6</td><td>+1 to melee or ranged attacks and damage</td></tr><tr><td>7-9</td><td>+2 to Strength, Dexterity, or Constitution stat</td></tr><tr><td>10-11</td><td>+2 to Wisdom stat or +1 to druid spellcasting checks</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table><h3>Druid Spells Known</h3><p>Spells Known By Spell Tier</p><p>Level 1 2 3</p><table><tr><td>1</td><td>-</td><td>-</td><td>-</td></tr><tr><td>2</td><td>1</td><td>-</td><td>-</td></tr><tr><td>3</td><td>2</td><td>-</td><td>-</td></tr><tr><td>4</td><td>3</td><td>-</td><td>-</td></tr><tr><td>5</td><td>3</td><td>1</td><td>-</td></tr><tr><td>6</td><td>3</td><td>2</td><td>-</td></tr><tr><td>7</td><td>3</td><td>3</td><td>-</td></tr><tr><td>8</td><td>3</td><td>3</td><td>1</td></tr><tr><td>9</td><td>3</td><td>3</td><td>2</td></tr><tr><td>10</td><td>3</td><td>3</td><td>3</td></tr></table>",
-    "hitPoints": "1d6",
+    "alignment": "",
+    "allArmor": true,
+    "allMeleeWeapons": false,
+    "allRangedWeapons": false,
+    "allWeapons": false,
     "armor": [],
-    "weapons": [],
-    "talents": [],
-    "titles": [],
+    "classAbilities": [
+      "Compendium.shadowdark-custom-content.class-abilities.Item.E11psllo50FASfDS"
+    ],
+    "classAbilityChoiceCount": 0,
+    "classAbilityChoices": [],
+    "classTalentTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.fDCf4Rux5x2EIqIP",
+    "description": "<p>Green-clad knights of the deep wood with armor of antler and bone. Protectors of Gede&#x27;s realm from the unnatural, the demonic, and the destructive.</p>",
+    "hitPoints": "d6",
+    "languages": {
+      "common": 0,
+      "fixed": [
+        "Compendium.shadowdark.languages.Item.Lf6kATbC1uNPLnPi"
+      ],
+      "rare": 0,
+      "select": 0,
+      "selectOptions": []
+    },
+    "patron": {
+      "required": false,
+      "startingBoons": 0
+    },
+    "properties": [],
+    "spellcasting": {
+      "ability": "wis",
+      "baseDifficulty": 10,
+      "class": "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs",
+      "spellsknown": {
+        "1": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "2": {
+          "1": 1,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "3": {
+          "1": 2,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "4": {
+          "1": 3,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "5": {
+          "1": 3,
+          "2": 1,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "6": {
+          "1": 3,
+          "2": 2,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "7": {
+          "1": 3,
+          "2": 3,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "8": {
+          "1": 3,
+          "2": 3,
+          "3": 1,
+          "4": null,
+          "5": null
+        },
+        "9": {
+          "1": 3,
+          "2": 3,
+          "3": 2,
+          "4": null,
+          "5": null
+        },
+        "10": {
+          "1": 3,
+          "2": 3,
+          "3": 3,
+          "4": null,
+          "5": null
+        }
+      }
+    },
+    "talentChoiceCount": 0,
+    "talentChoices": [],
+    "talents": [
+      "Compendium.shadowdark-custom-content.talents.Item.isOQLy0F2qYYY5WI",
+      "Compendium.shadowdark-custom-content.talents.Item.7f4W9hwuKWbNqMrL",
+      "Compendium.shadowdark-custom-content.talents.Item.QFg2qzvWOba6l4rp"
+    ],
+    "titles": [
+      {
+        "from": 1,
+        "to": 2,
+        "lawful": "Sapling",
+        "chaotic": "Weed",
+        "neutral": "Seedling"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "lawful": "Summer Sun",
+        "chaotic": "Winter Wind",
+        "neutral": "Spring Rain"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "lawful": "Verdant Knight",
+        "chaotic": "Blighted Knight",
+        "neutral": "Rose Knight"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "lawful": "Master of Trees",
+        "chaotic": "Master of Thorns",
+        "neutral": "Master of Roots"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "lawful": "Mighty Oak",
+        "chaotic": "Weeping Willow",
+        "neutral": "Wise Elm"
+      }
+    ],
+    "weapons": [
+      "Compendium.shadowdark.gear.Item.1T8oUkfkBtYTLNF3",
+      "Compendium.shadowdark.gear.Item.eeVEJexfirwWzOVu",
+      "Compendium.shadowdark.gear.Item.C3mc5OlKPSJNMrng",
+      "Compendium.shadowdark.gear.Item.9Pnhl6SOsbf6qDmt",
+      "Compendium.shadowdark.gear.Item.eqUuf9OGupuGPsBM",
+      "Compendium.shadowdark.gear.Item.3DxwBvjceq0FxcsC",
+      "Compendium.shadowdark.gear.Item.brIFMH0sOVmqX02N",
+      "Compendium.shadowdark.gear.Item.9eTpsuEuzL3Vaxge"
+    ],
     "source": {
       "title": "shadowdark-custom-content"
     }

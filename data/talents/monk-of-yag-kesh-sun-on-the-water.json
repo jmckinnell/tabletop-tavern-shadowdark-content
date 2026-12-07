@@ -1,0 +1,23 @@
+{
+  "_id": "o9UcteBL3K5E4POb",
+  "_key": "!items!o9UcteBL3K5E4POb",
+  "name": "Sun On The Water",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Once per day, when a melee or ranged attack misses you, reflect the attack back at the source using the attacker&#x27;s bonus.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "kCW3U9lR76vPOHf7",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

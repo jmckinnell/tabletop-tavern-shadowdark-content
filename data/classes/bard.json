@@ -5,12 +5,169 @@
   "type": "Class",
   "img": "icons/svg/combat.svg",
   "system": {
-    "description": "<p>Bards are welcome wanderers and wise advisors; it is their task to protect and share knowledge handed down through the ages.</p><p>Weapons: Crossbow, dagger, mace, shortbow, shortsword, spear, staff</p><p>Armor: Leather armor, chainmail, shields</p><p>Hit Points: 1d6 per level</p><p>Languages. You know four additional common languages and one rare language.</p><p>Bardic Arts. You&#x27;re trained in oration, performing arts, lore, and diplomacy. You have advantage on related checks.</p><p>Fascinate (Focus). Make a DC 12 CHA check. On a success, you transfix all targets in near whose LV is equal to or less than 1 + half your level (round down). If you fail, excluding focus, you can&#x27;t use this again until you rest.</p><p>Inspire. Each day, you can grant a number of luck tokens equal to your Charisma modifier (min. 1).</p><p>Magical Dabbler. You can activate spell scrolls and wands using your Charisma modifier.</p><p>If you critically fail, roll a wizard mishap.</p><p>In place of making a talent roll, you may choose to find a random priest or wizard wand (you decide which type).</p><h3>Bard Talents</h3><p>2d6 Effect (2 duplicate = reroll)</p><table><tr><td>2</td><td>You have ADV on downtime checks (excluding carousing)</td></tr><tr><td>3-6</td><td>+1 to melee and ranged attacks or +1 to Fascinate rolls</td></tr><tr><td>7-9</td><td>+2 points to distribute to any stats</td></tr><tr><td>10-11</td><td>Add +2 to your group&#x27;s carousing event rolls</td></tr><tr><td>12</td><td>Choose a talent</td></tr></table>",
-    "hitPoints": "1d6",
-    "armor": [],
-    "weapons": [],
-    "talents": [],
-    "titles": [],
+    "alignment": "",
+    "allArmor": false,
+    "allMeleeWeapons": false,
+    "allRangedWeapons": false,
+    "allWeapons": false,
+    "armor": [
+      "Compendium.shadowdark.gear.Item.EoTEHXApVDS7rHfw",
+      "Compendium.shadowdark.gear.Item.DeqtKQQzI6HTYvV0",
+      "Compendium.shadowdark.gear.Item.UWp4WkkiaBMSXYPE",
+      "Compendium.shadowdark.gear.Item.RSNMsNqyV39N9C29"
+    ],
+    "classAbilities": [
+      "Compendium.shadowdark-custom-content.class-abilities.Item.uoJmgLkcjqfmKExb",
+      "Compendium.shadowdark-custom-content.class-abilities.Item.UOZ05wgbXhsNZXQH"
+    ],
+    "classAbilityChoiceCount": 0,
+    "classAbilityChoices": [],
+    "classTalentTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.udIHqUVjEl1rj0he",
+    "description": "<p>Bards are welcome wanderers and wise advisors; it is their task to protect and share knowledge handed down through the ages.</p>",
+    "hitPoints": "d6",
+    "languages": {
+      "common": 4,
+      "fixed": [],
+      "rare": 1,
+      "select": 0,
+      "selectOptions": []
+    },
+    "patron": {
+      "required": false,
+      "startingBoons": 0
+    },
+    "properties": [],
+    "spellcasting": {
+      "ability": "",
+      "baseDifficulty": 10,
+      "class": "__not_spellcaster__",
+      "spellsknown": {
+        "1": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "2": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "3": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "4": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "5": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "6": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "7": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "8": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "9": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "10": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        }
+      }
+    },
+    "talentChoiceCount": 0,
+    "talentChoices": [],
+    "talents": [
+      "Compendium.shadowdark-custom-content.talents.Item.BrpmP7DBkZWzMUiw",
+      "Compendium.shadowdark-custom-content.talents.Item.67ChjentwpP4hM9Y",
+      "Compendium.shadowdark-custom-content.talents.Item.dsy2zt8Gmc3hh7se",
+      "Compendium.shadowdark-custom-content.talents.Item.YewM05bn8lqPQldr"
+    ],
+    "titles": [
+      {
+        "from": 1,
+        "to": 2,
+        "lawful": "Storyteller",
+        "chaotic": "Guttersnipe",
+        "neutral": "Seeker"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "lawful": "Balladeer",
+        "chaotic": "Charlatan",
+        "neutral": "Witness"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "lawful": "Philosopher",
+        "chaotic": "Satirist",
+        "neutral": "Speaker"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "lawful": "Poet",
+        "chaotic": "Silvertongue",
+        "neutral": "Voice"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "lawful": "Master Poet",
+        "chaotic": "Doomspeaker",
+        "neutral": "Truthbearer"
+      }
+    ],
+    "weapons": [
+      "Compendium.shadowdark.gear.Item.eeVEJexfirwWzOVu",
+      "Compendium.shadowdark.gear.Item.C3mc5OlKPSJNMrng",
+      "Compendium.shadowdark.gear.Item.jGZyVuFJnW7QcBFX",
+      "Compendium.shadowdark.gear.Item.UfHAWj5weH111Bea",
+      "Compendium.shadowdark.gear.Item.KQTWQwznjK80gVEU",
+      "Compendium.shadowdark.gear.Item.brIFMH0sOVmqX02N",
+      "Compendium.shadowdark.gear.Item.9eTpsuEuzL3Vaxge"
+    ],
     "source": {
       "title": "shadowdark-custom-content"
     }

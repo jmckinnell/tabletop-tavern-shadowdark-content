@@ -1,0 +1,23 @@
+{
+  "_id": "nR9TYkwDstFuFhvE",
+  "_key": "!items!nR9TYkwDstFuFhvE",
+  "name": "+1 to any two stats (they can’t be the same)",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+1 to any two stats (they can’t be the same)</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "STgtgtzKtarNWaBH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

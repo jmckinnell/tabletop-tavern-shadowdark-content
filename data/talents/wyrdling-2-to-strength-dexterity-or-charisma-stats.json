@@ -1,0 +1,23 @@
+{
+  "_id": "AIqtTwYZavUVInXK",
+  "_key": "!items!AIqtTwYZavUVInXK",
+  "name": "+2 to Strength, Dexterity, or Charisma stats",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+2 to Strength, Dexterity, or Charisma stats</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "8XMjcuQU6TNP16EN",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

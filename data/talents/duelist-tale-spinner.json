@@ -1,0 +1,23 @@
+{
+  "_id": "tNV99hOW0sLSM8nM",
+  "_key": "!items!tNV99hOW0sLSM8nM",
+  "name": "Tale Spinner",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You may make a DC 15 CHA check. If you pass, unknown people around you believe you are famous and important for the remainder of your interaction with them.</p><p>The same individual cannot be fooled by this twice.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "UWYoMulYXN3DHP3c",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

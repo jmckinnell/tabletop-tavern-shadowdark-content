@@ -1,0 +1,23 @@
+{
+  "_id": "I362EBwH3CqcF416",
+  "_key": "!items!I362EBwH3CqcF416",
+  "name": "Gain an additional use of Hawk Eye per day",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Gain an additional use of Hawk Eye per day</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "VEzUoCVivpJOtWko",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

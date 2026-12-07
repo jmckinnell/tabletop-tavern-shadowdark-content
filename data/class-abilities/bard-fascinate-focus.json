@@ -1,0 +1,31 @@
+{
+  "_id": "uoJmgLkcjqfmKExb",
+  "_key": "!items!uoJmgLkcjqfmKExb",
+  "name": "Fascinate (Focus)",
+  "type": "Class Ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "ability": "cha",
+    "dc": 12,
+    "description": "<p>Make a DC 12 CHA check. On a success, you transfix all targets in near whose LV is equal to or less than 1 + half your level (round down). If you fail, excluding focus, you can&#x27;t use this again until you rest.</p>",
+    "group": "",
+    "limitedUses": false,
+    "loseOnFailure": false,
+    "lost": false,
+    "properties": [],
+    "uses": {
+      "available": 0,
+      "max": 0
+    },
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "XWpH7pm7KPmmYvXw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

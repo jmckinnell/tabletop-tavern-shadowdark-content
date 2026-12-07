@@ -1,0 +1,23 @@
+{
+  "_id": "ajtxzeFjq4kQHOZp",
+  "_key": "!items!ajtxzeFjq4kQHOZp",
+  "name": "Gain the ability to wield a new weapon or armor",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Gain the ability to wield a new weapon or armor</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "STgtgtzKtarNWaBH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

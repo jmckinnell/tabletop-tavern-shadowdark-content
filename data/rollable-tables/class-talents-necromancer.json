@@ -1,0 +1,98 @@
+{
+  "_id": "HRcPJBZ4xIzZVXuf",
+  "_key": "!tables!HRcPJBZ4xIzZVXuf",
+  "name": "Class Talents: Necromancer",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 repeat = additional use",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "jnr76jtYbY5sq0p1",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.jnr76jtYbY5sq0p1",
+      "type": "document",
+      "name": "The next time you die, you may return to life with full HP",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.ExO4PQRirYoBrQnh",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "K7VacWhtK1ZFe99n",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.K7VacWhtK1ZFe99n",
+      "type": "document",
+      "name": "+1 to your spellcasting checks or +1 to melee attacks",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.DtvWLEKxMB16yrSX",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "GGRbbkvHGkKYPYS1",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.GGRbbkvHGkKYPYS1",
+      "type": "document",
+      "name": "+2 to Strength, Constitution, or Charisma stat",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.o9tF2qaPiji7uKNd",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "n4QVCCgATtKzkKWU",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.n4QVCCgATtKzkKWU",
+      "type": "document",
+      "name": "Gain advantage on casting one spell you know",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.YaQs1Q5uag1Kugae",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "tfAKgYOGNI7tFcPo",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.tfAKgYOGNI7tFcPo",
+      "type": "document",
+      "name": "Choose a talent or +2 points to distribute to stats",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.vl3dQdQKXSDevMnh",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "4RxxTkkR3iacQN9k",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

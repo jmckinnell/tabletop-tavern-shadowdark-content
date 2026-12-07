@@ -1,0 +1,23 @@
+{
+  "_id": "t0PmHSAJWxKx0U1I",
+  "_key": "!items!t0PmHSAJWxKx0U1I",
+  "name": "Named Blade",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>At 1st level, you gain a sword of your choice. It is a +0 magic weapon.</p><p>It becomes a +1 weapon at 2nd level, +2 at 5th level, and +3 at 8th level.</p><p>When you reach 3rd level, it gains a random magic weapon benefit (see SD pg. 293).</p><p>If you lose your Named Blade, you can find another by completing a holy quest.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "JvPdlArsBdoDLvGt",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

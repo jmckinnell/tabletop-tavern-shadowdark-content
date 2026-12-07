@@ -1,0 +1,23 @@
+{
+  "_id": "t2uEmXOH110Au7Uy",
+  "_key": "!items!t2uEmXOH110Au7Uy",
+  "name": "Chivalric Oath",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You swear to act with integrity, humility, and chivalry. You must give honor and mercy to the deserving.</p><p>If you break this oath, you lose your Inspiring Presence and Named Blade talents until completing a holy quest of great challenge.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "JvPdlArsBdoDLvGt",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

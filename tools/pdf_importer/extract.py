@@ -91,8 +91,12 @@ def _is_section_heading(line, page_width) -> bool:
             and _line_size(line) < _TITLE_SIZE)
 
 
-def _region_lines(page, top, bottom, columns):
-    """Text lines in a vertical band, read column by column."""
+def _region_lines(page, top, bottom, columns, mark_bold=False):
+    """Text lines in a vertical band, read column by column.
+
+    With mark_bold, a line that starts in a bold font is prefixed "@@B ": in
+    class pages that is where a feature ("Languages.", "Weapons:") begins.
+    """
     out = []
     width = page.width / columns
     for i in range(columns):
@@ -103,7 +107,10 @@ def _region_lines(page, top, bottom, columns):
             # Drop quotes/attributions (big, non-heading), titles and footers.
             if _line_size(line) > _HEADING_SIZE or line["top"] > _FOOTER_TOP:
                 continue
-            out.append(line["text"].strip())
+            text = line["text"].strip()
+            if mark_bold and "Bold" in line["chars"][0]["fontname"]:
+                text = "@@B " + text
+            out.append(text)
     return out
 
 
@@ -130,7 +137,8 @@ def extract_class_text(pdf_path: str, pages: str | None = None) -> str:
                     break
             headings = [l for l in lines if _is_section_heading(l, page.width)]
             tops = [l["top"] for l in headings]
-            out.extend(_region_lines(page, 0, tops[0] if tops else page.height, 2))
+            out.extend(_region_lines(page, 0, tops[0] if tops else page.height, 2,
+                                     mark_bold=True))
             for i, h in enumerate(headings):
                 out.append(f"@@SECTION {h['text'].strip()}")
                 end = tops[i + 1] if i + 1 < len(tops) else page.height
@@ -460,4 +468,51 @@ def extract_item_table_text(pdf_path: str, pages: str | None = None) -> str:
                         continue
                     bold = "Bold" in l["chars"][0]["fontname"]
                     out.append(("@@ITEM " if bold else "") + l["text"].strip())
+    return "\n".join(out)
+
+
+# --- Class titles ----------------------------------------------------------
+#
+# "<CLASS> TITLES" tables: Level | Lawful | Chaotic | Neutral, left-aligned
+# with multi-word cells ("Stone Warrior"), so cells are cut at the x of each
+# header word. Output:
+#
+#   @@TITLES BARD
+#   @@TROW 1-2 | Storyteller | Guttersnipe | Seeker
+
+def extract_title_text(pdf_path: str, pages: str | None = None) -> str:
+    try:
+        import pdfplumber
+    except ImportError as exc:
+        raise SystemExit(
+            "pdfplumber is not installed. Run: py -m pip install -r tools/requirements.txt"
+        ) from exc
+
+    out: list[str] = []
+    with pdfplumber.open(pdf_path) as pdf:
+        numbers = (parse_page_spec(pages, len(pdf.pages)) if pages
+                   else range(1, len(pdf.pages) + 1))
+        for number in numbers:
+            page = pdf.pages[number - 1]
+            lines = page.extract_text_lines()
+            heads = [l for l in lines if _HEADING_SIZE < _line_size(l) < _TITLE_SIZE
+                     and l["text"].strip().endswith(" TITLES")]
+            for i, h in enumerate(heads):
+                end = heads[i + 1]["top"] if i + 1 < len(heads) else _FOOTER_TOP
+                words = [w for w in page.crop((0, h["bottom"], page.width, end)
+                                              ).extract_words()
+                         if w["bottom"] - w["top"] >= 5 and w["top"] <= _FOOTER_TOP]
+                rows = _word_lines(words)
+                if not rows:
+                    continue
+                starts = [w["x0"] - 3 for w in rows[0]]  # Level, Lawful, ...
+                out.append("@@TITLES " + h["text"].strip()[: -len(" TITLES")])
+                for row in rows[1:]:
+                    # Quotes under the last table are bigger text; stop there.
+                    if not re.match(r"^\d+-\d+$", row[0]["text"]):
+                        break
+                    cells = [[] for _ in starts]
+                    for w in row:
+                        cells[sum(1 for x in starts if w["x0"] >= x) - 1].append(w["text"])
+                    out.append("@@TROW " + " | ".join(" ".join(c) for c in cells))
     return "\n".join(out)

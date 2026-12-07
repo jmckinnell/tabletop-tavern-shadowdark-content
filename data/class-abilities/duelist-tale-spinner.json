@@ -1,0 +1,31 @@
+{
+  "_id": "khKnJ6ir1AIM0dAa",
+  "_key": "!items!khKnJ6ir1AIM0dAa",
+  "name": "Tale Spinner",
+  "type": "Class Ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "ability": "cha",
+    "dc": 15,
+    "description": "<p>You may make a DC 15 CHA check. If you pass, unknown people around you believe you are famous and important for the remainder of your interaction with them.</p><p>The same individual cannot be fooled by this twice.</p>",
+    "group": "",
+    "limitedUses": false,
+    "loseOnFailure": false,
+    "lost": false,
+    "properties": [],
+    "uses": {
+      "available": 0,
+      "max": 0
+    },
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "azTpZgKLcpZoyTQO",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

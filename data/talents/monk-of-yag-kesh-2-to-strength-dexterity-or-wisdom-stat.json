@@ -1,0 +1,23 @@
+{
+  "_id": "AoAJ0mcaZdUfzSVb",
+  "_key": "!items!AoAJ0mcaZdUfzSVb",
+  "name": "+2 to Strength, Dexterity or Wisdom stat",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+2 to Strength, Dexterity or Wisdom stat</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "nLrZBcvDqDEBEogO",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

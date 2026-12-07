@@ -5,12 +5,163 @@
   "type": "Class",
   "img": "icons/svg/combat.svg",
   "system": {
-    "description": "<p>Swift horse riders who race across the Steppes like wolf packs. They are trained in the deadly Kyzian archery style.</p><p>Weapons: Dagger, longbow, shortbow, sling, scimitar</p><p>Armor: Leather armor</p><p>Hit Points: 1d6 per level</p><p>Hawk Eye. Three times per day, add 1 + half your level (round down) to your next ranged attack and its damage roll.</p><p>Kyzian Quiver. One of your arrow quivers can hold up to 80 arrows while only occupying one gear slot.</p><p>Mount. You have a warhorse with a lovely demeanor (pg.</p><p>114). It comes when you call.</p><p>You can only have one such mount at a time.</p><p>Your mount has additional levels equal to half your level (round down).</p><p>While riding your mount in combat, you are not slowed by difficult terrain.</p><p>If you lose your mount, you can use your downtime to acquire and train another warhorse.</p><p>Pass a DC 15 CHA check for the new warhorse to become your mount. Lower the DC by one step with each attempt.</p><h3>Kyzian Archer Talents</h3><p>2d6 Effect</p><table><tr><td>2</td><td>The damage of one weapon type you wield becomes a d10</td></tr><tr><td>3-6</td><td>+1 to ranged attacks and damage</td></tr><tr><td>7-9</td><td>+2 to Strength, Dexterity, or Constitution stat</td></tr><tr><td>10-11</td><td>Gain an additional use of Hawk Eye per day</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table>",
-    "hitPoints": "1d6",
-    "armor": [],
-    "weapons": [],
-    "talents": [],
-    "titles": [],
+    "alignment": "",
+    "allArmor": false,
+    "allMeleeWeapons": false,
+    "allRangedWeapons": false,
+    "allWeapons": false,
+    "armor": [
+      "Compendium.shadowdark.gear.Item.EoTEHXApVDS7rHfw"
+    ],
+    "classAbilities": [
+      "Compendium.shadowdark-custom-content.class-abilities.Item.m5zLkELKrIINFYiT",
+      "Compendium.shadowdark-custom-content.class-abilities.Item.b9lzdnwDmuMrrIBr"
+    ],
+    "classAbilityChoiceCount": 0,
+    "classAbilityChoices": [],
+    "classTalentTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.7iumMbH6xrH1Owc2",
+    "description": "<p>Swift horse riders who race across the Steppes like wolf packs. They are trained in the deadly Kyzian archery style.</p>",
+    "hitPoints": "d6",
+    "languages": {
+      "common": 0,
+      "fixed": [],
+      "rare": 0,
+      "select": 0,
+      "selectOptions": []
+    },
+    "patron": {
+      "required": false,
+      "startingBoons": 0
+    },
+    "properties": [],
+    "spellcasting": {
+      "ability": "",
+      "baseDifficulty": 10,
+      "class": "__not_spellcaster__",
+      "spellsknown": {
+        "1": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "2": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "3": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "4": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "5": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "6": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "7": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "8": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "9": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "10": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        }
+      }
+    },
+    "talentChoiceCount": 0,
+    "talentChoices": [],
+    "talents": [
+      "Compendium.shadowdark-custom-content.talents.Item.tZJA9cY1hyVNy11K",
+      "Compendium.shadowdark-custom-content.talents.Item.CkJ4okoOvL5D0Nfi",
+      "Compendium.shadowdark-custom-content.talents.Item.0rKDPwXj4T0g6HXn"
+    ],
+    "titles": [
+      {
+        "from": 1,
+        "to": 2,
+        "lawful": "Feather",
+        "chaotic": "Stinger",
+        "neutral": "Talon"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "lawful": "Striker",
+        "chaotic": "Deadeye",
+        "neutral": "Hunter"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "lawful": "Fierce Wind",
+        "chaotic": "Frozen Wind",
+        "neutral": "Burning Wind"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "lawful": "Gold Arrow",
+        "chaotic": "Black Arrow",
+        "neutral": "Crimson Arrow"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "lawful": "Eagle",
+        "chaotic": "Scorpion",
+        "neutral": "Hawk"
+      }
+    ],
+    "weapons": [
+      "Compendium.shadowdark.gear.Item.C3mc5OlKPSJNMrng",
+      "Compendium.shadowdark.gear.Item.GzA5T0aewhouRsa3",
+      "Compendium.shadowdark.gear.Item.UfHAWj5weH111Bea",
+      "Compendium.shadowdark.gear.Item.FWgFPQDKkBiTMYhd",
+      "Compendium.shadowdark.gear.Item.DKBDkJ3LcRv8scLv"
+    ],
     "source": {
       "title": "shadowdark-custom-content"
     }

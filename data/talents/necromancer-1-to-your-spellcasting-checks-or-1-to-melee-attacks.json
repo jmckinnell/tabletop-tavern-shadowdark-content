@@ -1,0 +1,23 @@
+{
+  "_id": "DtvWLEKxMB16yrSX",
+  "_key": "!items!DtvWLEKxMB16yrSX",
+  "name": "+1 to your spellcasting checks or +1 to melee attacks",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+1 to your spellcasting checks or +1 to melee attacks</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "XPcCmZoTeT6QERNW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

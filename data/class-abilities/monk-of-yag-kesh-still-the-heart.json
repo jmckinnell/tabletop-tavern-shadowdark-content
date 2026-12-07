@@ -1,0 +1,31 @@
+{
+  "_id": "19OHJCxLTZutdmcQ",
+  "_key": "!items!19OHJCxLTZutdmcQ",
+  "name": "Still The Heart",
+  "type": "Class Ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "ability": "",
+    "dc": 0,
+    "description": "<p>You can stop your metabolism for a total number of rounds per day equal to your level.</p><p>You gain the following benefits for the duration:</p><p>• You do not need to breathe.</p><p>• Delay the onset of any poisons until this effect ends.</p><p>• If you drop to 0 HP, you do not fall unconscious or begin dying until this effect ends.</p>",
+    "group": "",
+    "limitedUses": true,
+    "loseOnFailure": false,
+    "lost": false,
+    "properties": [],
+    "uses": {
+      "available": 0,
+      "max": 0
+    },
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "cGkR6JhldN7F1bJy",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

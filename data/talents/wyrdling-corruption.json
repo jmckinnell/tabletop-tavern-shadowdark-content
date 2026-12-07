@@ -1,0 +1,23 @@
+{
+  "_id": "QxyuoTsF9IcKFH68",
+  "_key": "!items!QxyuoTsF9IcKFH68",
+  "name": "Corruption",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Roll one talent on the Corruption Table.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

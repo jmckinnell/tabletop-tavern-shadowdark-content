@@ -1,0 +1,23 @@
+{
+  "_id": "7dIfrE5LK0QgY1EO",
+  "_key": "!items!7dIfrE5LK0QgY1EO",
+  "name": "Lucksmith",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Whenever another player uses your luck token, they have advantage on the new roll.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "jzEUIiKVQYkEe3gQ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

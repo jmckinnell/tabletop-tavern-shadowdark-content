@@ -1,0 +1,31 @@
+{
+  "_id": "b9lzdnwDmuMrrIBr",
+  "_key": "!items!b9lzdnwDmuMrrIBr",
+  "name": "Mount",
+  "type": "Class Ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "ability": "cha",
+    "dc": 15,
+    "description": "<p>You have a warhorse with a lovely demeanor (pg.</p><p>114). It comes when you call.</p><p>You can only have one such mount at a time.</p><p>Your mount has additional levels equal to half your level (round down).</p><p>While riding your mount in combat, you are not slowed by difficult terrain.</p><p>If you lose your mount, you can use your downtime to acquire and train another warhorse.</p><p>Pass a DC 15 CHA check for the new warhorse to become your mount. Lower the DC by one step with each attempt.</p>",
+    "group": "",
+    "limitedUses": false,
+    "loseOnFailure": false,
+    "lost": false,
+    "properties": [],
+    "uses": {
+      "available": 0,
+      "max": 0
+    },
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "HjWK8M1NwH2hMMeM",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

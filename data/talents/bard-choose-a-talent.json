@@ -1,0 +1,23 @@
+{
+  "_id": "6iNq8NrokwTpeL1Y",
+  "_key": "!items!6iNq8NrokwTpeL1Y",
+  "name": "Choose a talent",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Choose a talent</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "Fm1uuxm6xFzpinab",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

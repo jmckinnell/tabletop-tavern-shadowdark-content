@@ -1,0 +1,23 @@
+{
+  "_id": "uz4nPwVGZQe0ui6m",
+  "_key": "!items!uz4nPwVGZQe0ui6m",
+  "name": "Trailblazer",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You are adept at exploring inhospitable, lost, or unknown places. You have advantage on the following tasks:</p><p>• Climbing</p><p>• Swimming</p><p>• Foraging</p><p>• Understanding unknown languages</p><p>• Avoiding or escaping natural terrain hazards</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "fR6ZvHDBHRXDpeCX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

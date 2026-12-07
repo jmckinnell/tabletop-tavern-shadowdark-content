@@ -1,0 +1,23 @@
+{
+  "_id": "sQXiis26WnSbPVqf",
+  "_key": "!items!sQXiis26WnSbPVqf",
+  "name": "Roll an extra hit points die this level",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Roll an extra hit points die this level</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "STgtgtzKtarNWaBH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

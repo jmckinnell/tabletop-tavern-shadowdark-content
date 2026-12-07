@@ -27,6 +27,8 @@ const PACKS = [
   "magic-items",
   "properties",
   "rollable-tables",
+  "class-abilities",
+  "talents",
   "deities",
 ];
 

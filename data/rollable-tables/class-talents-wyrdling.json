@@ -1,0 +1,98 @@
+{
+  "_id": "FVyFRhwO47exAmY6",
+  "_key": "!tables!FVyFRhwO47exAmY6",
+  "name": "Class Talents: Wyrdling",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "PB4liXsrSFbfc3Qy",
+      "_key": "!tables.results!FVyFRhwO47exAmY6.PB4liXsrSFbfc3Qy",
+      "type": "document",
+      "name": "Gain two new Corruption talents",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.83WEPemzHA3VajBm",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "MTxI5DrczoT1R6ay",
+      "_key": "!tables.results!FVyFRhwO47exAmY6.MTxI5DrczoT1R6ay",
+      "type": "document",
+      "name": "+2 to Strength, Dexterity, or Charisma stats",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.AIqtTwYZavUVInXK",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8mmJuVyvJTxLqw0D",
+      "_key": "!tables.results!FVyFRhwO47exAmY6.8mmJuVyvJTxLqw0D",
+      "type": "document",
+      "name": "Gain a new Corruption talent",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.jH2N7PgtPJbze5dj",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "tySWjHjlpxNY0ZsG",
+      "_key": "!tables.results!FVyFRhwO47exAmY6.tySWjHjlpxNY0ZsG",
+      "type": "document",
+      "name": "Gain +1 to attacks and damage rolls with your pseudopod",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.7vCCBvYnosKxBFBt",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ea5ZTXZcKasffmqq",
+      "_key": "!tables.results!FVyFRhwO47exAmY6.ea5ZTXZcKasffmqq",
+      "type": "document",
+      "name": "Choose a talent or +2 points to distribute to stats",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.2C4IZvybCaJlFHmy",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "4RxxTkkR3iacQN9k",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

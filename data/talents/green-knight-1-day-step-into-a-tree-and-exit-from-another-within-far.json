@@ -1,0 +1,23 @@
+{
+  "_id": "8aJLDgZu1ssKNhHw",
+  "_key": "!items!8aJLDgZu1ssKNhHw",
+  "name": "1/day, step into a tree and exit from another within far",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>1/day, step into a tree and exit from another within far</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "7SxaTIPZP7HEtMYB",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

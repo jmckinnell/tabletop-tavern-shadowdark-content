@@ -1,0 +1,23 @@
+{
+  "_id": "4NNGYDq3qEYIGU8x",
+  "_key": "!items!4NNGYDq3qEYIGU8x",
+  "name": "Add +2 to your group's carousing event rolls",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Add +2 to your group&#x27;s carousing event rolls</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "Fm1uuxm6xFzpinab",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,23 @@
+{
+  "_id": "JmHWvKlj8hyA6JlA",
+  "_key": "!items!JmHWvKlj8hyA6JlA",
+  "name": "Knowaguy",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You have advantage on checks related to interacting with commoners and sourcing favors.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "jzEUIiKVQYkEe3gQ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,23 @@
+{
+  "_id": "U1Pc0kErRkI8edrd",
+  "_key": "!items!U1Pc0kErRkI8edrd",
+  "name": "Choose a talent or +2 points to distribute to stats",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Choose a talent or +2 points to distribute to stats</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "UJcmtwQsDhoPYdGF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

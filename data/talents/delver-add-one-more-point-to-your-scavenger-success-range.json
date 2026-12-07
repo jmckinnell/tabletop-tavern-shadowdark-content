@@ -1,0 +1,23 @@
+{
+  "_id": "Uq4AVJi59W2YsuhV",
+  "_key": "!items!Uq4AVJi59W2YsuhV",
+  "name": "Add one more point to your Scavenger success range",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Add one more point to your Scavenger success range</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "UJcmtwQsDhoPYdGF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,23 @@
+{
+  "_id": "EWuRol3UxrM2bq14",
+  "_key": "!items!EWuRol3UxrM2bq14",
+  "name": "Roll an extra hit points die this level Learn any spell of...",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Roll an extra hit points die this level Learn any spell of a tier equal to half your level rounded 12 down (min. 1). Cast it using that class&#x27;s spellcasting stat</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "STgtgtzKtarNWaBH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

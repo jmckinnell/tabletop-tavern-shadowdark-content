@@ -1,0 +1,23 @@
+{
+  "_id": "PNpzZfZTwXQb2aqo",
+  "_key": "!items!PNpzZfZTwXQb2aqo",
+  "name": "River of Death",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Your spirit has walked in the eternal river, and you have learned to resist the pull of death. You do not die at 0 CON, and you roll a d6 for your death timer instead of a d4.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "WAJpackwC2b2PByS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

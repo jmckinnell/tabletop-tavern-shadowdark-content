@@ -1,0 +1,23 @@
+{
+  "_id": "hAF1rKE4Lad8ymBZ",
+  "_key": "!items!hAF1rKE4Lad8ymBZ",
+  "name": "Eye Of Yag-Kesh",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>While unarmored, add your Wisdom modifier (if positive) to your AC.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "kCW3U9lR76vPOHf7",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

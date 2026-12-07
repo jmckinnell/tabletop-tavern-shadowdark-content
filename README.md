@@ -102,6 +102,25 @@ holding a folder per tier. A spell several classes share goes in the first
 class's folder. Folder IDs are derived from the class and tier, so they are
 stable across re-imports.
 
+### Classes
+
+`--type classes --pages 34-73 --titles-pages 82-89` builds a full class, not
+just text:
+
+- **Class** - hit die, weapons and armor (UUID links to the system's gear, or
+  this module's own where the system lacks it), languages, spell list and
+  Spells Known table, and the Titles table.
+- **Talents** (`talents` pack) - one per class feature under `Class/<class>`,
+  and one per talent-table row under `Level/<class>`.
+- **Class Abilities** (`class-abilities` pack) - class features that are
+  activated (a DC check or limited uses), under a folder per class.
+- **Class Talents: <class>** (`rollable-tables`, folder "Class Talents") - the
+  2d6 talent table, each result linking its Talent.
+
+Talents are descriptions only; the system's own talents also carry Active
+Effects for their numeric bonuses, which aren't generated. Import gear before
+classes so module-only weapons (Rapier, Strikes...) can be linked.
+
 ### Spell classes
 
 A spell's `class` field links to class documents by UUID, as in the system.

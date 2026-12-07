@@ -107,6 +107,20 @@
       "path": "packs/rollable-tables",
       "type": "RollTable",
       "system": "shadowdark"
+    },
+    {
+      "name": "class-abilities",
+      "label": "Class Abilities",
+      "path": "packs/class-abilities",
+      "type": "Item",
+      "system": "shadowdark"
+    },
+    {
+      "name": "talents",
+      "label": "Talents",
+      "path": "packs/talents",
+      "type": "Item",
+      "system": "shadowdark"
     }
   ],
   "packFolders": [
@@ -115,16 +129,27 @@
       "sorting": "m",
       "color": "#3b2f4a",
       "packs": [
-        "classes",
-        "ancestries",
-        "backgrounds",
         "spells",
         "monsters",
         "gear",
         "magic-items",
         "properties",
-        "deities",
         "rollable-tables"
+      ],
+      "folders": [
+        {
+          "name": "Character Options",
+          "sorting": "m",
+          "color": "#4a3d5c",
+          "packs": [
+            "ancestries",
+            "backgrounds",
+            "class-abilities",
+            "classes",
+            "deities",
+            "talents"
+          ]
+        }
       ]
     }
   ]

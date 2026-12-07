@@ -174,9 +174,7 @@ def folder_docs_for(kind, entry):
 
 def _class_group(entry):
     """Spellcasters (have a spells-known table) vs everyone else."""
-    casters = any(t["title"].lower().endswith("spells known")
-                  for t in entry.get("tables", []))
-    return "Spellcasters" if casters else "Martial"
+    return "Spellcasters" if entry.get("spellcasting") else "Martial"
 
 
 def boon_table_folder_docs():
@@ -325,22 +323,200 @@ def _table_html(table):
     return f"{title}{head}<table>{''.join(body)}</table>{note}"
 
 
+def _uuid(pack, doc_id, kind="Item"):
+    return f"Compendium.{module_id()}.{pack}.{kind}.{doc_id}"
+
+
+def talent_id(class_name, kind, name):
+    return stable_id(f"talent:{class_name.lower()}:{kind}:{name.lower()}")
+
+
+def ability_id(class_name, name):
+    return stable_id(f"class-ability:{class_name.lower()}:{name.lower()}")
+
+
+def class_talent_table_id(class_name):
+    return stable_id(f"rolltable:class-talents:{class_name.lower()}")
+
+
+def _row_talent_name(text):
+    """Short name for a talent-table row: its first clause, capped in length."""
+    clause = re.split(r";|\.\s", text, maxsplit=1)[0].strip().rstrip(".,")
+    if len(clause) > 60:
+        clause = clause[:60].rsplit(" ", 1)[0] + "..."
+    return clause[:1].upper() + clause[1:]
+
+
+def _row_talents(entry):
+    """[(low, high, name, text)] for the class's talent table, names unique."""
+    seen, out = set(), []
+    for low, high, text in entry.get("talent_table", {}).get("rows", []):
+        name = _row_talent_name(text)
+        if name.lower() in seen:
+            name = f"{name} ({low}-{high})" if low != high else f"{name} ({low})"
+        seen.add(name.lower())
+        out.append((low, high, name, text))
+    return out
+
+
+def _spells_known(known):
+    """{level: [n per tier]} -> the system's {"1": {"1": n|None, ... "5"}}."""
+    return {str(level): {str(tier): (known.get(level, [])[tier - 1]
+                                     if tier <= len(known.get(level, [])) else None)
+                         for tier in range(1, 6)}
+            for level in range(1, 11)}
+
+
 def class_doc(entry):
+    name = entry["name"]
     description = paragraphs_to_html(entry.get("description", [])) + "".join(
         _table_html(t) for t in entry.get("tables", []))
+    sc = entry.get("spellcasting")
+    talents = [_uuid("talents", talent_id(name, "class", f["name"]))
+               for f in entry.get("features", [])]
+    abilities = [_uuid("class-abilities", ability_id(name, f["name"]))
+                 for f in entry.get("features", []) if f.get("active")]
     system = {
+        "alignment": "",
+        "allArmor": entry.get("all_armor", False),
+        "allMeleeWeapons": False,
+        "allRangedWeapons": False,
+        "allWeapons": entry.get("all_weapons", False),
+        "armor": entry.get("armor_uuids", []),
+        "classAbilities": abilities,
+        "classAbilityChoiceCount": 0,
+        "classAbilityChoices": [],
+        "classTalentTable": (_uuid("rollable-tables", class_talent_table_id(name), "RollTable")
+                             if entry.get("talent_table") else ""),
         "description": description,
-        "hitPoints": entry.get("hit_points", "1d4"),
-        # These are UUID lists in the Shadowdark system and must be linked
-        # by hand (or in the JSON) after import; a PDF cannot know the UUIDs
-        # of talents/weapons/armor documents in other compendia.
-        "armor": [],
-        "weapons": [],
-        "talents": [],
-        "titles": [],
+        "hitPoints": entry.get("hit_points", "d4"),
+        "languages": {"common": entry.get("languages", {}).get("common", 0),
+                      "fixed": entry.get("language_uuids", []),
+                      "rare": entry.get("languages", {}).get("rare", 0),
+                      "select": 0, "selectOptions": []},
+        "patron": {"required": False, "startingBoons": 0},
+        "properties": [],
+        "spellcasting": {
+            "ability": sc["ability"] if sc else "",
+            "baseDifficulty": 10,
+            "class": (sc.get("class_uuid", "") if sc else "__not_spellcaster__"),
+            "spellsknown": _spells_known(sc["known"] if sc else {}),
+        },
+        "talentChoiceCount": 0,
+        "talentChoices": [],
+        "talents": talents,
+        "titles": entry.get("titles", []),
+        "weapons": entry.get("weapon_uuids", []),
     }
-    return _with_folder(_base_item(entry["name"], "Class", system, "icons/svg/combat.svg"),
-                        "classes", _class_group(entry))
+    doc = _base_item(name, "Class", system, "icons/svg/combat.svg")
+    return _with_folder(doc, "classes", _class_group(entry))
+
+
+def _talent_doc(class_name, kind, name, text, talent_class, top, entry_name):
+    """A Talent in talents/<top>/<class> ('Class' features, 'Level' rolls)."""
+    paragraphs = text if isinstance(text, list) else [text]
+    doc = _base_item(name, "Talent", {
+        "description": paragraphs_to_html(paragraphs),
+        "level": 1 if talent_class == "class" else 0,
+        "properties": [],
+        "talentClass": talent_class,
+    }, "icons/svg/aura.svg")
+    doc["_id"] = talent_id(class_name, kind, name)
+    doc["_key"] = f"!items!{doc['_id']}"
+    doc["folder"] = _folder_id(f"talents:{top.lower()}", entry_name)
+    return doc
+
+
+def class_extras(entry):
+    """Documents a class page produces besides the Class itself:
+    {"talents": [...], "class-abilities": [...], "rollable-tables": [...]}."""
+    name = entry["name"]
+    out = {"talents": [], "class-abilities": [], "rollable-tables": []}
+
+    # Class features -> Talents (talentClass "class"); active ones also Abilities.
+    for f in entry.get("features", []):
+        out["talents"].append(_talent_doc(name, "class", f["name"], f["text"],
+                                          "class", "Class", name))
+        if f.get("active"):
+            body = " ".join(f["text"])
+            dc = re.search(r"DC (\d+) (STR|DEX|CON|INT|WIS|CHA)", body, re.IGNORECASE)
+            doc = _base_item(f["name"], "Class Ability", {
+                "ability": dc.group(2).lower() if dc else "",
+                "dc": int(dc.group(1)) if dc else 0,
+                "description": paragraphs_to_html(f["text"]),
+                "group": "",
+                "limitedUses": bool(re.search(
+                    r"per day|each day|once a day|once per|\d/day", body, re.IGNORECASE)),
+                "loseOnFailure": False,
+                "lost": False,
+                "properties": [],
+                "uses": {"available": 0, "max": 0},
+            }, "icons/svg/aura.svg")
+            doc["_id"] = ability_id(name, f["name"])
+            doc["_key"] = f"!items!{doc['_id']}"
+            out["class-abilities"].append(_with_folder(doc, "class-abilities", name))
+
+    # Talent table -> one Talent per row + the RollTable linking them.
+    rows = _row_talents(entry)
+    if rows:
+        table_id = class_talent_table_id(name)
+        results = []
+        for i, (low, high, tname, text) in enumerate(rows):
+            talent = _talent_doc(name, "row", tname, text, "level", "Level", name)
+            out["talents"].append(talent)
+            result_id = stable_id(f"{table_id}:{i}")
+            results.append({
+                "_id": result_id,
+                "_key": f"!tables.results!{table_id}.{result_id}",
+                "type": "document",
+                "name": tname,
+                "description": "",
+                "documentUuid": _uuid("talents", talent["_id"]),
+                "img": "icons/svg/d20-black.svg",
+                "range": [low, high],
+                "weight": 1,
+                "drawn": False,
+                "flags": {},
+            })
+        out["rollable-tables"].append({
+            "_id": table_id,
+            "_key": f"!tables!{table_id}",
+            "name": f"Class Talents: {name}",
+            "img": "icons/svg/d20-black.svg",
+            "description": entry["talent_table"]["note"],
+            "formula": entry["talent_table"]["formula"],
+            "replacement": True,
+            "displayRoll": True,
+            "results": results,
+            "folder": _folder_id("rollable-tables", "Class Talents"),
+            "sort": 0,
+            "ownership": {"default": 0},
+            "flags": {},
+        })
+    return out
+
+
+def class_extra_folders(entry):
+    """Folder documents, per pack, that class_extras(entry) needs."""
+    name = entry["name"]
+    out = {"talents": [], "class-abilities": [], "rollable-tables": []}
+    if entry.get("features"):
+        out["talents"] += [
+            _folder_doc(_folder_id("talents:class", "Class"), "Class", None,
+                        _FOLDER_COLORS["class"]),
+            _folder_doc(_folder_id("talents:class", name), name,
+                        _folder_id("talents:class", "Class"), _FOLDER_COLORS["tier"])]
+    if entry.get("talent_table"):
+        out["talents"] += [
+            _folder_doc(_folder_id("talents:level", "Level"), "Level", None,
+                        _FOLDER_COLORS["class"]),
+            _folder_doc(_folder_id("talents:level", name), name,
+                        _folder_id("talents:level", "Level"), _FOLDER_COLORS["tier"])]
+        out["rollable-tables"].append(
+            _simple_folder("rollable-tables", "Class Talents", "RollTable"))
+    if any(f.get("active") for f in entry.get("features", [])):
+        out["class-abilities"].append(_simple_folder("class-abilities", name))
+    return out
 
 
 def ancestry_doc(entry):

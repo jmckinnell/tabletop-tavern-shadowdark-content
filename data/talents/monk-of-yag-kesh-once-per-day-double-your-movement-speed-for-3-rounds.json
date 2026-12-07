@@ -1,0 +1,23 @@
+{
+  "_id": "3Ljs5aj3lebYEn0G",
+  "_key": "!items!3Ljs5aj3lebYEn0G",
+  "name": "Once per day, double your movement speed for 3 rounds",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Once per day, double your movement speed for 3 rounds</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "nLrZBcvDqDEBEogO",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

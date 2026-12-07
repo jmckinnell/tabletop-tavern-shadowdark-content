@@ -1,0 +1,23 @@
+{
+  "_id": "BrpmP7DBkZWzMUiw",
+  "_key": "!items!BrpmP7DBkZWzMUiw",
+  "name": "Bardic Arts",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You&#x27;re trained in oration, performing arts, lore, and diplomacy. You have advantage on related checks.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "EgfsOONvYEXE0Ah3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

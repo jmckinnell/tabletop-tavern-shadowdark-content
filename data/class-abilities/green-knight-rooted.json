@@ -1,0 +1,31 @@
+{
+  "_id": "E11psllo50FASfDS",
+  "_key": "!items!E11psllo50FASfDS",
+  "name": "Rooted",
+  "type": "Class Ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "ability": "",
+    "dc": 0,
+    "description": "<p>3/day, activate on your turn. Negate all damage you take until your next turn begins.</p>",
+    "group": "",
+    "limitedUses": true,
+    "loseOnFailure": false,
+    "lost": false,
+    "properties": [],
+    "uses": {
+      "available": 0,
+      "max": 0
+    },
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MpKrUUCdAqr2dGxq",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

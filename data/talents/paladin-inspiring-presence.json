@@ -1,0 +1,23 @@
+{
+  "_id": "P4rrVNWlOLWPrVMY",
+  "_key": "!items!P4rrVNWlOLWPrVMY",
+  "name": "Inspiring Presence",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Allies within near of you rise from dying on a roll of 18-20 and regain HP equal to your CHA bonus (min. 1).</p><p>Enemies within near of you lose immunity to morale checks.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "JvPdlArsBdoDLvGt",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

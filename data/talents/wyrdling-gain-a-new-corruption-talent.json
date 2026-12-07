@@ -1,0 +1,23 @@
+{
+  "_id": "jH2N7PgtPJbze5dj",
+  "_key": "!items!jH2N7PgtPJbze5dj",
+  "name": "Gain a new Corruption talent",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Gain a new Corruption talent</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "8XMjcuQU6TNP16EN",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

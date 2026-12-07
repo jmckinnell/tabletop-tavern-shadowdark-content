@@ -1,0 +1,23 @@
+{
+  "_id": "8V3I6pCeKC0e4SgH",
+  "_key": "!items!8V3I6pCeKC0e4SgH",
+  "name": "You gain 2 gear slots and an additional Trusty Gear",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You gain 2 gear slots and an additional Trusty Gear</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "UJcmtwQsDhoPYdGF",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}
