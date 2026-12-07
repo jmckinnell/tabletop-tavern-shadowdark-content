@@ -1,0 +1,178 @@
+{
+  "_id": "xGqwusz7CJcnoBt4",
+  "_key": "!tables!xGqwusz7CJcnoBt4",
+  "name": "Corruption Talents",
+  "img": "icons/svg/d20-black.svg",
+  "description": "<p>You may reroll duplicates</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "YjtP4gQzn4CqwcU6",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.YjtP4gQzn4CqwcU6",
+      "type": "document",
+      "name": "Mad Certainty",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.SicDqnGQExvmBGtA",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "V7War3sJH53oSCsa",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.V7War3sJH53oSCsa",
+      "type": "document",
+      "name": "Vicious Pseudopod",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.hrVVILJNpC7Xwaw0",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "BagZXtITI48z5jAm",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.BagZXtITI48z5jAm",
+      "type": "document",
+      "name": "Segmented Pseudopod",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.q6Y10M9ycsa1nFFK",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2wBMWwQPu3RdAaBG",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.2wBMWwQPu3RdAaBG",
+      "type": "document",
+      "name": "Fish Gills",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.SRw6OpiIBoLyfLZb",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ydT2iphvrQ7p1blu",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.ydT2iphvrQ7p1blu",
+      "type": "document",
+      "name": "Dorsal Hump",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.sIeCVNIdMquwQ7Jv",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "zPy2NdnaGwdlewdW",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.zPy2NdnaGwdlewdW",
+      "type": "document",
+      "name": "Thickened Skin",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.wWn6Hur91zrTzLfQ",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8nzPuuWGbt1EDhfB",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.8nzPuuWGbt1EDhfB",
+      "type": "document",
+      "name": "Fish Eyes",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.7bubyuN7kpHZYMru",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "x9gIIjbisn28HtPZ",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.x9gIIjbisn28HtPZ",
+      "type": "document",
+      "name": "Abominable Hunger",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.Q8sPxUewB91I11X6",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "aLQe5rTkX5Ad9crC",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.aLQe5rTkX5Ad9crC",
+      "type": "document",
+      "name": "Creepy Stillness",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.bbeugHChwWXA1CZ5",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "vIpTsgyTktuwcrBH",
+      "_key": "!tables.results!xGqwusz7CJcnoBt4.vIpTsgyTktuwcrBH",
+      "type": "document",
+      "name": "Evolution",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.pEPFA0BULpAGYtlV",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "4RxxTkkR3iacQN9k",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

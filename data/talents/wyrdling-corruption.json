@@ -5,7 +5,7 @@
   "type": "Talent",
   "img": "icons/svg/aura.svg",
   "system": {
-    "description": "<p>Roll one talent on the Corruption Table.</p>",
+    "description": "<p>Roll one talent on the @UUID[Compendium.shadowdark-custom-content.rollable-tables.RollTable.xGqwusz7CJcnoBt4]{Corruption Talents} table.</p>",
     "level": 1,
     "properties": [],
     "talentClass": "class",

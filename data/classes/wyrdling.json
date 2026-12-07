@@ -20,7 +20,7 @@
     "classAbilityChoiceCount": 0,
     "classAbilityChoices": [],
     "classTalentTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.FVyFRhwO47exAmY6",
-    "description": "<p>Those who have been called down into the dark, have listened to the gibbering of vile abominations, and have felt the rapturous presence of The Lost walking with them in the abyss.</p><h3>Pseudopod</h3><p>Weapon Cost Type Range Damage Properties Pseudopod - M N 1d6 F Finesse (F). You may use your STR or DEX when attacking with this weapon.</p><h3>Corruption</h3><p>d10 Effect (you may reroll duplicates)</p><p>Mad Certainty. You are immune to effects that target your</p><table><tr><td>1</td><td></td></tr><tr><td>2</td><td></td></tr><tr><td>3</td><td>mind or spirit, including The Chittering (GMWR pg. 70). Vicious Pseudopod. Your pseudopod sprouts barbs. Increase its damage die by one step (reroll if its die is d12). Segmented Pseudopod. Your pseudopod&#x27;s range increases to double near.</td></tr><tr><td>4</td><td>Fish Gills. You can breathe underwater.</td></tr><tr><td>5</td><td>Dorsal Hump. You permanently gain 1d6 hit points.</td></tr><tr><td>6</td><td>Thickened Skin. You gain +1 to your armor class.</td></tr><tr><td>7</td><td>Fish Eyes. You cannot be surprised (goblins reroll).</td></tr><tr><td>8</td><td></td></tr><tr><td>9</td><td>Abominable Hunger. Once a day, regain 2d6 HP by devouring humanoid flesh. +1 use each time rolled. Creepy Stillness. You gain ADV on DEX checks to hide and sneak.</td></tr><tr><td>10</td><td>Evolution. Distribute +3 points between your stats and HP.</td></tr></table>",
+    "description": "<p>Those who have been called down into the dark, have listened to the gibbering of vile abominations, and have felt the rapturous presence of The Lost walking with them in the abyss.</p>",
     "hitPoints": "d6",
     "languages": {
       "common": 0,
@@ -161,6 +161,7 @@
       "Compendium.shadowdark.gear.Item.JM2XN855QYNhgtre",
       "Compendium.shadowdark.gear.Item.eeVEJexfirwWzOVu",
       "Compendium.shadowdark.gear.Item.C3mc5OlKPSJNMrng",
+      "Compendium.shadowdark-custom-content.gear.Item.8cVlcC9RfIq7xeuo",
       "Compendium.shadowdark.gear.Item.UfHAWj5weH111Bea",
       "Compendium.shadowdark.gear.Item.KQTWQwznjK80gVEU",
       "Compendium.shadowdark.gear.Item.brIFMH0sOVmqX02N"

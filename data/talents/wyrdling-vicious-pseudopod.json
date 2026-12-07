@@ -1,0 +1,23 @@
+{
+  "_id": "hrVVILJNpC7Xwaw0",
+  "_key": "!items!hrVVILJNpC7Xwaw0",
+  "name": "Vicious Pseudopod",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Your pseudopod sprouts barbs. Increase its damage die by one step (reroll if its die is d12).</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

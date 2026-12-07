@@ -5,7 +5,7 @@
   "type": "Talent",
   "img": "icons/svg/aura.svg",
   "system": {
-    "description": "<p>Gain two new Corruption talents</p>",
+    "description": "<p>Gain two new Corruption talents</p><p>Roll on @UUID[Compendium.shadowdark-custom-content.rollable-tables.RollTable.xGqwusz7CJcnoBt4]{Corruption Talents}.</p>",
     "level": 0,
     "properties": [],
     "talentClass": "level",

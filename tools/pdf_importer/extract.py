@@ -114,6 +114,42 @@ def _region_lines(page, top, bottom, columns, mark_bold=False):
     return out
 
 
+_DICE_HEADER = re.compile(r"^\d*d\d+\s+(Effect|Details)\b", re.IGNORECASE)
+_LONE_ROLL_WORD = re.compile(r"^\d+(?:-\d+)?$")
+
+
+def _dice_table_lines(page, top, bottom):
+    """Rows of a dice table ("2d6 Effect", "d10 Effect") as @@HEAD/@@ROW lines,
+    or None if the region isn't one.
+
+    Rolls are often vertically centered beside a multi-line cell, so a row is
+    every line within one line-gap of the next (clustered on vertical
+    distance), with the roll taken from the left edge.
+    """
+    words = [w for w in page.crop((0, max(top, 0), page.width, min(bottom, _FOOTER_TOP))
+                                  ).extract_words()
+             if w["bottom"] - w["top"] >= 5]
+    lines = _word_lines(words)
+    if not lines or not _DICE_HEADER.match(" ".join(w["text"] for w in lines[0])):
+        return None
+    out = ["@@HEAD " + " ".join(w["text"] for w in lines[0])]
+    clusters, last = [], None
+    for line in lines[1:]:
+        if last is not None and line[0]["top"] - last <= _ROW_GAP:
+            clusters[-1].extend(line)
+        else:
+            clusters.append(list(line))
+        last = line[0]["top"]
+    for c in clusters:
+        c.sort(key=lambda w: (round(w["top"]), w["x0"]))
+        roll = next((w for w in c if _LONE_ROLL_WORD.match(w["text"]) and w["x0"] < 75), None)
+        if roll is None:
+            return None  # not the shape we understand; fall back to plain lines
+        text = " ".join(w["text"] for w in c if w is not roll)
+        out.append(f"@@ROW {roll['text']} | {text}")
+    return out
+
+
 def extract_class_text(pdf_path: str, pages: str | None = None) -> str:
     try:
         import pdfplumber
@@ -142,7 +178,8 @@ def extract_class_text(pdf_path: str, pages: str | None = None) -> str:
             for i, h in enumerate(headings):
                 out.append(f"@@SECTION {h['text'].strip()}")
                 end = tops[i + 1] if i + 1 < len(tops) else page.height
-                out.extend(_region_lines(page, h["bottom"], end, 1))
+                out.extend(_dice_table_lines(page, h["bottom"], end)
+                           or _region_lines(page, h["bottom"], end, 1))
     return "\n".join(out)
 
 

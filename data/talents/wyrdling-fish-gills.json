@@ -1,0 +1,23 @@
+{
+  "_id": "SRw6OpiIBoLyfLZb",
+  "_key": "!items!SRw6OpiIBoLyfLZb",
+  "name": "Fish Gills",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You can breathe underwater.</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

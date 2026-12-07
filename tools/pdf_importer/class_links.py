@@ -54,6 +54,10 @@ def resolve_class_links(entry, index, warnings):
             elif part:
                 weapon_names.append(part)
     entry["weapon_uuids"] = link("Weapon", weapon_names, "weapon")
+    # name -> UUID, so a feature about a weapon ("Pseudopod ... See its
+    # details below.") can link to it.
+    entry["weapon_links"] = {n: index.uuid_for("Weapon", n) for n in weapon_names
+                             if index.uuid_for("Weapon", n)}
 
     # -- languages
     entry["language_uuids"] = link_languages(entry["languages"]["fixed"], index, warnings, who)

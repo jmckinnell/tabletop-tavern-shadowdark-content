@@ -1,0 +1,23 @@
+{
+  "_id": "SicDqnGQExvmBGtA",
+  "_key": "!items!SicDqnGQExvmBGtA",
+  "name": "Mad Certainty",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You are immune to effects that target your mind or spirit, including The Chittering (GMWR pg. 70).</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

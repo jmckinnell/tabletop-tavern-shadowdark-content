@@ -1,0 +1,23 @@
+{
+  "_id": "Q8sPxUewB91I11X6",
+  "_key": "!items!Q8sPxUewB91I11X6",
+  "name": "Abominable Hunger",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Once a day, regain 2d6 HP by devouring humanoid flesh. +1 use each time rolled.</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}
