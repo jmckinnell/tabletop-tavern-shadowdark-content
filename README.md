@@ -1,3 +1,6 @@
+[![Release](https://github.com/jmckinnell/tabletop-tavern-shadowdark-content/actions/workflows/release.yml/badge.svg)](https://github.com/jmckinnell/tabletop-tavern-shadowdark-content/actions/workflows/release.yml)
+
+
 # Shadowdark Content Kit
 
 A toolkit for building a Foundry VTT content module for the
