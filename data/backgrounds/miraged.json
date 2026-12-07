@@ -1,0 +1,17 @@
+{
+  "_id": "FuLtao1V6gzSW0xD",
+  "_key": "!items!FuLtao1V6gzSW0xD",
+  "name": "Miraged",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You got lost in the desert and forgot who you are</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

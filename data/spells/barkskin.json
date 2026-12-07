@@ -1,0 +1,26 @@
+{
+  "_id": "YoYQEVtVcZPlFyP7",
+  "_key": "!items!YoYQEVtVcZPlFyP7",
+  "name": "Barkskin",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>Your skin hardens into tough tree bark. Your AC becomes 15 (18 on a critical spellcasting check) for the spell&#x27;s duration.</p><p>You take double damage from fire while you are under the spell&#x27;s effects.</p>",
+    "tier": 2,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "days",
+      "value": 1
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

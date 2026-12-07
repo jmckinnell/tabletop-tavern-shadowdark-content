@@ -1,0 +1,26 @@
+{
+  "_id": "9mOhK31yQijXEqYS",
+  "_key": "!items!9mOhK31yQijXEqYS",
+  "name": "Flare",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A flash of white-hot light fills a near-sized cube extending from you. All creatures in the area of effect are blinded for one round.</p>",
+    "tier": 1,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

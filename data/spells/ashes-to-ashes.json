@@ -1,0 +1,26 @@
+{
+  "_id": "QaTfac4ON5VM4qtW",
+  "_key": "!items!QaTfac4ON5VM4qtW",
+  "name": "Ashes to Ashes",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A living creature you target begins crumbling into ash.</p><p>You can target a creature you can see of LV 5 or less.</p><p>If you successfully focus on this spell for 3 rounds in a row, the target dies and crumbles into a pile of ash.</p>",
+    "tier": 4,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

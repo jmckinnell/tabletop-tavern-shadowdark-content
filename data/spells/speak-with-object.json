@@ -1,0 +1,26 @@
+{
+  "_id": "F4yIm65EKt7sCKhK",
+  "_key": "!items!F4yIm65EKt7sCKhK",
+  "name": "Speak With Object",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>An object you touch mentally answers your questions.</p><p>The object&#x27;s wit matches the rarity of its primary materials. A diamond is wittier than a stone.</p><p>You can ask the object up to three yes or no questions (one at a time). The GM truthfully answers &quot;yes&quot; or &quot;no&quot; to each.</p><p>If you cast this spell more than once in 24 hours, treat a failed spellcasting check for it as a critical failure instead.</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

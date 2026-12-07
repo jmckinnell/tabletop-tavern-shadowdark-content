@@ -1,0 +1,26 @@
+{
+  "_id": "iCgtChrEUTKCAxkp",
+  "_key": "!items!iCgtChrEUTKCAxkp",
+  "name": "World Serpent",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>The torturous venom of the World Serpent drips from the weapons of a creature you touch.</p><p>The target deals x2 damage with each attack (x4 on a critical hit) for the spell&#x27;s duration.</p>",
+    "tier": 5,
+    "class": [
+      "seer"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

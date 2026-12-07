@@ -1,0 +1,26 @@
+{
+  "_id": "l5UP2z2PKYlX7KQU",
+  "_key": "!items!l5UP2z2PKYlX7KQU",
+  "name": "Necronomicon",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You draw on your studies of the Book of the Dead to interpret portents you glimpse in burning flames and dark waters.</p><p>You can ask the GM up to three yes or no questions (one each round). The GM truthfully answers &quot;yes&quot; or &quot;no&quot; to each.</p><p>If you cast this spell more than once a week, treat a failed spellcasting check for it as a critical failure instead.</p>",
+    "tier": 4,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 3
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "E3tPXeaRCYsely7d",
+  "_key": "!items!E3tPXeaRCYsely7d",
+  "name": "Trance",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You enter a trance, catching small glimpses of a creature&#x27;s fate. One humanoid creature you touch (you can&#x27;t target yourself) gains a luck token. It can&#x27;t have more than one luck token at once.</p>",
+    "tier": 1,
+    "class": [
+      "seer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

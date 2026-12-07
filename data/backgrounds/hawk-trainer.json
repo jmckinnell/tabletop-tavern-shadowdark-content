@@ -1,0 +1,17 @@
+{
+  "_id": "lLsF8C44Twh1ppI2",
+  "_key": "!items!lLsF8C44Twh1ppI2",
+  "name": "Hawk Trainer",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Birds of prey view you as a kindred spirit</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

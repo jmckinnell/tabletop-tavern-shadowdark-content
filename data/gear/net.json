@@ -1,0 +1,29 @@
+{
+  "_id": "q6fob4jAJggc38ar",
+  "_key": "!items!q6fob4jAJggc38ar",
+  "name": "Net",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Close range, one target. DC 15 DEX to entrap a creature of human size or smaller. An entangled creature can make a DC 12 DEX check on its turn, escaping on a success.</p>",
+    "cost": {
+      "gp": 0,
+      "sp": 5,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

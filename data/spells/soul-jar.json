@@ -1,0 +1,26 @@
+{
+  "_id": "XVAAbUu37H2u4vPc",
+  "_key": "!items!XVAAbUu37H2u4vPc",
+  "name": "Soul Jar",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You transfer the soul of one creature you touch of LV 9 or less into a vessel, such as a jar.</p><p>The creature&#x27;s body becomes comatose, but it doesn&#x27;t die.</p><p>If the vessel opens or breaks, the creature&#x27;s soul returns to its body.</p><p>You can possess the empty body with your own spirit, taking control of it. Your body becomes comatose during this time.</p><p>If the body dies while you possess it, your soul returns to your body.</p>",
+    "tier": 5,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "permanent",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

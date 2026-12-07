@@ -1,0 +1,17 @@
+{
+  "_id": "OUi74sGev7hU38iO",
+  "_key": "!items!OUi74sGev7hU38iO",
+  "name": "Death-Touched",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You are often mistaken for being undead</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

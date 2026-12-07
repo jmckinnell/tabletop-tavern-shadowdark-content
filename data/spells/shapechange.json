@@ -1,0 +1,26 @@
+{
+  "_id": "haFs9gsU0l0QNyYR",
+  "_key": "!items!haFs9gsU0l0QNyYR",
+  "name": "Shapechange",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You transform yourself and any gear you carry into another natural creature you&#x27;ve seen of level 10 or less. You assume the creature&#x27;s physical stats and features, but you retain your non-physical stats and features (including INT, WIS, and CHA).</p><p>If you go to 0 HP while under the effects of this spell, you revert to your true form at 1 HP.</p>",
+    "tier": 5,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

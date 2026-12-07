@@ -1,0 +1,29 @@
+{
+  "_id": "EdnL2NRqa3aFhzz0",
+  "_key": "!items!EdnL2NRqa3aFhzz0",
+  "name": "Wagon",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>One per mount. Mount moves 4 hexes a day during overland travel, can&#x27;t carry a rider, and gains +15 gear slots.</p>",
+    "cost": {
+      "gp": 120,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 15,
+      "per_slot": 1,
+      "free_carry": 1
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

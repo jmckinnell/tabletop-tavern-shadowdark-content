@@ -1,0 +1,26 @@
+{
+  "_id": "UsuVd68wxagioj20",
+  "_key": "!items!UsuVd68wxagioj20",
+  "name": "Alter Self",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You magically change your physical form, gaining one feature that modifies your existing anatomy.</p><p>For example, you can grow functional gills on your neck or bear claws on your fingers. This spell can’t grow wings or limbs.</p>",
+    "tier": 2,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

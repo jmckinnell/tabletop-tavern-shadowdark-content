@@ -1,0 +1,36 @@
+{
+  "_id": "B9syiX5CTYZP7otr",
+  "_key": "!items!B9syiX5CTYZP7otr",
+  "name": "Plate mail, mithral",
+  "type": "Armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "ac": {
+      "base": 15,
+      "modifier": 0,
+      "attribute": ""
+    },
+    "baseArmor": "",
+    "properties": [
+      "Compendium.shadowdark-custom-content.properties.Item.sefOPq2uqx8fakAN"
+    ],
+    "cost": {
+      "gp": 520,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 2,
+      "per_slot": 1,
+      "free_carry": 0
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

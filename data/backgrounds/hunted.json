@@ -1,0 +1,17 @@
+{
+  "_id": "NXCTSEZbde0dYxC7",
+  "_key": "!items!NXCTSEZbde0dYxC7",
+  "name": "Hunted",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>The Ras-Godai assassins have a contract to kill you</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

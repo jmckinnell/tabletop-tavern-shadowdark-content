@@ -1,0 +1,26 @@
+{
+  "_id": "TuzdxYg9mNfIxNTj",
+  "_key": "!items!TuzdxYg9mNfIxNTj",
+  "name": "Glyph",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You draw an arcane symbol on an object that imparts one of the following magical effects:</p><p>• Bind. A reader of LV 6 or less is paralyzed for 1 hour.</p><p>• Harm. The reader takes 3d6 damage.</p><p>• Message. The reader hears a brief mental message.</p><p>• Teleportation Sigil. Treat the object as a teleportation sigil per the teleport spell.</p><p>The glyph disappears once activated.</p>",
+    "tier": 4,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "days",
+      "value": 7
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

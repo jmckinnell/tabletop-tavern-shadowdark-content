@@ -1,0 +1,17 @@
+{
+  "_id": "UgThGCEVftfURxbx",
+  "_key": "!items!UgThGCEVftfURxbx",
+  "name": "Pearl Diver",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You can swim and dive like the merfolk of lore</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

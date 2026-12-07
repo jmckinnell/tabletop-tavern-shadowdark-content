@@ -1,0 +1,17 @@
+{
+  "_id": "RIUjMezl0RK1Kty3",
+  "_key": "!items!RIUjMezl0RK1Kty3",
+  "name": "Antiquarian",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You know all about rare curios and odd trinkets</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

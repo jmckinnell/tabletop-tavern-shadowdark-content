@@ -1,0 +1,26 @@
+{
+  "_id": "fAdYk6woWOTEQGH9",
+  "_key": "!items!fAdYk6woWOTEQGH9",
+  "name": "Final Toll",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One undead you touch of LV 2 or less instantly crumbles to dust.</p>",
+    "tier": 2,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

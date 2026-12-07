@@ -1,0 +1,17 @@
+{
+  "_id": "EVoJXbyB9XzWfhfb",
+  "_key": "!items!EVoJXbyB9XzWfhfb",
+  "name": "Palaceborn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You are a minor noble from the Ivory Palace</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

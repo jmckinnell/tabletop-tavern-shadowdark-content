@@ -1,0 +1,17 @@
+{
+  "_id": "zz21rf2pnAiQoBeJ",
+  "_key": "!items!zz21rf2pnAiQoBeJ",
+  "name": "Beggar",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You are adept at surviving in the urban streets</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

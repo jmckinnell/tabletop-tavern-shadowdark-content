@@ -1,0 +1,26 @@
+{
+  "_id": "S5vtZcxEZGHgE5cI",
+  "_key": "!items!S5vtZcxEZGHgE5cI",
+  "name": "Dismember",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One creature in range of LV 9 or less loses an arm or leg (roll randomly to determine which). It takes 1d8 damage each time this happens.</p><p>The target loses a new limb each round of the spell&#x27;s duration. If it has no other limbs to lose, it is instead beheaded and dies.</p>",
+    "tier": 4,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

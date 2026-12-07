@@ -1,0 +1,17 @@
+{
+  "_id": "DGZOS1cYAPstfdMR",
+  "_key": "!items!DGZOS1cYAPstfdMR",
+  "name": "Mystic",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You see portents in the moonlit waters of the bog</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

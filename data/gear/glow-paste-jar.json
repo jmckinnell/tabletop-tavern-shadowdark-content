@@ -1,0 +1,29 @@
+{
+  "_id": "ckX0uLjxvfux5UkM",
+  "_key": "!items!ckX0uLjxvfux5UkM",
+  "name": "Glow paste, jar",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Five uses of a clear, sticky paste that glows faintly green when exposed to air, leaving a subtle mark. Its dim glow lasts for one day.</p>",
+    "cost": {
+      "gp": 2,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

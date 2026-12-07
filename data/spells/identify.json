@@ -1,0 +1,26 @@
+{
+  "_id": "O2z4f6Gn4rUpwS6Y",
+  "_key": "!items!O2z4f6Gn4rUpwS6Y",
+  "name": "Identify",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You learn all the magical properties of one item you touch. You cannot cast this spell again until you complete a rest.</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

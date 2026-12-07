@@ -1,0 +1,26 @@
+{
+  "_id": "xVryOWof3Z0LsQIq",
+  "_key": "!items!xVryOWof3Z0LsQIq",
+  "name": "Ghoul Touch",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You strike at the life force of a living creature, dealing it 1d6 damage. If the target is LV 4 or less, it becomes paralyzed for 1d4 rounds.</p>",
+    "tier": 2,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

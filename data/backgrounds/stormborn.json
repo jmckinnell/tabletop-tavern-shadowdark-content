@@ -1,0 +1,17 @@
+{
+  "_id": "wlLI5ZtebCIP8g5f",
+  "_key": "!items!wlLI5ZtebCIP8g5f",
+  "name": "Stormborn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>A spirit of wind and thunder watches over you</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

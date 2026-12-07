@@ -1,0 +1,26 @@
+{
+  "_id": "lkBmdbeP4guVUR9P",
+  "_key": "!items!lkBmdbeP4guVUR9P",
+  "name": "Naming",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You learn the True Name (Shadowdark RPG pg. 319) of one creature you touch.</p><p>If the creature is willing, you may give it a new True Name.</p><p>A creature may only change its True Name once in its lifetime.</p><p>If it does so, its alignment changes to your alignment.</p>",
+    "tier": 5,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "Hw2eEAbTcNhMH9rU",
+  "_key": "!items!Hw2eEAbTcNhMH9rU",
+  "name": "Pariah",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Your family cast you out to make an example of you</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

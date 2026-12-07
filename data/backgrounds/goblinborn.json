@@ -1,0 +1,17 @@
+{
+  "_id": "qYT0E5ZVH79IH67x",
+  "_key": "!items!qYT0E5ZVH79IH67x",
+  "name": "Goblinborn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>A tribe of goblins reared you as one of their own</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

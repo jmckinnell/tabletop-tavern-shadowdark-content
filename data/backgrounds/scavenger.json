@@ -1,0 +1,17 @@
+{
+  "_id": "pEsGkgdNK5wcHktY",
+  "_key": "!items!pEsGkgdNK5wcHktY",
+  "name": "Scavenger",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You prey on the weak and survive on scraps</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

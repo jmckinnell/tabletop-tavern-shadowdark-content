@@ -25,6 +25,7 @@ const PACKS = [
   "monsters",
   "gear",
   "magic-items",
+  "properties",
   "deities",
 ];
 

@@ -1,0 +1,17 @@
+{
+  "_id": "iWR45vt162E0C43C",
+  "_key": "!items!iWR45vt162E0C43C",
+  "name": "Rimeborn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Bitter cold does not affect you as it does others</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

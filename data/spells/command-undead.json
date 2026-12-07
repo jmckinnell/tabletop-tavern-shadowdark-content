@@ -1,0 +1,26 @@
+{
+  "_id": "DT4BJoMQX8OCEq05",
+  "_key": "!items!DT4BJoMQX8OCEq05",
+  "name": "Command Undead",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You issue a verbal command to one undead creature of LV 5 or less in range.</p><p>The command must be one word, such as “stop.” The target obeys the command for as long as you focus.</p>",
+    "tier": 2,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "far"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

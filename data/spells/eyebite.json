@@ -1,0 +1,27 @@
+{
+  "_id": "FAEGsBFOYMOEp4wQ",
+  "_key": "!items!FAEGsBFOYMOEp4wQ",
+  "name": "Eyebite",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One creature you target takes 1d4 damage, and it can&#x27;t see you until the end of its next turn.</p>",
+    "tier": 1,
+    "class": [
+      "witch",
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

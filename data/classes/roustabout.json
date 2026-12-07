@@ -1,0 +1,22 @@
+{
+  "_id": "D3SXNjucRq3AT9Zz",
+  "_key": "!items!D3SXNjucRq3AT9Zz",
+  "name": "Roustabout",
+  "type": "Class",
+  "img": "icons/svg/combat.svg",
+  "system": {
+    "description": "<p>Average laggards of no particular talent. They wield weapons and magic with the elegance of a hog-tied kobold.</p><p>But if their back is against a wall, a glint of bravery may, on rare occasions, rise to the surface.</p><p>Weapons: Club, dagger, staff</p><p>Armor: Leather armor</p><p>Hit Points: 1d4 per level</p><p>Knowaguy. You have advantage on checks related to interacting with commoners and sourcing favors.</p><p>Lucksmith. Whenever another player uses your luck token, they have advantage on the new roll.</p><p>Surprising Guts. When you are reduced to half your HP or lower, you have advantage on your next roll.</p><h3>Roustabout Talents</h3><p>2d6 Effect</p><table><tr><td>2</td><td>+1 to any stat and roll another talent</td></tr><tr><td>3-6</td><td>Gain the ability to wield a new weapon or armor</td></tr><tr><td>7-9</td><td>+1 to any two stats (they can’t be the same)</td></tr><tr><td>10-11</td><td>Roll an extra hit points die this level Learn any spell of a tier equal to half your level rounded 12 down (min. 1). Cast it using that class&#x27;s spellcasting stat</td></tr></table>",
+    "hitPoints": "1d4",
+    "armor": [],
+    "weapons": [],
+    "talents": [],
+    "titles": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

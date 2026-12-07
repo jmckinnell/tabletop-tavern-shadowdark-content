@@ -1,0 +1,29 @@
+{
+  "_id": "zAQ1djkK5WCwYhZQ",
+  "_key": "!items!zAQ1djkK5WCwYhZQ",
+  "name": "Caltrops (one bag)",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Tiny, triangle-shaped iron spikes. Living creatures who step on caltrops take 1 damage and can only move at half speed for 10 rounds.</p>",
+    "cost": {
+      "gp": 0,
+      "sp": 5,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

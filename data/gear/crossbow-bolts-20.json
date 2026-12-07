@@ -1,0 +1,29 @@
+{
+  "_id": "FpkTBlrCvY6jGNa0",
+  "_key": "!items!FpkTBlrCvY6jGNa0",
+  "name": "Crossbow bolts (20)",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Ammunition for crossbows.</p>",
+    "cost": {
+      "gp": 1,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 20,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

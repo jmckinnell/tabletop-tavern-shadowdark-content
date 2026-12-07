@@ -1,0 +1,26 @@
+{
+  "_id": "RGDNUkaODQP0WyKl",
+  "_key": "!items!RGDNUkaODQP0WyKl",
+  "name": "Mazzim's Mesmerism",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You weave a mind-numbing miasma of dark magic around nearby creatures.</p><p>At the start of their turn, all humanoid creatures of LV 5 or less in range must pass a CHA check vs. the last spellcasting check you made.</p><p>Creatures who fail stand motionless and agape, staring at unseen images.</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

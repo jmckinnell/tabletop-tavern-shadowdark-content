@@ -1,0 +1,26 @@
+{
+  "_id": "nsHGyL8JRPg2cxM1",
+  "_key": "!items!nsHGyL8JRPg2cxM1",
+  "name": "Polymorph",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You transform a creature you touch into another natural creature you choose of equal or smaller size. Any gear the target carries melds into its new form.</p><p>The target gains the creature&#x27;s physical stats and features, but it retains its non-physical stats and features.</p><p>If the target goes to 0 hit points, it reverts to its true form at half its prior hit points.</p><p>You can target any willing creature with this spell, or an unwilling creature whose level is less than or equal to half your level rounded down (min. 1).</p>",
+    "tier": 4,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 10
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

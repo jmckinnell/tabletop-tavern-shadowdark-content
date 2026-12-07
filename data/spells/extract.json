@@ -1,0 +1,26 @@
+{
+  "_id": "TVNmO9IMR2gdYGUX",
+  "_key": "!items!TVNmO9IMR2gdYGUX",
+  "name": "Extract",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A creature you touch is compelled to tell you its secrets.</p><p>On its turn, the target tells you the secret it holds most dear that you do not already know.</p><p>If your deity is Shune the Vile, cast this spell with ADV.</p>",
+    "tier": 2,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

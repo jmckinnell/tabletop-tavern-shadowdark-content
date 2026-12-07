@@ -1,0 +1,17 @@
+{
+  "_id": "4gL8d48sPNXpBfsG",
+  "_key": "!items!4gL8d48sPNXpBfsG",
+  "name": "Kyzian",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You belong to a nomadic Kyzian clan led by a prince</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

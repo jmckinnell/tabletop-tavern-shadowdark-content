@@ -12,7 +12,10 @@ Each top-level document carries `_id` and `_key` (`!items!<id>` /
 packs. Embedded items only need `_id`.
 """
 
-from .ids import foundry_id
+import html
+import re
+
+from .ids import foundry_id, stable_id
 from .textutil import paragraphs_to_html
 
 
@@ -101,16 +104,37 @@ def spell_doc(entry):
     return _base_item(entry["name"], "Spell", system, "icons/svg/daze.svg")
 
 
+def property_doc(entry):
+    """A weapon/armor Property for the module's own properties pack.
+
+    The ID is derived from the item type and name so the links written into
+    weapons and armor (see parsers.gear.apply_properties) stay valid.
+    """
+    system = {
+        "description": paragraphs_to_html(entry.get("description", [])),
+        "itemType": entry["item_type"],
+        "properties": [],
+        "source": {"title": "western-reaches"},
+    }
+    doc = _base_item(entry["name"], "Property", system,
+                     "icons/sundries/documents/document-torn-diagram-tan.webp")
+    doc["_id"] = property_id(entry["item_type"], entry["name"])
+    doc["_key"] = f"!items!{doc['_id']}"
+    return doc
+
+
+def property_id(item_type, name):
+    return stable_id(f"property:{item_type}:{name}")
+
+
 def weapon_doc(entry):
     system = {
         "description": paragraphs_to_html(entry.get("description", [])),
         "type": entry.get("weapon_type", "melee"),
         "range": entry.get("range", "close"),
         "damage": {
-            "numDice": entry.get("num_dice", 1),
             "oneHanded": entry.get("one_handed", ""),
             "twoHanded": entry.get("two_handed", ""),
-            "bonus": 0,
         },
         "baseWeapon": "",
         "properties": entry.get("properties", []),
@@ -162,9 +186,38 @@ def magic_item_doc(entry):
     return _base_item(entry["name"], "Basic", system, "icons/svg/stoned.svg")
 
 
+def _grid_html(table):
+    """Render a table that was already split into cells (deity/patron pages)."""
+    def row(cells, tag):
+        return "<tr>" + "".join(f"<{tag}>{html.escape(c)}</{tag}>" for c in cells) + "</tr>"
+    rows = row(table["cells_header"], "th") + "".join(row(r, "td") for r in table["cells"])
+    return f"<h3>{html.escape(table['title'])}</h3><table>{rows}</table>"
+
+
+def _table_html(table):
+    """Render a parsed table (talents, spells known, boons, ...) as HTML."""
+    if table.get("cells"):
+        return _grid_html(table)
+    title = f"<h3>{html.escape(table['title'])}</h3>"
+    if not table["rows"]:
+        return title + paragraphs_to_html(table.get("text", []))
+    head = "".join(f"<p>{html.escape(h)}</p>" for h in table["header"])
+    body = []
+    for row in table["rows"]:
+        first, _, rest = row.partition(" ")
+        # Numeric grids ("3 2 1 -") become one cell per value.
+        cells = rest.split() if re.fullmatch(r"[-\d\s]+", rest) else [rest]
+        body.append("<tr>" + "".join(
+            f"<td>{html.escape(c)}</td>" for c in [first] + cells) + "</tr>")
+    note = paragraphs_to_html(table.get("note", []))
+    return f"{title}{head}<table>{''.join(body)}</table>{note}"
+
+
 def class_doc(entry):
+    description = paragraphs_to_html(entry.get("description", [])) + "".join(
+        _table_html(t) for t in entry.get("tables", []))
     system = {
-        "description": paragraphs_to_html(entry.get("description", [])),
+        "description": description,
         "hitPoints": entry.get("hit_points", "1d4"),
         # These are UUID lists in the Shadowdark system and must be linked
         # by hand (or in the JSON) after import; a PDF cannot know the UUIDs
@@ -178,8 +231,10 @@ def class_doc(entry):
 
 
 def ancestry_doc(entry):
+    description = paragraphs_to_html(entry.get("description", [])) + "".join(
+        _table_html(t) for t in entry.get("tables", []))
     system = {
-        "description": paragraphs_to_html(entry.get("description", [])),
+        "description": description,
         "talents": [],
     }
     return _base_item(entry["name"], "Ancestry", system, "icons/svg/oak.svg")
@@ -193,15 +248,20 @@ def background_doc(entry):
 
 
 def deity_doc(entry):
+    description = paragraphs_to_html(entry.get("description", [])) + "".join(
+        _table_html(t) for t in entry.get("tables", []))
     system = {
-        "description": paragraphs_to_html(entry.get("description", [])),
+        "alignment": entry.get("alignment", ""),
+        "description": description,
     }
     return _base_item(entry["name"], "Deity", system, "icons/svg/angel.svg")
 
 
 def patron_doc(entry):
+    description = paragraphs_to_html(entry.get("description", [])) + "".join(
+        _table_html(t) for t in entry.get("tables", []))
     system = {
-        "description": paragraphs_to_html(entry.get("description", [])),
+        "description": description,
     }
     return _base_item(entry["name"], "Patron", system, "icons/svg/eye.svg")
 

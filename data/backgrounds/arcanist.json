@@ -1,0 +1,17 @@
+{
+  "_id": "qggEQzwXKLsyYgPq",
+  "_key": "!items!qggEQzwXKLsyYgPq",
+  "name": "Arcanist",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You know how to find Gehemna, the fabled library</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

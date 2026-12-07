@@ -1,0 +1,26 @@
+{
+  "_id": "42iuuSAzl1kZn9W7",
+  "_key": "!items!42iuuSAzl1kZn9W7",
+  "name": "Banish",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>With a word of power, you send one extraplanar creature of LV 6 or less who hears you back to its dimension of origin.</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

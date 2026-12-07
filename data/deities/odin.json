@@ -1,0 +1,17 @@
+{
+  "_id": "sxTGhWt2tJXKB1fp",
+  "_key": "!items!sxTGhWt2tJXKB1fp",
+  "name": "Odin",
+  "type": "Patron",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>The Allfather, a lawful Old God.</p><p>Odin the One-Eyed values strength and cleverness. His twin ravens wing through the night, spying on dreams and memories. Worthy warriors are brought to the Great Hall of Valhalla when they die to feast and fight beside him until the day Ragnarok comes.</p><h3>Odin Boons</h3><table><tr><th>2d6</th><th>Effect (2 or 10-11 duplicate = reroll)</th></tr><tr><td>2</td><td>1/day, use your action to pray and be restored to full HP</td></tr><tr><td>3-7</td><td>Gain +1 to melee attacks and damage</td></tr><tr><td>8-9</td><td>+2 to Strength or Intelligence stat or +1 to melee damage</td></tr><tr><td>10-11</td><td>Increase the damage die of a weapon you wield to a d12</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Defeat a mighty foe honorably using strength and cunning.</p><p>2. Learn a great truth and whisper it to Odin&#x27;s ravens.</p><p>3. Abandon all caution and defense against a worthy foe.</p><h3>In the Reaches</h3><p>Odin is the father of the nords, and he breathes strong life into their lungs at their first breath.</p><p>Great warriors sing his name in battle and hope bring honor to his halls. Worshippers of Odin are honorable and proud; fear cannot touch their hearts.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

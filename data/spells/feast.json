@@ -1,0 +1,26 @@
+{
+  "_id": "aAO25lNjfiaPl7SK",
+  "_key": "!items!aAO25lNjfiaPl7SK",
+  "name": "Feast",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>All food within near of you is blessed by Gede&#x27;s bounty.</p><p>Creatures who willingly join you in eating the food who are not friendly toward you become so for one day. This effect ends if you do anything to harm them.</p><p>Creatures who are already friendly toward you regain 1d6 HP and may make an additional check to end any poisons or diseases affecting them.</p><p>A being can only be affected by this spell once per day.</p><p>Uneaten food loses the effects of this spell after the meal is over.</p>",
+    "tier": 2,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

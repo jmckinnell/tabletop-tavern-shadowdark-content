@@ -1,0 +1,17 @@
+{
+  "_id": "1iScvwL9W3PTGJ8p",
+  "_key": "!items!1iScvwL9W3PTGJ8p",
+  "name": "Horse Trader",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You know all about horses, and they like you</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

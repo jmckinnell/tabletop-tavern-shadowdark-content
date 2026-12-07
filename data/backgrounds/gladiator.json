@@ -1,0 +1,17 @@
+{
+  "_id": "Vir1jwnhlMmaYImr",
+  "_key": "!items!Vir1jwnhlMmaYImr",
+  "name": "Gladiator",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You survived the arena and have a few local fans</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

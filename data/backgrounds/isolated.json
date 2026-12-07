@@ -1,0 +1,17 @@
+{
+  "_id": "YFTH1Z8DtxLLbMjH",
+  "_key": "!items!YFTH1Z8DtxLLbMjH",
+  "name": "Isolated",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You&#x27;re the first to ever leave your remote village</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

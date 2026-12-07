@@ -1,0 +1,22 @@
+{
+  "_id": "zcbCXngPqjkQsCUa",
+  "_key": "!items!zcbCXngPqjkQsCUa",
+  "name": "Kyzian Archer",
+  "type": "Class",
+  "img": "icons/svg/combat.svg",
+  "system": {
+    "description": "<p>Swift horse riders who race across the Steppes like wolf packs. They are trained in the deadly Kyzian archery style.</p><p>Weapons: Dagger, longbow, shortbow, sling, scimitar</p><p>Armor: Leather armor</p><p>Hit Points: 1d6 per level</p><p>Hawk Eye. Three times per day, add 1 + half your level (round down) to your next ranged attack and its damage roll.</p><p>Kyzian Quiver. One of your arrow quivers can hold up to 80 arrows while only occupying one gear slot.</p><p>Mount. You have a warhorse with a lovely demeanor (pg.</p><p>114). It comes when you call.</p><p>You can only have one such mount at a time.</p><p>Your mount has additional levels equal to half your level (round down).</p><p>While riding your mount in combat, you are not slowed by difficult terrain.</p><p>If you lose your mount, you can use your downtime to acquire and train another warhorse.</p><p>Pass a DC 15 CHA check for the new warhorse to become your mount. Lower the DC by one step with each attempt.</p><h3>Kyzian Archer Talents</h3><p>2d6 Effect</p><table><tr><td>2</td><td>The damage of one weapon type you wield becomes a d10</td></tr><tr><td>3-6</td><td>+1 to ranged attacks and damage</td></tr><tr><td>7-9</td><td>+2 to Strength, Dexterity, or Constitution stat</td></tr><tr><td>10-11</td><td>Gain an additional use of Hawk Eye per day</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table>",
+    "hitPoints": "1d6",
+    "armor": [],
+    "weapons": [],
+    "talents": [],
+    "titles": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

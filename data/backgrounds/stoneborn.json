@@ -1,0 +1,17 @@
+{
+  "_id": "v1nDH4WWKe9CkPA2",
+  "_key": "!items!v1nDH4WWKe9CkPA2",
+  "name": "Stoneborn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>The dwarves of Stonehall raised you proudly</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

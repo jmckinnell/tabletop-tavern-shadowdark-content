@@ -1,0 +1,22 @@
+{
+  "_id": "Cs2vx8pPDjnV7kzu",
+  "_key": "!items!Cs2vx8pPDjnV7kzu",
+  "name": "Devastating",
+  "type": "Property",
+  "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+  "system": {
+    "description": "<p>This weapon deals x4 damage on a critical hit and is then destroyed.</p>",
+    "itemType": "weapon",
+    "properties": [],
+    "source": {
+      "title": "western-reaches"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

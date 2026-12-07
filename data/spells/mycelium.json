@@ -1,0 +1,26 @@
+{
+  "_id": "jvjk5bNcezsRCkgx",
+  "_key": "!items!jvjk5bNcezsRCkgx",
+  "name": "Mycelium",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You connect your mind with the earth&#x27;s vast fungi network.</p><p>Ask the GM one question of up to 15 words. The GM answers truthfully using up to 15 words.</p><p>If you cast this spell more than once in 24 hours, treat a failed spellcasting check for it as a critical failure instead.</p>",
+    "tier": 4,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

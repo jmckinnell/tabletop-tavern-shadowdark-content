@@ -1,0 +1,26 @@
+{
+  "_id": "ROzxFSZLstSrny5G",
+  "_key": "!items!ROzxFSZLstSrny5G",
+  "name": "Unhinge",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One creature in range of LV 5 or less descends into total madness.</p><p>It spends its turn raving and stalking around uselessly.</p><p>If you successfully focus on this spell for 3 rounds in a row, the madness becomes permanent.</p><p>If your deity is The Lost, cast this spell with ADV.</p><p>Seer</p>",
+    "tier": 4,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

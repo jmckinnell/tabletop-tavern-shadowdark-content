@@ -1,0 +1,29 @@
+{
+  "_id": "x1YSOQcfjPWEiAHC",
+  "_key": "!items!x1YSOQcfjPWEiAHC",
+  "name": "Bolas",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Near range, one target. DC 15 DEX to entangle a legged creature the size of a horse or smaller. On a success, the target&#x27;s speed is reduced to close. It can free itself on its turn with a DC 15 STR or DEX check.</p>",
+    "cost": {
+      "gp": 2,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

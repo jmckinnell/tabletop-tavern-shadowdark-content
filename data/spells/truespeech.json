@@ -1,0 +1,26 @@
+{
+  "_id": "II5m8Kngmla84IzM",
+  "_key": "!items!II5m8Kngmla84IzM",
+  "name": "Truespeech",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A natural creature you touch understands and can communicate with you in the true language of all animals.</p><p>You can ask the creature one yes or no question. The GM truthfully answers &quot;yes&quot; or &quot;no.&quot; If you cast this spell more than once on the same creature in 24 hours, treat a failed spellcasting check for it as a critical failure instead.</p>",
+    "tier": 2,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

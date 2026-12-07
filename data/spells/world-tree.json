@@ -1,0 +1,26 @@
+{
+  "_id": "R2Lk3RP88GsFmc7v",
+  "_key": "!items!R2Lk3RP88GsFmc7v",
+  "name": "World Tree",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>The roots of the life-giving World Tree wrap around the soul of a creature you touch.</p><p>For the spell&#x27;s duration, the target can&#x27;t be brought below 1 HP.</p><p>Witch</p>",
+    "tier": 5,
+    "class": [
+      "seer"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

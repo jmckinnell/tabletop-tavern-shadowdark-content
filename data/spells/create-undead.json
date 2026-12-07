@@ -1,0 +1,26 @@
+{
+  "_id": "5F7ZyQniPTUaazZG",
+  "_key": "!items!5F7ZyQniPTUaazZG",
+  "name": "Create Undead",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You conjure a vengeful undead creature to do your bidding.</p><p>When you cast this spell, you choose to summon either a wight or wraith. It appears next to you and is under your control.</p><p>The undead creature acts on your turn. After 1 day, it melts away into smoke.</p>",
+    "tier": 5,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "days",
+      "value": 1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

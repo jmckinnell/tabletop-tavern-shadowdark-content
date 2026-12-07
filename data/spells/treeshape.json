@@ -1,0 +1,26 @@
+{
+  "_id": "rzT8HDWrtWqFNXFR",
+  "_key": "!items!rzT8HDWrtWqFNXFR",
+  "name": "Treeshape",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You and your gear turn into a treant with the below stats for the spell&#x27;s duration (you do not have the Animate Tree talent).</p><p>You can&#x27;t cast spells while under the effect of this spell. You retain your INT, WIS, and CHA stats.</p><p>If you go to 0 HP while under the effects of this spell, you revert to your true form at 0 HP.</p><p>AC 14, HP 38, ATK 2 slam +8 (1d12) or 1 rock (far) +8 (2d6), MV near, S +4, D -1, C +2, I *, W *, Ch *, AL N, LV 8</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 10
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "VRfXiPsHpixGtiak",
+  "_key": "!items!VRfXiPsHpixGtiak",
+  "name": "Forbid",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>Creatures cannot teleport into, out of, or within an area of effect extending out to double near from you. This area of effect moves with you.</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 10
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

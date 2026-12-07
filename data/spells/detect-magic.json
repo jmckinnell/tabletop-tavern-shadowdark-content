@@ -1,0 +1,26 @@
+{
+  "_id": "2GesE0aDkMAHZRoT",
+  "_key": "!items!2GesE0aDkMAHZRoT",
+  "name": "Detect Magic",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You can sense the presence of magic within near range for the spell&#x27;s duration. If you focus for two rounds, you discern its general properties.</p><p>Full barriers block this spell.</p>",
+    "tier": 1,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

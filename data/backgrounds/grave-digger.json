@@ -1,0 +1,17 @@
+{
+  "_id": "5rbqz12xm4lbxlKf",
+  "_key": "!items!5rbqz12xm4lbxlKf",
+  "name": "Grave Digger",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You know more about the dead than most</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

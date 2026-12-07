@@ -1,0 +1,17 @@
+{
+  "_id": "TdhfyvuDflyViIZD",
+  "_key": "!items!TdhfyvuDflyViIZD",
+  "name": "Astronomer",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You know the stars and their complex patterns</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

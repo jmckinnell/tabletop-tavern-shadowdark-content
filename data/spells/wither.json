@@ -1,0 +1,26 @@
+{
+  "_id": "G2jHtWFyu26lNdVW",
+  "_key": "!items!G2jHtWFyu26lNdVW",
+  "name": "Wither",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>Your touch drains the life-energy of one target in range, dealing it 1d6 damage.</p><p>The target takes double damage from the next attack or damage- dealing spell that affects it.</p>",
+    "tier": 2,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "PTOEbv93ndaSxDWf",
+  "_key": "!items!PTOEbv93ndaSxDWf",
+  "name": "Elfborn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Elves raised you to know art, beauty, and magic</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "nSj1Nuy49PUDM6t7",
+  "_key": "!items!nSj1Nuy49PUDM6t7",
+  "name": "Summon Soul",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>An undead being comes to your aid. You must know the being&#x27;s name in order to summon it.</p><p>The being appears within near of you. It acts of free will to aid you on your turn, treating you as an ally for the spell&#x27;s duration.</p><p>If you harm the being, the spell ends. After 10 rounds, the being departs.</p><p>You cannot cast this spell again to summon the same being for a year&#x27;s time.</p>",
+    "tier": 5,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 10
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "yVppWRITq6aB4QDp",
+  "_key": "!items!yVppWRITq6aB4QDp",
+  "name": "Indebted",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You are trying to outrun an impossible debt</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

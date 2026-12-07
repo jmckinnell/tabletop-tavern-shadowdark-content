@@ -1,0 +1,29 @@
+{
+  "_id": "glKg8FBVJKFDTrta",
+  "_key": "!items!glKg8FBVJKFDTrta",
+  "name": "Tallow, jar",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>One application of shiny yellow tallow. It can grease a door-sized object, a person, or close area, making it absurdly slippery. The effect lasts one day.</p>",
+    "cost": {
+      "gp": 0,
+      "sp": 5,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

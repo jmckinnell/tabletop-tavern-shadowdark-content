@@ -1,0 +1,17 @@
+{
+  "_id": "JKLHrGzBC6GFxopQ",
+  "_key": "!items!JKLHrGzBC6GFxopQ",
+  "name": "Exiled",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You&#x27;re exiled from your homeland, never to return</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

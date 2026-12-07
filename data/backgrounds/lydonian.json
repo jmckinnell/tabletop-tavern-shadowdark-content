@@ -1,0 +1,17 @@
+{
+  "_id": "nHLqvOTXk7oUlDz2",
+  "_key": "!items!nHLqvOTXk7oUlDz2",
+  "name": "Lydonian",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You grew up in Lydonia and have contacts there</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

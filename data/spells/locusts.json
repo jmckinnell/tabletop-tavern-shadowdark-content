@@ -1,0 +1,26 @@
+{
+  "_id": "5kW5jVtAKJd2Icji",
+  "_key": "!items!5kW5jVtAKJd2Icji",
+  "name": "Locusts",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A disorienting cloud of angry, biting locusts fills an area around you out to near.</p><p>The cloud moves with you as you move. You are not affected by it.</p><p>Creatures in the area of effect take 1d10 damage per round at the start of their turn. They must pass a CON check equal to your last spellcasting check or be unable to move on their turn.</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

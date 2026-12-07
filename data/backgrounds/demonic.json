@@ -1,0 +1,17 @@
+{
+  "_id": "5ULxD9vyrHZFCUtZ",
+  "_key": "!items!5ULxD9vyrHZFCUtZ",
+  "name": "Demonic",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You were found beneath a cursed Marrow tree</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

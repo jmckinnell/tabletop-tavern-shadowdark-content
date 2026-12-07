@@ -1,0 +1,26 @@
+{
+  "_id": "kzPE7Zag0dkPg0Xx",
+  "_key": "!items!kzPE7Zag0dkPg0Xx",
+  "name": "Alchemy",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One inanimate object of human size or less you touch turns into another material of equal or lesser value.</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

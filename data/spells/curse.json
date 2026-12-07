@@ -1,0 +1,26 @@
+{
+  "_id": "eoZUMLsZVSGurAN4",
+  "_key": "!items!eoZUMLsZVSGurAN4",
+  "name": "Curse",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A creature you touch is afflicted by one of the following curses:</p><p>• Hideous boils and warts • All food tastes of ash • Voice becomes shrill • Disturbing nightmares • Always lose at gambling • An ally turns into an enemy • Fear of something ordinary</p>",
+    "tier": 4,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "permanent",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

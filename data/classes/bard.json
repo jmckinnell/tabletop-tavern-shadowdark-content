@@ -1,0 +1,22 @@
+{
+  "_id": "adW9uEdLfZgx3Qvz",
+  "_key": "!items!adW9uEdLfZgx3Qvz",
+  "name": "Bard",
+  "type": "Class",
+  "img": "icons/svg/combat.svg",
+  "system": {
+    "description": "<p>Bards are welcome wanderers and wise advisors; it is their task to protect and share knowledge handed down through the ages.</p><p>Weapons: Crossbow, dagger, mace, shortbow, shortsword, spear, staff</p><p>Armor: Leather armor, chainmail, shields</p><p>Hit Points: 1d6 per level</p><p>Languages. You know four additional common languages and one rare language.</p><p>Bardic Arts. You&#x27;re trained in oration, performing arts, lore, and diplomacy. You have advantage on related checks.</p><p>Fascinate (Focus). Make a DC 12 CHA check. On a success, you transfix all targets in near whose LV is equal to or less than 1 + half your level (round down). If you fail, excluding focus, you can&#x27;t use this again until you rest.</p><p>Inspire. Each day, you can grant a number of luck tokens equal to your Charisma modifier (min. 1).</p><p>Magical Dabbler. You can activate spell scrolls and wands using your Charisma modifier.</p><p>If you critically fail, roll a wizard mishap.</p><p>In place of making a talent roll, you may choose to find a random priest or wizard wand (you decide which type).</p><h3>Bard Talents</h3><p>2d6 Effect (2 duplicate = reroll)</p><table><tr><td>2</td><td>You have ADV on downtime checks (excluding carousing)</td></tr><tr><td>3-6</td><td>+1 to melee and ranged attacks or +1 to Fascinate rolls</td></tr><tr><td>7-9</td><td>+2 points to distribute to any stats</td></tr><tr><td>10-11</td><td>Add +2 to your group&#x27;s carousing event rolls</td></tr><tr><td>12</td><td>Choose a talent</td></tr></table>",
+    "hitPoints": "1d6",
+    "armor": [],
+    "weapons": [],
+    "talents": [],
+    "titles": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

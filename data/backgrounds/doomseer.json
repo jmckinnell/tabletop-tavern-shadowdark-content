@@ -1,0 +1,17 @@
+{
+  "_id": "aHtHCXgZjKaPEBLT",
+  "_key": "!items!aHtHCXgZjKaPEBLT",
+  "name": "Doomseer",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Brief, apocalyptic visions haunt your dreams</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

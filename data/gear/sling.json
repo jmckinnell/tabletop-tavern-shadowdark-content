@@ -1,0 +1,38 @@
+{
+  "_id": "aDkv88kFoTsoo3Tx",
+  "_key": "!items!aDkv88kFoTsoo3Tx",
+  "name": "Sling",
+  "type": "Weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "type": "ranged",
+    "range": "far",
+    "damage": {
+      "oneHanded": "d4",
+      "twoHanded": ""
+    },
+    "baseWeapon": "",
+    "properties": [
+      "Compendium.shadowdark.properties.Item.HyqHR9AhIDkm4La9"
+    ],
+    "cost": {
+      "gp": 0,
+      "sp": 5,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

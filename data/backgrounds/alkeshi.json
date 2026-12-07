@@ -1,0 +1,17 @@
+{
+  "_id": "x3KuxIRUYGWVpu9Z",
+  "_key": "!items!x3KuxIRUYGWVpu9Z",
+  "name": "Alkeshi",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You have helpful contacts in the City-State of Alkesh</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

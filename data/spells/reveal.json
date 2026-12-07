@@ -1,0 +1,26 @@
+{
+  "_id": "nZhNjCVSneyXfPWH",
+  "_key": "!items!nZhNjCVSneyXfPWH",
+  "name": "Reveal",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>End all invisibility effects out to a near distance from you.</p><p>You also become aware of the location of any hiding creatures within range.</p>",
+    "tier": 1,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

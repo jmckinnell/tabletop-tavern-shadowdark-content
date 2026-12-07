@@ -1,0 +1,26 @@
+{
+  "_id": "kYJ25G6PpotfEF7c",
+  "_key": "!items!kYJ25G6PpotfEF7c",
+  "name": "Rapture",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>The searing light of Law itself blazes out from you, washing over everything in sight.</p><p>All other creatures of LV 15 or less in range must pass a DC 15 CHA check or be permanently rendered mute and blind.</p><p>You cannot cast this spell again until you complete penance.</p>",
+    "tier": 5,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "far"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

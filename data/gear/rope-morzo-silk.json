@@ -1,0 +1,29 @@
+{
+  "_id": "MydLccAcqfs9Fa0q",
+  "_key": "!items!MydLccAcqfs9Fa0q",
+  "name": "Rope, morzo silk",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>A pencil-thin, 60&#x27; rope of tough morzo worm silk. It is immune to all damage except from a silvered or magical source.</p>",
+    "cost": {
+      "gp": 50,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "DACLAgspHJUM2VK3",
+  "_key": "!items!DACLAgspHJUM2VK3",
+  "name": "Phantoms",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You conjure a terrifying illusion that appears in the mind of one target of LV 3 or less in range.</p><p>The target must immediately make a morale check.</p>",
+    "tier": 2,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

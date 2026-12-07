@@ -1,0 +1,26 @@
+{
+  "_id": "ZSGesl4MVNFybxGM",
+  "_key": "!items!ZSGesl4MVNFybxGM",
+  "name": "Siphon",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You suppress all the magical effects on one creature or from one object in range for the spell&#x27;s duration.</p><p>You also suppress the effects of all spells cast on the target except this spell for its duration.</p><p>You have ADV on the next spell you cast after this one ends.</p><p>If your deity is Ord, cast this spell with ADV.</p>",
+    "tier": 4,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "far"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

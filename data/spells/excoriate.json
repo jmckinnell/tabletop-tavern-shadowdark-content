@@ -1,0 +1,26 @@
+{
+  "_id": "hQhmAZvSslCT3FLC",
+  "_key": "!items!hQhmAZvSslCT3FLC",
+  "name": "Excoriate",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You burn the life force away from one living creature in range, dealing it 1d10 damage per round. Undead creatures are healed by this spell instead.</p>",
+    "tier": 4,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

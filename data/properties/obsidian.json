@@ -1,0 +1,22 @@
+{
+  "_id": "WVPvdOvlwwn7YLCO",
+  "_key": "!items!WVPvdOvlwwn7YLCO",
+  "name": "Obsidian",
+  "type": "Property",
+  "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+  "system": {
+    "description": "<p>Can be obsidian: +5 gp cost, gain Breakable, increase damage die one step.</p>",
+    "itemType": "weapon",
+    "properties": [],
+    "source": {
+      "title": "western-reaches"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

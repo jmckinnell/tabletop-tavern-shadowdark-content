@@ -1,0 +1,29 @@
+{
+  "_id": "i9UNXUeBJuec2MOw",
+  "_key": "!items!i9UNXUeBJuec2MOw",
+  "name": "Gem",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Gems come in numerous varieties and are very valuable.</p>",
+    "cost": {
+      "gp": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 10,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "bfseiNGHAwVdBPvi",
+  "_key": "!items!bfseiNGHAwVdBPvi",
+  "name": "Oros",
+  "type": "Patron",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>Oros is a lesser god of power, dominance, and brutality.</p><p>He seeks glorious bloodshed and slaughter. Those who gain the bull god&#x27;s favor do so by crushing lesser foes in an unrelenting attack. Oros manifests through these champions, filling them with supernatural strength and rage.</p><h3>Oros Boons</h3><table><tr><th>2d6</th><th>Effect (2 duplicate = +1 use per day, 10-11 duplicate = reroll)</th></tr><tr><td>2</td><td>1/day, double all damage you deal for 3 rounds</td></tr><tr><td>3-7</td><td>+1 to melee attacks and +2 to melee damage</td></tr><tr><td>8-9</td><td>Gain +2 to Strength or Constitution stat or +1d6 HP</td></tr><tr><td>10-11</td><td>When you kill a foe, your next hit becomes a critical hit</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Demonstrate superior physical strength over a legendary foe.</p><p>2. Punch an enemy&#x27;s skull onto the horns of Oros&#x27;s great statue.</p><p>3. Force a mighty warlord to convert to the worship of Oros.</p><h3>In the Reaches</h3><p>Long ago, the cult of Oros held sway over the southern Kyzian Steppes when a dynasty of warrior-kings ruled in the bull god&#x27;s name. Their last king, Minoros, was a bloodthirsty tyrant whose reign collapsed from an unknown doom.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

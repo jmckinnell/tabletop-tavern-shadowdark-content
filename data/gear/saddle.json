@@ -1,0 +1,29 @@
+{
+  "_id": "fcjlvaFqz1BBPhla",
+  "_key": "!items!fcjlvaFqz1BBPhla",
+  "name": "Saddle",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>A rider on the mount wearing it has ADV on checks to stay mounted.</p>",
+    "cost": {
+      "gp": 30,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 1
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

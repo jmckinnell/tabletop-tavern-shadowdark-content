@@ -1,0 +1,17 @@
+{
+  "_id": "zLmTBSJP13n1qXb2",
+  "_key": "!items!zLmTBSJP13n1qXb2",
+  "name": "Fey Touched",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>A fey being has watched over you from birth</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

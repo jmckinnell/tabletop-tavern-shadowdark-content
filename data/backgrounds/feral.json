@@ -1,0 +1,17 @@
+{
+  "_id": "3MuNT52AJANHmQ1K",
+  "_key": "!items!3MuNT52AJANHmQ1K",
+  "name": "Feral",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You grew up alone and lived by survival of the fittest</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

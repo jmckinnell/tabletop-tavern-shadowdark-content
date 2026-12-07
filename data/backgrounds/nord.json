@@ -1,0 +1,17 @@
+{
+  "_id": "bvVNd82RXzGJoEHV",
+  "_key": "!items!bvVNd82RXzGJoEHV",
+  "name": "Nord",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>A warrior clan from the Isles of Andrik raised you</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

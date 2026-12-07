@@ -1,0 +1,29 @@
+{
+  "_id": "mBKcvxg5vKN7ijI5",
+  "_key": "!items!mBKcvxg5vKN7ijI5",
+  "name": "Charcoal, jar",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>One use. This powder leeches the poison out of an edible item, making it safe.</p>",
+    "cost": {
+      "gp": 1,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

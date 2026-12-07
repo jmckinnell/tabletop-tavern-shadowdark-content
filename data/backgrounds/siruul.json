@@ -1,0 +1,17 @@
+{
+  "_id": "T11XBe1LQoCwcbHg",
+  "_key": "!items!T11XBe1LQoCwcbHg",
+  "name": "Siruul",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>The desert elves raised you and taught you survival</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

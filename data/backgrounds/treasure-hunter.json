@@ -1,0 +1,17 @@
+{
+  "_id": "Z2KjjzxjnswE9p73",
+  "_key": "!items!Z2KjjzxjnswE9p73",
+  "name": "Treasure Hunter",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You&#x27;ve followed a rumor for many years</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

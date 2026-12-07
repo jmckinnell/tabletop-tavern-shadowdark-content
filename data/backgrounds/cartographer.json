@@ -1,0 +1,17 @@
+{
+  "_id": "vZWvOog1oHuL1ekm",
+  "_key": "!items!vZWvOog1oHuL1ekm",
+  "name": "Cartographer",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You are skilled at creating and selling maps</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

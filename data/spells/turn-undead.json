@@ -1,0 +1,26 @@
+{
+  "_id": "RkLEgnKfju4HoH23",
+  "_key": "!items!RkLEgnKfju4HoH23",
+  "name": "Turn Undead",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You rebuke undead creatures, forcing them to flee.</p><p>Undead creatures within near of you must make a CHA check vs.</p><p>your spellcasting check.</p><p>If a creature fails by 10+ points and is equal to or less than your level, it is destroyed.</p><p>Otherwise, on a fail, it flees from you for 5 rounds.</p>",
+    "tier": 1,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

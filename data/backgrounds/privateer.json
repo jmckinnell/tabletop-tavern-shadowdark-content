@@ -1,0 +1,17 @@
+{
+  "_id": "lgCqqaGg2hxnenHD",
+  "_key": "!items!lgCqqaGg2hxnenHD",
+  "name": "Privateer",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You work for a lord to catch and punish pirates</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

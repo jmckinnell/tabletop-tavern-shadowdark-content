@@ -5,7 +5,9 @@
   "version": "0.1.0",
   "authors": [
     {
-      "name": "Jonathan"
+      "name": "Jonathan McKinnell",
+      "url": "https://github.com/jmckinnell",
+      "email": "jmckinnell@gmail.com"
     }
   ],
   "compatibility": {
@@ -68,6 +70,13 @@
       "name": "magic-items",
       "label": "SDCC Magic Items",
       "path": "packs/magic-items",
+      "type": "Item",
+      "system": "shadowdark"
+    },
+    {
+      "name": "properties",
+      "label": "SDCC Properties",
+      "path": "packs/properties",
       "type": "Item",
       "system": "shadowdark"
     },

@@ -1,0 +1,17 @@
+{
+  "_id": "KRMmOYwRHt0rrwFW",
+  "_key": "!items!KRMmOYwRHt0rrwFW",
+  "name": "Penitent",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You came to the forest to find forgiveness</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

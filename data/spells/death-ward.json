@@ -1,0 +1,26 @@
+{
+  "_id": "QSJ3jVRHaiG7QvTE",
+  "_key": "!items!QSJ3jVRHaiG7QvTE",
+  "name": "Death Ward",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You touch a living creature, sealing its life force against death itself.</p><p>The target of this spell cannot go below 1 HP for the duration.</p>",
+    "tier": 5,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

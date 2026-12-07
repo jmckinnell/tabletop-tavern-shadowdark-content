@@ -1,0 +1,26 @@
+{
+  "_id": "HBJ3ALGdqBz9B1VD",
+  "_key": "!items!HBJ3ALGdqBz9B1VD",
+  "name": "Unlife",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A humanoid skull you touch regains a semblance of its former life, animating with red witchlight in its eyes.</p><p>The skull can converse in Common. It retains its personality and memories from life, but its recall can be spotty if it&#x27;s been dead a long time.</p><p>When the spell ends, the skull crumbles into grave dust.</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "days",
+      "value": 1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

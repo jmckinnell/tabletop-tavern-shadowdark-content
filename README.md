@@ -50,13 +50,29 @@ py -m pdf_importer "C:\path\to\book.pdf" --type spells   --pages 52-61
 py -m pdf_importer "C:\path\to\book.pdf" --type weapons  --pages 36 --columns 1
 ```
 
-Types: `monsters`, `spells`, `weapons`, `armor`, `gear`, `magic-items`,
+Types: `monsters`, `spells`, `weapons`, `armor`, `gear`, `properties`, `magic-items`,
 `classes`, `ancestries`, `backgrounds`, `deities`, `patrons`.
 
 Each parsed entry becomes one JSON file in the matching `data/` folder
 (existing files are never overwritten). Warnings list anything the
 parser wasn't sure about — those entries are still written, just review
 them.
+
+### Properties (Charge, Devastating, ...)
+
+The system's Properties pack has no entry for rules the book adds. Run the
+`properties` type over the weapon and armor pages to create them as the
+module's own `properties` pack (`data/properties/`):
+
+```
+py -m pdf_importer book.pdf --type properties --pages 110-112 --system-packs PATH/data/packs
+```
+
+Their IDs are derived from the item type and name, so `weapons` / `armor`
+imports link to them by UUID (`Compendium.shadowdark-custom-content.properties.Item.<id>`)
+and the links survive re-imports. Properties the system already has
+(Finesse, Thrown, ...) link to the system's documents instead when you
+pass `--system-packs`.
 
 ### When extraction is messy (it will be, sometimes)
 

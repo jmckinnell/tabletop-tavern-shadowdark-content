@@ -1,0 +1,26 @@
+{
+  "_id": "PsLYiFEBEWtm9bPG",
+  "_key": "!items!PsLYiFEBEWtm9bPG",
+  "name": "Betrayal",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One creature of LV 7 or less you can see in range turns on its allies, regarding them as hostile enemies for the spell&#x27;s duration.</p>",
+    "tier": 3,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

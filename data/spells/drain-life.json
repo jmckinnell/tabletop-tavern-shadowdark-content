@@ -1,0 +1,26 @@
+{
+  "_id": "kqDi9kaGoRzWt49m",
+  "_key": "!items!kqDi9kaGoRzWt49m",
+  "name": "Drain Life",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One living creature you touch takes 2d6 damage.</p><p>You regain HP equal to half the damage you dealt (round down).</p><p>If you target an undead creature with this spell, you take damage and it regains HP instead.</p>",
+    "tier": 3,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "7qmKveferpd9jFzw",
+  "_key": "!items!7qmKveferpd9jFzw",
+  "name": "Revitalize",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One creature you touch surges with healing energy.</p><p>Roll a number of d10s equal to 1 + half your level (rounded down).</p><p>The target regains that many hit points.</p>",
+    "tier": 3,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

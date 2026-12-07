@@ -1,0 +1,17 @@
+{
+  "_id": "zPKdpJ4gP6FyRnab",
+  "_key": "!items!zPKdpJ4gP6FyRnab",
+  "name": "Ras-Godai",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You trained among the Ras-Godai assassins</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

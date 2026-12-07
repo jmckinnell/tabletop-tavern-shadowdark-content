@@ -1,0 +1,26 @@
+{
+  "_id": "LZ2H3bBspkSmPhJk",
+  "_key": "!items!LZ2H3bBspkSmPhJk",
+  "name": "Peace",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You calm the anger and hostility of all living creatures of LV 4 or less within near range.</p><p>These creatures will not attack you or your allies for the spell&#x27;s duration. This spell ends if the creatures notice any attempts to harm them.</p><p>When this spell ends, the creatures revert to their original dispositions.</p>",
+    "tier": 2,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

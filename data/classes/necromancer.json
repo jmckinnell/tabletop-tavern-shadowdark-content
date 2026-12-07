@@ -1,0 +1,22 @@
+{
+  "_id": "p2oCs7y5KFN8CjM8",
+  "_key": "!items!p2oCs7y5KFN8CjM8",
+  "name": "Necromancer",
+  "type": "Class",
+  "img": "icons/svg/combat.svg",
+  "system": {
+    "description": "<p>Feared mystics who see beyond the shores of the living world.</p><p>These warrior-mages guide the dead to their final rest or call them back from its dark waters to walk again in life.</p><p>Weapons: Crossbow, dagger, longsword, scimitar, staff, stave</p><p>Armor: Leather armor, chainmail</p><p>Hit Points: 1d6 per level</p><p>Death Sense. You can sense the location and general nature of undead and dying creatures within near of you.</p><p>River of Death. Your spirit has walked in the eternal river, and you have learned to resist the pull of death. You do not die at 0 CON, and you roll a d6 for your death timer instead of a d4.</p><p>Spellcasting. You can cast necromancer spells you know.</p><p>You know two tier 1 spells of your choice from the necromancer spell list (see pg. 122).</p><p>Each time you gain a level, you choose new necromancer spells to learn according to the Necromancer Spells Known Table.</p><p>You use your Charisma modifier to cast necromancer spells. The DC is 10 + the spell&#x27;s tier. If you fail a spellcasting check, you can&#x27;t cast that spell again until you complete a rest.</p><p>If you roll a natural 1 on a spellcasting check, you must also roll on the corresponding Necromancer Mishaps table for the spell&#x27;s tier (see pg. 186).</p><h3>Necromancer Spells Known</h3><p>Spells Known By Spell Tier</p><p>Level 1 2 3 4 5</p><table><tr><td>1</td><td>2</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>2</td><td>3</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>3</td><td>3</td><td>1</td><td>-</td><td>-</td><td>-</td></tr><tr><td>4</td><td>3</td><td>2</td><td>-</td><td>-</td><td>-</td></tr><tr><td>5</td><td>3</td><td>2</td><td>1</td><td>-</td><td>-</td></tr><tr><td>6</td><td>3</td><td>2</td><td>2</td><td>-</td><td>-</td></tr><tr><td>7</td><td>3</td><td>3</td><td>2</td><td>1</td><td>-</td></tr><tr><td>8</td><td>3</td><td>3</td><td>2</td><td>2</td><td>-</td></tr><tr><td>9</td><td>3</td><td>3</td><td>2</td><td>2</td><td>1</td></tr><tr><td>10</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td></tr></table><h3>Necromancer Talents</h3><p>2d6 Effect (2 repeat = additional use)</p><table><tr><td>2</td><td>The next time you die, you may return to life with full HP</td></tr><tr><td>3-7</td><td>+1 to your spellcasting checks or +1 to melee attacks</td></tr><tr><td>8-9</td><td>+2 to Strength, Constitution, or Charisma stat</td></tr><tr><td>10-11</td><td>Gain advantage on casting one spell you know</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table>",
+    "hitPoints": "1d6",
+    "armor": [],
+    "weapons": [],
+    "talents": [],
+    "titles": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

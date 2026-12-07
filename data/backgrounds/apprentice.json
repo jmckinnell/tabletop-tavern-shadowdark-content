@@ -1,0 +1,17 @@
+{
+  "_id": "LaHbl4hE15q29IYZ",
+  "_key": "!items!LaHbl4hE15q29IYZ",
+  "name": "Apprentice",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You were a wizard apprentice at Gedgarrin</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

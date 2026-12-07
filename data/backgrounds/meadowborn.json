@@ -1,0 +1,17 @@
+{
+  "_id": "Ui1NfowFbo1N8eAJ",
+  "_key": "!items!Ui1NfowFbo1N8eAJ",
+  "name": "Meadowborn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Halflings treat you as a cousin or good friend</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

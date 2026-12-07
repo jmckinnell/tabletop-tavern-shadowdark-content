@@ -1,0 +1,26 @@
+{
+  "_id": "5msbmbv684SEyZNl",
+  "_key": "!items!5msbmbv684SEyZNl",
+  "name": "Revenant",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You bolster an undead creature, infusing it with potent energy.</p><p>Transform an undead creature you touch into another undead creature that is up to two levels higher.</p><p>You can&#x27;t bring an undead creature above 10th level with this spell.</p>",
+    "tier": 4,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

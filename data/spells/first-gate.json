@@ -1,0 +1,26 @@
+{
+  "_id": "03hjr6Zh3EQEaZO9",
+  "_key": "!items!03hjr6Zh3EQEaZO9",
+  "name": "First Gate",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You can target a living creature of LV 2 or less or an undead creature of LV 4 or less.</p><p>The creature falls into a deep sleep. Being injured wakes it.</p>",
+    "tier": 1,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "uHC6WDiczqayet2W",
+  "_key": "!items!uHC6WDiczqayet2W",
+  "name": "Contagion",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A creature you touch is inflicted with a horrible wasting disease.</p><p>Choose a stat. The target must pass a DC 15 CON check each day or lose 1d6 points from this stat that cannot heal with rest.</p><p>The target dies when the stat reaches 0.</p>",
+    "tier": 4,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "permanent",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

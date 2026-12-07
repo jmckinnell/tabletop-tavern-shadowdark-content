@@ -1,0 +1,26 @@
+{
+  "_id": "ozeQG1wvqp7tWEJ8",
+  "_key": "!items!ozeQG1wvqp7tWEJ8",
+  "name": "Cacklerot",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One target you touch of LV 4 or less collapses helplessly with disturbing, pained laughter for the spell&#x27;s duration.</p>",
+    "tier": 2,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

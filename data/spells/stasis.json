@@ -1,0 +1,26 @@
+{
+  "_id": "rljcdM6ffNNtNaKx",
+  "_key": "!items!rljcdM6ffNNtNaKx",
+  "name": "Stasis",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A willing creature you touch becomes suspended in time. If the target is unwilling, it must be of LV 5 or less.</p><p>The target becomes unconscious and does not age. Its bodily functions cease, though it remains alive.</p><p>You may end the spell at any time or when a predefined condition you chose while casting the spell is met.</p>",
+    "tier": 4,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "permanent",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

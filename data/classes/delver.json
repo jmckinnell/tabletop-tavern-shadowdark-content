@@ -1,0 +1,22 @@
+{
+  "_id": "iFCpYLhC1bzvPuyS",
+  "_key": "!items!iFCpYLhC1bzvPuyS",
+  "name": "Delver",
+  "type": "Class",
+  "img": "icons/svg/combat.svg",
+  "system": {
+    "description": "<p>Steely-eyed explorers who delve the forgotten places of the earth.</p><p>They always have the right tool or know-how to get out of a jam.</p><p>Weapons: Club, crossbow, dagger, shortbow, shortsword, spear, staff, whip</p><p>Armor: Leather armor, chainmail, shields</p><p>Hit Points: 1d6 per level</p><p>Languages. You know two additional common languages.</p><p>Scavenger. When you expend the last of a consumable item you&#x27;ve carried since your last rest, roll a d6. On a 5 or 6, you regain one use of that item.</p><p>Trailblazer. You are adept at exploring inhospitable, lost, or unknown places. You have advantage on the following tasks:</p><p>• Climbing • Swimming • Foraging • Understanding unknown languages • Avoiding or escaping natural terrain hazards Trusty Gear. Choose one type of gear or weapon you can wield. You gain 1 + half your level (round down) on checks or attack rolls made with that type of gear or weapon.</p><h3>Delver Talents</h3><p>2d6 Effect (reroll 10-11 if Scavenger success range is 3-6)</p><table><tr><td>2</td><td>You gain 2 gear slots and an additional Trusty Gear</td></tr><tr><td>3-6</td><td>+1 to melee or ranged attacks and damage</td></tr><tr><td>7-9</td><td>+2 to Strength, Dexterity, or Constitution stat</td></tr><tr><td>10-11</td><td>Add one more point to your Scavenger success range</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table>",
+    "hitPoints": "1d6",
+    "armor": [],
+    "weapons": [],
+    "talents": [],
+    "titles": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

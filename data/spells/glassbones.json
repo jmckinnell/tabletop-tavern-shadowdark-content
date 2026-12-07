@@ -1,0 +1,26 @@
+{
+  "_id": "IUE63YC6U2AaMaSk",
+  "_key": "!items!IUE63YC6U2AaMaSk",
+  "name": "Glassbones",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A creature you touch becomes fragile. It takes double damage for the spell&#x27;s duration.</p>",
+    "tier": 4,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

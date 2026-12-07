@@ -1,0 +1,26 @@
+{
+  "_id": "BvlfuHOf42DIRCrq",
+  "_key": "!items!BvlfuHOf42DIRCrq",
+  "name": "Freya's Omen",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>Duration: 1d6 rounds.</p><p>For the spell&#x27;s duration, you do not lose the ability to cast a spell if you fail its spellcasting check.</p><p>If you critically fail a spellcasting check, you may reroll your check once. You must use the new result.</p>",
+    "tier": 4,
+    "class": [
+      "seer"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": -1
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "PDtqtKBwqLFFgOnK",
+  "_key": "!items!PDtqtKBwqLFFgOnK",
+  "name": "Paladin",
+  "type": "Class",
+  "img": "icons/svg/combat.svg",
+  "system": {
+    "description": "<p>Steel-clad paragons of knighthood who exemplify its highest ideals. They embody honor, duty, and courage.</p><p>Weapons: Bastard sword, dagger, greatsword, javelin, lance, longsword, shortsword</p><p>Armor: All armor and shields</p><p>Hit Points: 1d8 per level</p><p>Chivalric Oath. You swear to act with integrity, humility, and chivalry. You must give honor and mercy to the deserving.</p><p>If you break this oath, you lose your Inspiring Presence and Named Blade talents until completing a holy quest of great challenge.</p><p>Inspiring Presence. Allies within near of you rise from dying on a roll of 18-20 and regain HP equal to your CHA bonus (min. 1).</p><p>Enemies within near of you lose immunity to morale checks.</p><p>Mount. You have a warhorse with a lovely demeanor (pg.</p><p>114). It comes when you call.</p><p>You can only have one such mount at a time. Your mount has additional levels equal to half your level (round down).</p><p>If you lose your mount, you can use your downtime to acquire and train another. Pass a DC 15 CHA check for the new warhorse to become your mount. Lower the DC one step each attempt.</p><p>Named Blade. At 1st level, you gain a sword of your choice. It is a +0 magic weapon.</p><p>It becomes a +1 weapon at 2nd level, +2 at 5th level, and +3 at 8th level.</p><p>When you reach 3rd level, it gains a random magic weapon benefit (see SD pg. 293).</p><p>If you lose your Named Blade, you can find another by completing a holy quest.</p><h3>Paladin Talents</h3><p>2d6 Effect</p><table><tr><td>2</td><td>Your Named Blade gains a random magic weapon benefit</td></tr><tr><td>3-6</td><td>Gain +1 to attacks and damage with your Named Blade</td></tr><tr><td>7-9</td><td>+2 to Strength, Constitution, or Charisma stat</td></tr><tr><td>10-11</td><td>Increase your Inspiring Presence dying roll range by 1</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table>",
+    "hitPoints": "1d8",
+    "armor": [],
+    "weapons": [],
+    "talents": [],
+    "titles": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "4LhhAsa1iBwbUCq0",
+  "_key": "!items!4LhhAsa1iBwbUCq0",
+  "name": "Castaway",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Your ship and crew sank off the jungle&#x27;s shore</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "fvKS37YOTv04SNlP",
+  "_key": "!items!fvKS37YOTv04SNlP",
+  "name": "Lost",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You&#x27;ve seen The Lost; you possess terrible knowledge</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

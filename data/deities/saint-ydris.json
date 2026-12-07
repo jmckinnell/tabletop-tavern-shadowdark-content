@@ -1,0 +1,17 @@
+{
+  "_id": "AC5yVbspANeNBFtP",
+  "_key": "!items!AC5yVbspANeNBFtP",
+  "name": "Saint Ydris",
+  "type": "Patron",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>Saint Ydris is the Cursed Knight, the sacrificial martyr who trapped the spirit of a mighty demon within his own body so that it may be caged forever. In doing so, he birthed a zealous new order of knights who can wield demonic powers in the service of a higher calling. He suffers so they may fight.</p><h3>Saint Ydris Boons</h3><table><tr><th>2d6</th><th>Effect</th></tr><tr><td>2</td><td>Learn two witch spells of different tiers up to tier 3</td></tr><tr><td>3-7</td><td>Learn one witch spell of a tier you can cast (tier 1 if none)</td></tr><tr><td>8-9</td><td>+2 to Strength, Constitution, or Charisma stat</td></tr><tr><td>10-11</td><td>Gain an additional hit points die or +1 to spellcasting checks</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Destroy a powerful demon that infests this world.</p><p>2. Find the Emerald Blade that the Green Knights once wielded.</p><p>3. Overcome a curse or evil power and bend it to your will.</p><h3>In the Reaches</h3><p>Saint Ydris is viewed as both a savior and an abomination. His black-clad knights war eternally with the Green Knights of old.</p><p>Both fractured orders lay claim to the same artifacts and the same mission, yet their methods could not be more different.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

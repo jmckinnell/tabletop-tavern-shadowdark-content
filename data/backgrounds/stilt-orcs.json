@@ -1,0 +1,17 @@
+{
+  "_id": "wjHIgp7qUrNmGT42",
+  "_key": "!items!wjHIgp7qUrNmGT42",
+  "name": "Stilt Orcs",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Reclusive orcs raised you to thrive in the swamps</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

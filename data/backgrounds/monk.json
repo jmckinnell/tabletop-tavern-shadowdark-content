@@ -1,0 +1,17 @@
+{
+  "_id": "3cvklEHOFugDlbg9",
+  "_key": "!items!3cvklEHOFugDlbg9",
+  "name": "Monk",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You were a student in the Monastery of Yag-Kesh</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

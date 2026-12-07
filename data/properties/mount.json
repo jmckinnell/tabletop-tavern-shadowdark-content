@@ -1,0 +1,22 @@
+{
+  "_id": "sefOPq2uqx8fakAN",
+  "_key": "!items!sefOPq2uqx8fakAN",
+  "name": "Mount",
+  "type": "Property",
+  "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+  "system": {
+    "description": "<p>Mounts can wear this armor. The armor&#x27;s properties affect the mount.</p>",
+    "itemType": "armor",
+    "properties": [],
+    "source": {
+      "title": "western-reaches"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

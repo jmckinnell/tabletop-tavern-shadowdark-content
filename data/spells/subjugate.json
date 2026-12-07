@@ -1,0 +1,26 @@
+{
+  "_id": "dHmSDZh5BmrkOD2u",
+  "_key": "!items!dHmSDZh5BmrkOD2u",
+  "name": "Subjugate",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>In order to cast this spell, you must sprinkle a powdered diamond on the target.</p><p>Choose one creature in range that is currently under the effects of a dominate, feeblemind, or polymorph spell you have cast. The duration of that spell becomes 1 year.</p>",
+    "tier": 5,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "days",
+      "value": 365
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

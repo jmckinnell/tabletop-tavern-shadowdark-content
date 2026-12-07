@@ -1,0 +1,26 @@
+{
+  "_id": "03mwm8YYa0F8YmaK",
+  "_key": "!items!03mwm8YYa0F8YmaK",
+  "name": "Permanence",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>In order to cast this spell, you must sprinkle a powdered diamond on the target.</p><p>Choose one object in range that is currently under the effects of a spell you have cast. The duration of that spell becomes 1 year.</p><p>You cannot alter the original spell&#x27;s effects after casting permanence. For instance, you can no longer move an object under the effects of telekinesis.</p><p>PUSH/PULL You move one human-sized object or a creature of LV 4 or less a near distance.</p><p>If the target is anchored in a way that prevents free movement, the DC to cast this spell is 18.</p>",
+    "tier": 2,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

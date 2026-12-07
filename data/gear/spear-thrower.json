@@ -1,0 +1,29 @@
+{
+  "_id": "P7k7gYW0nxLU0IsQ",
+  "_key": "!items!P7k7gYW0nxLU0IsQ",
+  "name": "Spear-thrower",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>When used to throw a spear, increase the spear&#x27;s range to far.</p>",
+    "cost": {
+      "gp": 2,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "Utgyvx8wydLYDk9a",
+  "_key": "!items!Utgyvx8wydLYDk9a",
+  "name": "Backpack",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Holds all the gear you can carry. Don&#x27;t lose it.</p>",
+    "cost": {
+      "gp": 2,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 1
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

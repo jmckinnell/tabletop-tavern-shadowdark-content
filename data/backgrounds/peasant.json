@@ -1,0 +1,17 @@
+{
+  "_id": "Z6KB5tObIUDrZtfl",
+  "_key": "!items!Z6KB5tObIUDrZtfl",
+  "name": "Peasant",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You scrape out a living under a lord&#x27;s protection</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

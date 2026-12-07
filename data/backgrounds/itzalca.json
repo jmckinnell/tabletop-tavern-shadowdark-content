@@ -1,0 +1,17 @@
+{
+  "_id": "QCLzj6O8flwvYyVE",
+  "_key": "!items!QCLzj6O8flwvYyVE",
+  "name": "Itzalca",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>A human tribe raised you to know their ways</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

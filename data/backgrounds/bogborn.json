@@ -1,0 +1,17 @@
+{
+  "_id": "txOKyvF9ahULzCro",
+  "_key": "!items!txOKyvF9ahULzCro",
+  "name": "Bogborn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You can easily spot the bog&#x27;s hidden dangers</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

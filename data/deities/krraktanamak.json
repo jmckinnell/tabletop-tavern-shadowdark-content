@@ -1,0 +1,17 @@
+{
+  "_id": "VcPW5Dow1Q80gneJ",
+  "_key": "!items!VcPW5Dow1Q80gneJ",
+  "name": "Krraktanamak",
+  "type": "Patron",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>The deep waters grow deeper, the tides rise higher. The Lord of Claws waits in the lightless depths for salt water to wash over the earth and drown the world in silence. The mighty flood came once, and it will come again. Krraktanamak knows. Krraktanamak sees. His claws will tear limbs and flesh!</p><h3>Krraktanamak Boons</h3><table><tr><th>2d6</th><th>Effect (2 and 10-11 duplicate = reroll)</th></tr><tr><td>2</td><td>You grow functional gills and can swim effortlessly</td></tr><tr><td>3-7</td><td>Your skin hardens; gain +1 AC (reroll if at +3)</td></tr><tr><td>8-9</td><td>+2 to Strength or Constitution stat or +1 to melee attacks</td></tr><tr><td>10-11</td><td>Your arm turns into a crab claw you can wield (melee, d8)</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Drop a glorious offering into the deepest trench of the sea.</p><p>2. Drown a powerful foe who doubts Krraktanamak&#x27;s might.</p><p>3. Flood a place untouched by water or sink a large ship.</p><h3>In the Reaches</h3><p>Sailors who spent too much time at sea or marooned on islands start to hear the chant in their dreams: &quot;The deep water grows deeper. The tides rise higher.&quot; They know a watery apocalypse is coming to cover the earth.</p><p>Nobody ever believes them.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

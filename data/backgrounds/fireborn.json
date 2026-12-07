@@ -1,0 +1,17 @@
+{
+  "_id": "zGNOIJ4z3J5UGvvu",
+  "_key": "!items!zGNOIJ4z3J5UGvvu",
+  "name": "Fireborn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You can endure volcanic heat better than anyone</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

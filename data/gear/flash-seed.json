@@ -1,0 +1,29 @@
+{
+  "_id": "bmTeicQrKGzyp2GO",
+  "_key": "!items!bmTeicQrKGzyp2GO",
+  "name": "Flash seed",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>A sulfurous seed the size of a peach pit that explodes in a flash of light when it strikes a hard surface. Dark-adapted creatures within near who see it must pass a DC 12 CON check or be blinded for 1 round.</p>",
+    "cost": {
+      "gp": 1,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

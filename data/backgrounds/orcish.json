@@ -1,0 +1,17 @@
+{
+  "_id": "BPdc4Zt2sYs9ijR3",
+  "_key": "!items!BPdc4Zt2sYs9ijR3",
+  "name": "Orcish",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Mountain orcs raised you and taught you their ways</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

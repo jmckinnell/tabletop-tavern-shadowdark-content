@@ -1,0 +1,26 @@
+{
+  "_id": "7LNtV0YYL0o1D00c",
+  "_key": "!items!7LNtV0YYL0o1D00c",
+  "name": "Sacrifice",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>As a part of casting this spell, you must ritually sacrifice a living creature of LV 2 or higher.</p><p>The target you touch gains a bonus to their next check or attack roll equal to the sacrificed creature&#x27;s level.</p>",
+    "tier": 2,
+    "class": [
+      "seer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

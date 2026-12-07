@@ -1,0 +1,17 @@
+{
+  "_id": "gODGKb2pHVE2hqhL",
+  "_key": "!items!gODGKb2pHVE2hqhL",
+  "name": "Bandit",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You have connections with your old bandit crew</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

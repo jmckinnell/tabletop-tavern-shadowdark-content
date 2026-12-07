@@ -1,0 +1,17 @@
+{
+  "_id": "roAAjJtYGToejTfK",
+  "_key": "!items!roAAjJtYGToejTfK",
+  "name": "Scrag Trainer",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You can ride scrag and teach them tricks</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

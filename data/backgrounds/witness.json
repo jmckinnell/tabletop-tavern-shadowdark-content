@@ -1,0 +1,17 @@
+{
+  "_id": "OvlFlM51rABD3LLi",
+  "_key": "!items!OvlFlM51rABD3LLi",
+  "name": "Witness",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You&#x27;ve seen a lost city deep within the jungle</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

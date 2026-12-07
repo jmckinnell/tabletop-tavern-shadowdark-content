@@ -1,0 +1,17 @@
+{
+  "_id": "WlvNVSRjHhGJmnra",
+  "_key": "!items!WlvNVSRjHhGJmnra",
+  "name": "Miner",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You have an instinct for the stone&#x27;s many dangers</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

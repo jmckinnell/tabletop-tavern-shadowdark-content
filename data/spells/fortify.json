@@ -1,0 +1,26 @@
+{
+  "_id": "FBRxKNiSGVJYh8BN",
+  "_key": "!items!FBRxKNiSGVJYh8BN",
+  "name": "Fortify",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One creature you touch gains 1d6 temporary HP for the spell&#x27;s duration.</p><p>You cannot target the same creature with this spell again until its effects end.</p>",
+    "tier": 1,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

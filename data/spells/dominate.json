@@ -1,0 +1,26 @@
+{
+  "_id": "0kolXtthfE8bWDbp",
+  "_key": "!items!0kolXtthfE8bWDbp",
+  "name": "Dominate",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You subjugate the will of one creature of LV 9 or less that you can see within range.</p><p>The creature cannot act except to follow your commands for the spell&#x27;s duration.</p><p>On your turn, you can command the creature to take actions and move.</p><p>The creature acts and moves on its turn, following any instructions you gave it.</p>",
+    "tier": 4,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

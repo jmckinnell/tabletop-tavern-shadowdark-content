@@ -1,0 +1,26 @@
+{
+  "_id": "3Ezzd4ChA5E2eUHf",
+  "_key": "!items!3Ezzd4ChA5E2eUHf",
+  "name": "Finger of Death",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One creature you touch of LV 9 or less dies.</p><p>Treat a failed spellcasting check for this spell as a critical failure, and roll the mishap with disadvantage.</p>",
+    "tier": 5,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

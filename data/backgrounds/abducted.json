@@ -1,0 +1,17 @@
+{
+  "_id": "8lcas8Bpq7bhUWTb",
+  "_key": "!items!8lcas8Bpq7bhUWTb",
+  "name": "Abducted",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You awoke with no memory on a mountain peak</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

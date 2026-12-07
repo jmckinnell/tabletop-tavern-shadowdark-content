@@ -1,0 +1,26 @@
+{
+  "_id": "cb5DrdgEisXXTMQu",
+  "_key": "!items!cb5DrdgEisXXTMQu",
+  "name": "Odin's Wisdom",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>Duration: 1d6 rounds.</p><p>For the spell&#x27;s duration, add your level as an additional bonus to your Wisdom checks and spellcasting checks.</p>",
+    "tier": 4,
+    "class": [
+      "seer"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": -1
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

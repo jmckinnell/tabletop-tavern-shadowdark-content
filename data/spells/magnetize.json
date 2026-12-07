@@ -1,0 +1,26 @@
+{
+  "_id": "hDBWRD3wAP7fPee3",
+  "_key": "!items!hDBWRD3wAP7fPee3",
+  "name": "Magnetize",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One object you touch up to the size of a horse becomes powerfully magnetized.</p><p>It attracts all smaller magnetic objects within near.</p><p>If it can move, it is pulled toward larger magnetic objects within near. A metal creature must pass a STR check equal to your spellcasting check to resist.</p>",
+    "tier": 2,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

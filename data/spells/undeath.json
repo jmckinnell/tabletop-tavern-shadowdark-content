@@ -1,0 +1,26 @@
+{
+  "_id": "RdRVTr8jREbBQnPv",
+  "_key": "!items!RdRVTr8jREbBQnPv",
+  "name": "Undeath",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You touch one humanoid’s remains, and it rises as a zombie or skeleton under your control.</p><p>The remains must have at least three limbs and its head intact.</p><p>The creature acts on your turn.</p><p>You can only create one undead creature with this spell at a time.</p><p>When the spell ends, the corpse collapses into grave dust.</p>",
+    "tier": 1,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

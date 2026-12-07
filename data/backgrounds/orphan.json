@@ -1,0 +1,17 @@
+{
+  "_id": "x2P2DYXftx8qvftj",
+  "_key": "!items!x2P2DYXftx8qvftj",
+  "name": "Orphan",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You wandered into town as a ragged, lost child</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

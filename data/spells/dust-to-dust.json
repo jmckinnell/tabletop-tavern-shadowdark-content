@@ -1,0 +1,26 @@
+{
+  "_id": "al4CqzJKhzjzyS71",
+  "_key": "!items!al4CqzJKhzjzyS71",
+  "name": "Dust to Dust",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You command the spirits of the dead to seek their final rest.</p><p>All undead creatures of LV 10 or less within range must make a DC 15 CHA check. On a failure, they are destroyed.</p>",
+    "tier": 5,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

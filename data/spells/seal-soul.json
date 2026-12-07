@@ -1,0 +1,26 @@
+{
+  "_id": "7myGb2AD0nK9kiT5",
+  "_key": "!items!7myGb2AD0nK9kiT5",
+  "name": "Seal Soul",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One dead body you touch becomes sealed against necromantic energy.</p><p>This body cannot be used to create an undead creature or be possessed by a dead spirit.</p>",
+    "tier": 1,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "permanent",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

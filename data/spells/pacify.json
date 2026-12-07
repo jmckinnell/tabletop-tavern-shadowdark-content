@@ -1,0 +1,26 @@
+{
+  "_id": "n51evtYvpvCxUyU6",
+  "_key": "!items!n51evtYvpvCxUyU6",
+  "name": "Pacify",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>Choose one creature within range of LV 3 or less. It must make a morale check (creatures immune to morale checks are not affected by this spell).</p>",
+    "tier": 2,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

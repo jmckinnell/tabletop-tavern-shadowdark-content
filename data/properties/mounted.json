@@ -1,0 +1,22 @@
+{
+  "_id": "8IpFOnDmBJX6AKFR",
+  "_key": "!items!8IpFOnDmBJX6AKFR",
+  "name": "Mounted",
+  "type": "Property",
+  "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+  "system": {
+    "description": "<p>This weapon can only be wielded while mounted.</p>",
+    "itemType": "weapon",
+    "properties": [],
+    "source": {
+      "title": "western-reaches"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

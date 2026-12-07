@@ -16,8 +16,12 @@ import sys
 from pathlib import Path
 
 from . import schema
-from .extract import extract_text
-from .parsers import gear, monsters, prose, spells
+from .extract import (extract_ancestry_text, extract_class_text,
+                      extract_god_text, extract_item_table_text,
+                      extract_text)
+from .parsers import ancestries, backgrounds, classes, gods, gear, monsters, prose, spells
+from .dedupe import differences
+from .system_index import SystemIndex
 from .textutil import slugify
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -28,13 +32,14 @@ TYPES = {
     "spells": (spells.parse, schema.spell_doc, "spells"),
     "weapons": (gear.parse_weapons, schema.weapon_doc, "gear"),
     "armor": (gear.parse_armor, schema.armor_doc, "gear"),
+    "properties": (gear.parse_properties, schema.property_doc, "properties"),
     "gear": (gear.parse_basic, schema.basic_doc, "gear"),
     "magic-items": (prose.parse, schema.magic_item_doc, "magic-items"),
-    "classes": (prose.parse, schema.class_doc, "classes"),
-    "ancestries": (prose.parse, schema.ancestry_doc, "ancestries"),
-    "backgrounds": (prose.parse, schema.background_doc, "backgrounds"),
-    "deities": (prose.parse, schema.deity_doc, "deities"),
-    "patrons": (prose.parse, schema.patron_doc, "deities"),
+    "classes": (classes.parse, schema.class_doc, "classes"),
+    "ancestries": (ancestries.parse, schema.ancestry_doc, "ancestries"),
+    "backgrounds": (backgrounds.parse, schema.background_doc, "backgrounds"),
+    "deities": (gods.parse, schema.deity_doc, "deities"),
+    "patrons": (gods.parse, schema.patron_doc, "deities"),
 }
 
 
@@ -47,14 +52,20 @@ def main(argv=None):
     ap.add_argument("--type", required=True, choices=sorted(TYPES),
                     help="Kind of content on the given pages")
     ap.add_argument("--pages", help="Page range, e.g. '194-250' or '36,38-40' (1-based)")
-    ap.add_argument("--columns", type=int, default=2,
-                    help="Column count of the page layout (default 2; use 1 for tables)")
+    ap.add_argument("--columns", type=int, default=None,
+                    help="Column count of the page layout (default 2, or 1 for "
+                         "backgrounds; use 1 for tables)")
     ap.add_argument("--out", help="Output directory (default: data/<type>/)")
     ap.add_argument("--from-text", metavar="FILE",
                     help="Parse a plain-text file instead of a PDF (useful after "
                          "hand-cleaning a --dump-text output)")
     ap.add_argument("--dump-text", metavar="FILE",
                     help="Also write the raw extracted text to FILE for inspection/cleanup")
+    ap.add_argument("--system-packs", metavar="DIR",
+                    help="The Shadowdark system's data/packs directory. Entries the "
+                         "system already ships (same type and name, same stats) are "
+                         "skipped; same-name entries with different stats are written "
+                         "with a warning.")
     ap.add_argument("--dry-run", action="store_true",
                     help="Parse and report, but write no JSON files")
     args = ap.parse_args(argv)
@@ -64,8 +75,18 @@ def main(argv=None):
 
     if args.from_text:
         text = Path(args.from_text).read_text(encoding="utf-8")
+    elif args.type == "classes":
+        # Class pages mix columns and full-width tables; --columns is ignored.
+        text = extract_class_text(args.pdf, pages=args.pages)
+    elif args.type in ("weapons", "armor", "gear", "properties"):
+        text = extract_item_table_text(args.pdf, pages=args.pages)
+    elif args.type in ("deities", "patrons"):
+        text = extract_god_text(args.pdf, pages=args.pages)
+    elif args.type == "ancestries":
+        text = extract_ancestry_text(args.pdf, pages=args.pages)
     else:
-        text = extract_text(args.pdf, pages=args.pages, columns=args.columns)
+        columns = args.columns or (1 if args.type == "backgrounds" else 2)
+        text = extract_text(args.pdf, pages=args.pages, columns=columns)
 
     if args.dump_text:
         Path(args.dump_text).write_text(text, encoding="utf-8")
@@ -77,9 +98,22 @@ def main(argv=None):
     out_dir = Path(args.out) if args.out else REPO_ROOT / "data" / subdir
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    index = SystemIndex(args.system_packs) if args.system_packs else None
+    if args.type in ("weapons", "armor"):
+        for entry in entries:
+            gear.apply_properties(entry, index, args.type.rstrip("s"))
     written = []
     for entry in entries:
         doc = build(entry)
+        if index:
+            theirs = index.find(doc["type"], doc["name"])
+            if theirs:
+                diffs = differences(index, doc, theirs)
+                if not diffs:
+                    warnings.append(f"{doc['name']}: already in the system - skipped")
+                    continue
+                warnings.append(f"{doc['name']}: also in the system but differs "
+                                f"({'; '.join(diffs)}) - written")
         path = out_dir / f"{slugify(doc['name'])}.json"
         if path.exists():
             warnings.append(f"{doc['name']}: {path.name} already exists - skipped "

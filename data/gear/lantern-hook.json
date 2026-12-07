@@ -1,0 +1,29 @@
+{
+  "_id": "ou9NqcHhFitwdyGm",
+  "_key": "!items!ou9NqcHhFitwdyGm",
+  "name": "Lantern hook",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Connects to a belt and allows the hands-free use of a lantern.</p>",
+    "cost": {
+      "gp": 0,
+      "sp": 5,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "euCJU16VsuSbtKKv",
+  "_key": "!items!euCJU16VsuSbtKKv",
+  "name": "Outlander",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You came with a caravan from a distant land</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

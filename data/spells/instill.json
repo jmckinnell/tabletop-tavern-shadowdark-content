@@ -1,0 +1,26 @@
+{
+  "_id": "rus9Fmizzxyl6Uor",
+  "_key": "!items!rus9Fmizzxyl6Uor",
+  "name": "Instill",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One weapon you wield is imbued with life force. It becomes a +1 weapon for the spell&#x27;s duration.</p><p>If the weapon is a staff, it deals d6 damage instead of d4.</p>",
+    "tier": 1,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

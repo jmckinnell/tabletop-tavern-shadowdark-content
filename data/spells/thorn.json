@@ -1,0 +1,26 @@
+{
+  "_id": "BSP3P6oaMuKU93Jl",
+  "_key": "!items!BSP3P6oaMuKU93Jl",
+  "name": "Thorn",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A weapon or suit of armor you touch sprouts dense thorns.</p><p>Weapons become magical and deal +1d4 damage for the spell&#x27;s duration.</p><p>Armor becomes magical and deals 1d4 damage to anyone who hits its wearer with a melee attack for the spell&#x27;s duration.</p><p>If your deity is Gede, cast this spell with ADV.</p><p>Cha Priests who worship a chaotic deity can choose from the below spells in addition to standard priest spells.</p>",
+    "tier": 1,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

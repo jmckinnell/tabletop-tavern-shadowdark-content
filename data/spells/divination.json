@@ -1,0 +1,26 @@
+{
+  "_id": "WN3Wi4OhtdKNDZxw",
+  "_key": "!items!WN3Wi4OhtdKNDZxw",
+  "name": "Divination",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You throw the divining bones or peer into the blackness between the stars, seeking a portent.</p><p>You can ask the GM one yes or no question. The GM truthfully answers &quot;yes&quot; or &quot;no.&quot; If you cast this spell more than once in 24 hours, treat a failed spellcasting check for it as a critical failure instead.</p>",
+    "tier": 3,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

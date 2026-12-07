@@ -1,0 +1,39 @@
+{
+  "_id": "boAq3uscVlPyu0TU",
+  "_key": "!items!boAq3uscVlPyu0TU",
+  "name": "Chakram",
+  "type": "Weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "type": "ranged",
+    "range": "near",
+    "damage": {
+      "oneHanded": "d6",
+      "twoHanded": ""
+    },
+    "baseWeapon": "",
+    "properties": [
+      "Compendium.shadowdark.properties.Item.R9rw4pKdIHfJJoyJ",
+      "Compendium.shadowdark.properties.Item.c35ROL1nXwC840kC"
+    ],
+    "cost": {
+      "gp": 20,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

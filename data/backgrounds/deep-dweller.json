@@ -1,0 +1,17 @@
+{
+  "_id": "LdfMBz5JlOPpyrIn",
+  "_key": "!items!LdfMBz5JlOPpyrIn",
+  "name": "Deep Dweller",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You know the ways of deep and silent places</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

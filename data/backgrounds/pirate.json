@@ -1,0 +1,17 @@
+{
+  "_id": "HerTIzk8BIOiMxKe",
+  "_key": "!items!HerTIzk8BIOiMxKe",
+  "name": "Pirate",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You have a criminal past and friends in low places</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

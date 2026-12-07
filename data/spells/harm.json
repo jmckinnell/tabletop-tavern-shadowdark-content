@@ -1,0 +1,26 @@
+{
+  "_id": "mZTE9DKj2BxtCdCX",
+  "_key": "!items!mZTE9DKj2BxtCdCX",
+  "name": "Harm",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One creature you touch goes to 0 hit points.</p><p>You cannot cast this spell again until you complete penance.</p>",
+    "tier": 5,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

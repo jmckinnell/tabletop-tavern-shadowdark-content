@@ -1,0 +1,17 @@
+{
+  "_id": "zVW6hPc3xpL3jokS",
+  "_key": "!items!zVW6hPc3xpL3jokS",
+  "name": "Snake Catcher",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You know how to trick and charm snakes</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

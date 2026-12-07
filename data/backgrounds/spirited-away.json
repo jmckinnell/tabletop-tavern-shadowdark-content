@@ -1,0 +1,17 @@
+{
+  "_id": "SgY01PMxkE0l9iV7",
+  "_key": "!items!SgY01PMxkE0l9iV7",
+  "name": "Spirited Away",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>A hag kidnapped you and raised you for years</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

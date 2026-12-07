@@ -1,0 +1,17 @@
+{
+  "_id": "LduFoB7yVgvty5Sj",
+  "_key": "!items!LduFoB7yVgvty5Sj",
+  "name": "Revived",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Someone brought your spirit back from death</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

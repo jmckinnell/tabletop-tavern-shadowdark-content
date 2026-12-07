@@ -1,0 +1,17 @@
+{
+  "_id": "soPJCsGOUjfZx6j8",
+  "_key": "!items!soPJCsGOUjfZx6j8",
+  "name": "Ghostly",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>Swamp halflings raised you to move about unseen</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

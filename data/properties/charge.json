@@ -1,0 +1,22 @@
+{
+  "_id": "W9J8alihAFLbHd1K",
+  "_key": "!items!W9J8alihAFLbHd1K",
+  "name": "Charge",
+  "type": "Property",
+  "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+  "system": {
+    "description": "<p>You can only attack with this weapon after moving at least a near distance.</p>",
+    "itemType": "weapon",
+    "properties": [],
+    "source": {
+      "title": "western-reaches"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

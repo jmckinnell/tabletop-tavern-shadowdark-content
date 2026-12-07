@@ -1,0 +1,26 @@
+{
+  "_id": "Th0SNLQQVszflHf5",
+  "_key": "!items!Th0SNLQQVszflHf5",
+  "name": "Rend",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You become a conduit of pure chaos, shredding all organized magic around you.</p><p>For the spell&#x27;s duration, you are immune to all spells and magical effects from lawful sources.</p><p>If your deity is Memnon, cast this spell with ADV.</p>",
+    "tier": 3,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "KVaRs6N1cVKM29ZF",
+  "_key": "!items!KVaRs6N1cVKM29ZF",
+  "name": "Miner's putty, jar",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>A jar with three uses of a tacky brown putty. One glob is strong enough to bond 500 pounds of weight. After use, it dries and flakes off in one day.</p>",
+    "cost": {
+      "gp": 0,
+      "sp": 5,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

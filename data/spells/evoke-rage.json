@@ -1,0 +1,26 @@
+{
+  "_id": "WJVqUWAsuGBraF4d",
+  "_key": "!items!WJVqUWAsuGBraF4d",
+  "name": "Evoke Rage",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>Duration: 1d4 rounds.</p><p>You call out the berserk rage locked inside someone.</p><p>One willing humanoid you touch enters a berserk state. The target is immune to morale checks, has ADV on STR checks and melee attacks, and deals +1d4 damage for the spell&#x27;s duration.</p><p>If the target does not attack another creature on its turn, the spell ends.</p>",
+    "tier": 1,
+    "class": [
+      "seer"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

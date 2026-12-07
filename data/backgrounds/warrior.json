@@ -1,0 +1,17 @@
+{
+  "_id": "ardpDMbvvn5Xk31F",
+  "_key": "!items!ardpDMbvvn5Xk31F",
+  "name": "Warrior",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You have pledged military service to a Kyzian Prince</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "MXSbvCbMeI8cJU2S",
+  "_key": "!items!MXSbvCbMeI8cJU2S",
+  "name": "Summon Storm",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You summon a violent storm that affects an area around you out to one mile for the duration.</p><p>The storm brings darkened skies, severe wind, and driving rain.</p><p>For the duration of the spell, you can cast control water (Shadowdark RPG pg. 57), even if you do not know the spell.</p><p>For the duration of the spell, you can cast lightning bolt (Shadowdark RPG pg. 64), even if you do not know the spell.</p>",
+    "tier": 4,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 10
+    },
+    "range": "1 mile"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

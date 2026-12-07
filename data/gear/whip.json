@@ -1,0 +1,38 @@
+{
+  "_id": "deerQMsAveLKlW1H",
+  "_key": "!items!deerQMsAveLKlW1H",
+  "name": "Whip",
+  "type": "Weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "type": "melee",
+    "range": "near",
+    "damage": {
+      "oneHanded": "d4",
+      "twoHanded": ""
+    },
+    "baseWeapon": "",
+    "properties": [
+      "Compendium.shadowdark.properties.Item.rqQwpoeWEqi0ZcYK"
+    ],
+    "cost": {
+      "gp": 3,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

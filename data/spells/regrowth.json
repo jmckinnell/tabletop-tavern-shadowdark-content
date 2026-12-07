@@ -1,0 +1,26 @@
+{
+  "_id": "MOABbNv6QeFpJZsa",
+  "_key": "!items!MOABbNv6QeFpJZsa",
+  "name": "Regrowth",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>One creature you touch regains 1 HP or regrows a lost body part of your choice.</p>",
+    "tier": 2,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

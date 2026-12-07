@@ -1,0 +1,26 @@
+{
+  "_id": "lyumBZIjmbSiVWRB",
+  "_key": "!items!lyumBZIjmbSiVWRB",
+  "name": "Invisibility",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A creature you touch becomes invisible for the spell’s duration.</p><p>The spell ends if the target attacks or casts a spell.</p>",
+    "tier": 2,
+    "class": [
+      "witch"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 10
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

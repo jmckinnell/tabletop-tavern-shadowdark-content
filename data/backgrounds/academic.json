@@ -1,0 +1,17 @@
+{
+  "_id": "f3oCFxVKK5q8op8q",
+  "_key": "!items!f3oCFxVKK5q8op8q",
+  "name": "Academic",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You study ancient ruins and lost civilizations</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

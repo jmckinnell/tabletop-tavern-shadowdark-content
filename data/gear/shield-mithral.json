@@ -1,0 +1,37 @@
+{
+  "_id": "4vZqqAgFhfk9EDEq",
+  "_key": "!items!4vZqqAgFhfk9EDEq",
+  "name": "Shield, mithral",
+  "type": "Armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "ac": {
+      "base": 0,
+      "modifier": 2,
+      "attribute": ""
+    },
+    "baseArmor": "",
+    "properties": [
+      "Compendium.shadowdark.properties.Item.jq0m0lGb7QOCSJXL",
+      "Compendium.shadowdark.properties.Item.61gM0DuJQwLbIBwu"
+    ],
+    "cost": {
+      "gp": 40,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 0,
+      "per_slot": 1,
+      "free_carry": 0
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

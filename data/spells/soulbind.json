@@ -1,0 +1,26 @@
+{
+  "_id": "en3EGfrl0jc9iUcE",
+  "_key": "!items!en3EGfrl0jc9iUcE",
+  "name": "Soulbind",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You seal the soul of a living creature, preventing magic from leeching into it.</p><p>One creature you touch becomes nearly impervious to all magic. For the spell&#x27;s duration, all other spells targeting the creature (harmful or helpful) are DC 18 to cast.</p><p>This spell ends as soon as the target is affected by another spell.</p>",
+    "tier": 2,
+    "class": [
+      "seer"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

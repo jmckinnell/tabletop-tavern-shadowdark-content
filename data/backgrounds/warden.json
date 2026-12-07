@@ -1,0 +1,17 @@
+{
+  "_id": "WzlmROuULHckisPG",
+  "_key": "!items!WzlmROuULHckisPG",
+  "name": "Warden",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You tend to the ancient tombs and burial mounds</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

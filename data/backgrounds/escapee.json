@@ -1,0 +1,17 @@
+{
+  "_id": "lJK736Aii0NhM5ub",
+  "_key": "!items!lJK736Aii0NhM5ub",
+  "name": "Escapee",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You escaped a cult dedicated to the demon Molek</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

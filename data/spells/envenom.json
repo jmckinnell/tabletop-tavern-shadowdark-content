@@ -1,0 +1,26 @@
+{
+  "_id": "JCNmiSWYEVzqavZy",
+  "_key": "!items!JCNmiSWYEVzqavZy",
+  "name": "Envenom",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You turn one cup or vial of potable liquid into a toxic poison.</p><p>It still appears to be the original liquid in all ways.</p><p>A living creature of LV 10 or less who drinks the liquid must pass a DC 15 CON check or go to 0 HP.</p>",
+    "tier": 2,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

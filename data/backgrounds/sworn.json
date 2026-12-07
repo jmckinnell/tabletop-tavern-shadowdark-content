@@ -1,0 +1,17 @@
+{
+  "_id": "5GLY59HFeQzbtIZf",
+  "_key": "!items!5GLY59HFeQzbtIZf",
+  "name": "Sworn",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You made a risky bargain with a swamp demon</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

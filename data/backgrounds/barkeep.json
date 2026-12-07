@@ -1,0 +1,17 @@
+{
+  "_id": "wuhADHoPLDI9Z3LQ",
+  "_key": "!items!wuhADHoPLDI9Z3LQ",
+  "name": "Barkeep",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You&#x27;re talented at gossip and hospitality</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "4vGJhFzftmVAY4Gp",
+  "_key": "!items!4vGJhFzftmVAY4Gp",
+  "name": "Coin",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>One gold piece (gp) is worth 10 silver pieces (sp) or 100 copper pieces (cp). Some call gold pieces &quot;draks,&quot; silver pieces &quot;drems,&quot; and copper pieces &quot;jibs.&quot;</p>",
+    "cost": {
+      "gp": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 100,
+      "free_carry": 100
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

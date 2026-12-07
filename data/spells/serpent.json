@@ -1,0 +1,26 @@
+{
+  "_id": "QMikEe1SogaQBptK",
+  "_key": "!items!QMikEe1SogaQBptK",
+  "name": "Serpent",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>An ordinary stick you touch turns into a loyal cobra.</p><p>The cobra acts on your turn and follows simple instructions you give it, such as &quot;attack&quot; or &quot;wait.&quot; When the spell ends, the cobra slithers away.</p>",
+    "tier": 3,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

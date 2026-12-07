@@ -1,0 +1,17 @@
+{
+  "_id": "DseULTBeYd391nRV",
+  "_key": "!items!DseULTBeYd391nRV",
+  "name": "Yag-Kesh",
+  "type": "Patron",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>Yag-Kesh is an ageless being from a distant dimension of space and time. His mind holds countless senses and thoughts at once, knitting them into a vast constellation of understanding beyond the ken of mortals.</p><p>Those who make brief mental contact with him gain 1,000 years of insight in one moment.</p><h3>Yag-kesh Boons</h3><table><tr><th>2d6</th><th>Effect (2 duplicate = reroll, 10-11 = reroll if +3 total)</th></tr><tr><td>2</td><td>Your Wisdom stat becomes 20 (+5)</td></tr><tr><td>3-7</td><td>Gain +2 to Strength, Dexterity, or Wisdom stat</td></tr><tr><td>8-9</td><td>Increase the damage die of your strikes 1 step (reroll if d12)</td></tr><tr><td>10-11</td><td>All weapons you wield gain an additional +1 magical bonus</td></tr><tr><td>12</td><td>Choose one option or 2 points to distribute to stats</td></tr></table><h3>Demands</h3><p>1. Surrender to total peace in a moment of immense danger.</p><p>2. Cleanse a powerful soul suffering from wrath or hatred.</p><p>3. Use no weapon but your own hands for three moon cycles.</p><h3>In the Reaches</h3><p>Yag-Kesh has been worshipped as both an apocalyptic demon and a benevolent god by many cults (he failed to notice most of this during his meditations).</p><p>His current monk students of the last 1,000 years have a true understanding of his teachings.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "JTfy6nsdihhrsrxa",
+  "_key": "!items!JTfy6nsdihhrsrxa",
+  "name": "Meridian",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You&#x27;re from the City of Masks and know it well</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

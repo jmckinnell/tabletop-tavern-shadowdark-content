@@ -1,0 +1,29 @@
+{
+  "_id": "JBJ0aYz8vcaUvEuZ",
+  "_key": "!items!JBJ0aYz8vcaUvEuZ",
+  "name": "Candle (3)",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Sheds light out to a close distance for 20 minutes of real time. Light can be hidden from outside observation behind a cloak or hand.</p>",
+    "cost": {
+      "gp": 0,
+      "sp": 0,
+      "cp": 5
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 3,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

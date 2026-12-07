@@ -1,0 +1,26 @@
+{
+  "_id": "zzTmLstUUBpDqbRc",
+  "_key": "!items!zzTmLstUUBpDqbRc",
+  "name": "Wrack",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A creature you can see within range of LV 5 or less is overcome by agonizing pain.</p><p>The target must pass a CON check on its turn equal to your last spellcasting check or it cannot move or act.</p>",
+    "tier": 2,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "focus",
+      "value": -1
+    },
+    "range": "far"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

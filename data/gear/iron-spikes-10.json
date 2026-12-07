@@ -1,0 +1,29 @@
+{
+  "_id": "zpP4uI25sOKHcXIK",
+  "_key": "!items!zpP4uI25sOKHcXIK",
+  "name": "Iron spikes (10)",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Strong spikes with holes for threading rope. Can be hammered into hard materials.</p>",
+    "cost": {
+      "gp": 1,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 10,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

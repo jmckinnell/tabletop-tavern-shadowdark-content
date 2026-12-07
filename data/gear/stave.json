@@ -1,0 +1,39 @@
+{
+  "_id": "FIGzLd3kOIUU4SoN",
+  "_key": "!items!FIGzLd3kOIUU4SoN",
+  "name": "Stave",
+  "type": "Weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "type": "melee",
+    "range": "close",
+    "damage": {
+      "oneHanded": "",
+      "twoHanded": "d6"
+    },
+    "baseWeapon": "",
+    "properties": [
+      "Compendium.shadowdark.properties.Item.b6Gm2ULKj2qyy2xJ",
+      "Compendium.shadowdark.properties.Item.Op1yKvM7uq5pdopr"
+    ],
+    "cost": {
+      "gp": 2,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

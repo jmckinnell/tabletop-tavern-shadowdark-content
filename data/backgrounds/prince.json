@@ -1,0 +1,17 @@
+{
+  "_id": "S2dsRnH3aTGFrlsb",
+  "_key": "!items!S2dsRnH3aTGFrlsb",
+  "name": "Prince",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You are the leader of a small clan of Kyzian nomads</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

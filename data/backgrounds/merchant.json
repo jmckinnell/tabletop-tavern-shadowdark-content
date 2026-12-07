@@ -1,0 +1,17 @@
+{
+  "_id": "Y0hv49PlJUUu3rUC",
+  "_key": "!items!Y0hv49PlJUUu3rUC",
+  "name": "Merchant",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You are a skilled haggler and always get a deal</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+{
+  "_id": "BDJrnXSiybK7tDgU",
+  "_key": "!items!BDJrnXSiybK7tDgU",
+  "name": "Thief",
+  "type": "Background",
+  "img": "icons/svg/village.svg",
+  "system": {
+    "description": "<p>You have connections to a local Thieves&#x27; Guild</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "pK5G9d2aBSmORTj8",
+  "_key": "!items!pK5G9d2aBSmORTj8",
+  "name": "Duelist",
+  "type": "Class",
+  "img": "icons/svg/combat.svg",
+  "system": {
+    "description": "<p>Spinning swordsmen and fast- talking fame mongers. Duelists deliver insults and injuries alike to defeat their foes in style.</p><p>Weapons: Dagger, all swords</p><p>Armor: Leather armor, mithral chainmail</p><p>Hit Points: 1d8 per level</p><p>Parry. Once per day, an attack of your choice that would hit you misses instead.</p><p>Tale Spinner. You may make a DC 15 CHA check. If you pass, unknown people around you believe you are famous and important for the remainder of your interaction with them.</p><p>The same individual cannot be fooled by this twice.</p><p>Taunt. When an enemy misses you with an attack, you have advantage on attacks against that enemy next round.</p><h3>Duelist Talents</h3><p>2d6 Effect (2 duplicate = +1 use per day)</p><table><tr><td>2</td><td>1/day, all attacks that would hit you this round miss instead</td></tr><tr><td>3-6</td><td>+1 to melee attacks and damage or +1 Parry per day</td></tr><tr><td>7-9</td><td>+2 to Strength, Dexterity, or Charisma stat</td></tr><tr><td>10-11</td><td>Deal +1d6 damage when you hit with a Taunt attack</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table>",
+    "hitPoints": "1d8",
+    "armor": [],
+    "weapons": [],
+    "talents": [],
+    "titles": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

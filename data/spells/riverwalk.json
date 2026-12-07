@@ -1,0 +1,26 @@
+{
+  "_id": "di3VW28nt0raGz2G",
+  "_key": "!items!di3VW28nt0raGz2G",
+  "name": "Riverwalk",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You can only cast this spell while standing in a river.</p><p>You briefly step into the River of Death, sliding between space and time itself.</p><p>You and any willing creatures you choose within close range teleport to another river you&#x27;ve stood in on your same plane.</p>",
+    "tier": 5,
+    "class": [
+      "necromancer"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

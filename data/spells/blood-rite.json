@@ -1,0 +1,26 @@
+{
+  "_id": "Lt1X9ZLfRikPpn7i",
+  "_key": "!items!Lt1X9ZLfRikPpn7i",
+  "name": "Blood Rite",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You enter a supernatural rage.</p><p>For the spell&#x27;s duration, you have ADV on melee attacks, and your attacks deal +1d8 damage.</p><p>You must make a melee attack against the creature nearest to you on your turn, even if it&#x27;s an ally. If you cannot, the spell ends.</p><p>If your deity is Ramlaat, cast this spell with ADV.</p>",
+    "tier": 3,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "self"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "4aQFkfQbkKLeU8lo",
+  "_key": "!items!4aQFkfQbkKLeU8lo",
+  "name": "Cleanse",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>You expunge natural toxins from one creature you touch.</p><p>End the effects of one poison currently affecting the target.</p>",
+    "tier": 1,
+    "class": [
+      "wizard"
+    ],
+    "duration": {
+      "type": "instant",
+      "value": -1
+    },
+    "range": "close"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}
