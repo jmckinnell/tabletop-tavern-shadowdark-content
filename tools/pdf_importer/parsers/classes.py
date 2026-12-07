@@ -105,6 +105,22 @@ def _parse_languages(text):
     return out
 
 
+def _dice_table(title, header, rows):
+    """'d10 Effect (you may reroll duplicates)' + '1 Mad Certainty. ...' ->
+    {title, formula, note, rows: [(low, high, text)]}."""
+    dm = re.match(r"^(\d*)d(\d+)", header, re.IGNORECASE)
+    formula = f"{dm.group(1) or 1}d{dm.group(2)}"
+    note = re.sub(r"^\d*d\d+\s*(Effect|Details)\s*\(?|\)$", "", header, flags=re.IGNORECASE).strip()
+    parsed = []
+    for row in rows:
+        m = _ROLL_ROW.match(row)
+        if m:
+            low = int(m.group(1))
+            parsed.append((low, int(m.group(2) or low), m.group(3)))
+    return {"title": title, "formula": formula,
+            "note": note[:1].upper() + note[1:], "rows": parsed}
+
+
 def _is_active(feature):
     return bool(_ACTIVE.search(" ".join(feature["text"])))
 
@@ -188,18 +204,30 @@ def parse(text, titles_text=""):
             f["active"] = _is_active(f) and f["name"].lower() != "spellcasting"
 
         tables, talent_table, spells_known = [], None, None
+        extra_tables = []
         for s in e.pop("_sections"):
             title = s["title"].lower()
-            header, rows = _rows(s["lines"])
+            if any(l.startswith("@@ROW ") for l in s["lines"]):
+                header = [l[len("@@HEAD "):] for l in s["lines"] if l.startswith("@@HEAD ")]
+                rows = [l[len("@@ROW "):].replace(" | ", " ", 1)
+                        for l in s["lines"] if l.startswith("@@ROW ")]
+                s["lines"] = [l for l in s["lines"] if not l.startswith("@@")]
+            else:
+                header, rows = _rows(s["lines"])
             table = {"title": s["title"], "header": header, "rows": rows,
                      "text": lines_to_paragraphs(s["lines"])}
             if title == f"{e['name'].lower()} talents":
                 talent_table = table
             elif title.endswith("spells known"):
                 spells_known = table
+            elif header and re.match(r"^\d*d\d+\s+Effect|^\d*d\d+\s+Details", header[0], re.IGNORECASE):
+                # A second dice table of talents (Wyrdling's Corruption): kept
+                # as its own roll table rather than description text.
+                extra_tables.append(_dice_table(s["title"], header[0], rows))
             else:
                 tables.append(table)
         e["tables"] = tables
+        e["extra_tables"] = extra_tables
         if talent_table:
             note = re.sub(r"^\d*d\d+\s*Effect\s*\(?|\)$", "", " ".join(talent_table["header"])).strip()
             e["talent_table"] = {"formula": "2d6", "note": note, "rows": []}

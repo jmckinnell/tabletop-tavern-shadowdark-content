@@ -1,0 +1,23 @@
+{
+  "_id": "bbeugHChwWXA1CZ5",
+  "_key": "!items!bbeugHChwWXA1CZ5",
+  "name": "Creepy Stillness",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You gain ADV on DEX checks to hide and sneak.</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

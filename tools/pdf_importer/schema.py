@@ -433,8 +433,23 @@ def class_extras(entry):
     name = entry["name"]
     out = {"talents": [], "class-abilities": [], "rollable-tables": []}
 
+    # Extra talent tables (Wyrdling's Corruption) are linked from the features
+    # that tell you to roll on them ("Roll one talent on the Corruption Table").
+    table_links = {}
+    for extra in entry.get("extra_tables", []):
+        table_links[extra["title"]] = (
+            _uuid("rollable-tables", extra_table_id(name, extra["title"]), "RollTable"),
+            _extra_table_name(extra["title"]))
+
+    def link_tables(paragraphs):
+        for title, (uuid, label) in table_links.items():
+            paragraphs = [re.sub(rf"(?i)\b{re.escape(title)} table\b",
+                                 f"@UUID[{uuid}]{{{label}}}", p) for p in paragraphs]
+        return paragraphs
+
     # Class features -> Talents (talentClass "class"); active ones also Abilities.
     for f in entry.get("features", []):
+        f = {**f, "text": link_tables(f["text"])}
         out["talents"].append(_talent_doc(name, "class", f["name"], f["text"],
                                           "class", "Class", name))
         if f.get("active"):
@@ -462,7 +477,11 @@ def class_extras(entry):
         table_id = class_talent_table_id(name)
         results = []
         for i, (low, high, tname, text) in enumerate(rows):
-            talent = _talent_doc(name, "row", tname, text, "level", "Level", name)
+            paragraphs = [text]
+            for title, (uuid, label) in table_links.items():
+                if re.search(rf"(?i)\b{re.escape(title)} talents?\b", text):
+                    paragraphs.append(f"Roll on @UUID[{uuid}]{{{label}}}.")
+            talent = _talent_doc(name, "row", tname, paragraphs, "level", "Level", name)
             out["talents"].append(talent)
             result_id = stable_id(f"{table_id}:{i}")
             results.append({
@@ -493,7 +512,56 @@ def class_extras(entry):
             "ownership": {"default": 0},
             "flags": {},
         })
+
+    # Extra talent tables -> a Talent per row (talentClass "class") + a RollTable.
+    for extra in entry.get("extra_tables", []):
+        table_id = extra_table_id(name, extra["title"])
+        results = []
+        for i, (low, high, text) in enumerate(extra["rows"]):
+            m = re.match(r"^([^.]{2,40})\.\s+(.+)$", text)
+            tname, body = (m.group(1).strip(), m.group(2)) if m else (_row_talent_name(text), text)
+            talent = _talent_doc(name, f"extra:{extra['title'].lower()}", tname, body,
+                                 "class", "Class", name)
+            talent["system"]["level"] = 0
+            out["talents"].append(talent)
+            result_id = stable_id(f"{table_id}:{i}")
+            results.append({
+                "_id": result_id,
+                "_key": f"!tables.results!{table_id}.{result_id}",
+                "type": "document",
+                "name": tname,
+                "description": "",
+                "documentUuid": _uuid("talents", talent["_id"]),
+                "img": "icons/svg/d20-black.svg",
+                "range": [low, high],
+                "weight": 1,
+                "drawn": False,
+                "flags": {},
+            })
+        out["rollable-tables"].append({
+            "_id": table_id,
+            "_key": f"!tables!{table_id}",
+            "name": _extra_table_name(extra["title"]),
+            "img": "icons/svg/d20-black.svg",
+            "description": paragraphs_to_html([extra["note"]]) if extra["note"] else "",
+            "formula": extra["formula"],
+            "replacement": True,
+            "displayRoll": True,
+            "results": results,
+            "folder": _folder_id("rollable-tables", "Class Talents"),
+            "sort": 0,
+            "ownership": {"default": 0},
+            "flags": {},
+        })
     return out
+
+
+def extra_table_id(class_name, title):
+    return stable_id(f"rolltable:class-extra:{class_name.lower()}:{title.lower()}")
+
+
+def _extra_table_name(title):
+    return title if title.lower().endswith("talents") else f"{title} Talents"
 
 
 def class_extra_folders(entry):
@@ -506,14 +574,15 @@ def class_extra_folders(entry):
                         _FOLDER_COLORS["class"]),
             _folder_doc(_folder_id("talents:class", name), name,
                         _folder_id("talents:class", "Class"), _FOLDER_COLORS["tier"])]
+    if entry.get("talent_table") or entry.get("extra_tables"):
+        out["rollable-tables"].append(
+            _simple_folder("rollable-tables", "Class Talents", "RollTable"))
     if entry.get("talent_table"):
         out["talents"] += [
             _folder_doc(_folder_id("talents:level", "Level"), "Level", None,
                         _FOLDER_COLORS["class"]),
             _folder_doc(_folder_id("talents:level", name), name,
                         _folder_id("talents:level", "Level"), _FOLDER_COLORS["tier"])]
-        out["rollable-tables"].append(
-            _simple_folder("rollable-tables", "Class Talents", "RollTable"))
     if any(f.get("active") for f in entry.get("features", [])):
         out["class-abilities"].append(_simple_folder("class-abilities", name))
     return out

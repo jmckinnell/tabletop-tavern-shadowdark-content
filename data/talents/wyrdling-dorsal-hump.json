@@ -1,0 +1,23 @@
+{
+  "_id": "sIeCVNIdMquwQ7Jv",
+  "_key": "!items!sIeCVNIdMquwQ7Jv",
+  "name": "Dorsal Hump",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You permanently gain 1d6 hit points.</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

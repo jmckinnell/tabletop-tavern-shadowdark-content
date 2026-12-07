@@ -117,6 +117,11 @@ just text:
 - **Class Talents: <class>** (`rollable-tables`, folder "Class Talents") - the
   2d6 talent table, each result linking its Talent.
 
+A second dice table of talents on a class page (Wyrdling's Corruption) becomes
+its own roll table (`Corruption Talents`, also in "Class Talents") with a
+Talent per row under `Class/<class>`; the features and talent-table rows that
+tell you to roll on it link to it.
+
 Talents are descriptions only; the system's own talents also carry Active
 Effects for their numeric bonuses, which aren't generated. Import gear before
 classes so module-only weapons (Rapier, Strikes...) can be linked.

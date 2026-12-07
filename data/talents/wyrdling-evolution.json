@@ -1,0 +1,23 @@
+{
+  "_id": "pEPFA0BULpAGYtlV",
+  "_key": "!items!pEPFA0BULpAGYtlV",
+  "name": "Evolution",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Distribute +3 points between your stats and HP.</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

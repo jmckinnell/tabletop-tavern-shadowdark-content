@@ -1,0 +1,23 @@
+{
+  "_id": "7bubyuN7kpHZYMru",
+  "_key": "!items!7bubyuN7kpHZYMru",
+  "name": "Fish Eyes",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You cannot be surprised (goblins reroll).</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

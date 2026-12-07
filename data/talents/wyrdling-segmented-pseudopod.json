@@ -1,0 +1,23 @@
+{
+  "_id": "q6Y10M9ycsa1nFFK",
+  "_key": "!items!q6Y10M9ycsa1nFFK",
+  "name": "Segmented Pseudopod",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Your pseudopod&#x27;s range increases to double near.</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "MAaffOgVxd8osPoI",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}
