@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "node build-packs.mjs",
-    "deploy": "node build-packs.mjs --deploy"
+    "deploy": "node build-packs.mjs --deploy",
+    "package": "node package.mjs"
   },
   "dependencies": {
     "@foundryvtt/foundryvtt-cli": "^1.0.3"

@@ -3,3 +3,4 @@ module/packs/
 __pycache__/
 *.pyc
 .venv/
+dist/
