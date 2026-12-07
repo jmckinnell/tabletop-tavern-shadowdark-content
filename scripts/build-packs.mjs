@@ -29,6 +29,19 @@ const PACKS = [
   "deities",
 ];
 
+/**
+ * Embedded documents (an actor's items) are stored under their own keys in a
+ * pack, "!actors.items!<actorId>.<itemId>". The JSON library only needs the
+ * top-level _key, so fill the embedded ones in here.
+ */
+function addEmbeddedKeys(doc) {
+  if (doc._key?.startsWith("!actors!") && Array.isArray(doc.items)) {
+    for (const item of doc.items) {
+      item._key ??= `!actors.items!${doc._id}.${item._id}`;
+    }
+  }
+}
+
 for (const pack of PACKS) {
   const src = path.join(root, "data", pack);
   const dest = path.join(root, "module", "packs", pack);
@@ -36,7 +49,7 @@ for (const pack of PACKS) {
   rmSync(dest, { recursive: true, force: true });
   const count = readdirSync(src).filter((f) => f.endsWith(".json")).length;
   console.log(`compiling ${pack} (${count} documents)`);
-  await compilePack(src, dest, { log: false, recursive: true });
+  await compilePack(src, dest, { log: false, recursive: true, transformEntry: addEmbeddedKeys });
 }
 console.log("done.");
 
