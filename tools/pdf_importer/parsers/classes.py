@@ -218,6 +218,8 @@ def parse(text, titles_text=""):
                      "text": lines_to_paragraphs(s["lines"])}
             if title == f"{e['name'].lower()} talents":
                 talent_table = table
+            elif header and re.match(r"^Weapon\s+Cost", header[0]):
+                continue  # a weapon table (Pseudopod): imported with --type weapons
             elif title.endswith("spells known"):
                 spells_known = table
             elif header and re.match(r"^\d*d\d+\s+Effect|^\d*d\d+\s+Details", header[0], re.IGNORECASE):

@@ -1,0 +1,41 @@
+{
+  "_id": "8cVlcC9RfIq7xeuo",
+  "_key": "!items!8cVlcC9RfIq7xeuo",
+  "name": "Pseudopod",
+  "type": "Weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "type": "melee",
+    "range": "near",
+    "damage": {
+      "oneHanded": "d6",
+      "twoHanded": ""
+    },
+    "baseWeapon": "",
+    "properties": [
+      "Compendium.shadowdark.properties.Item.rqQwpoeWEqi0ZcYK"
+    ],
+    "cost": {
+      "gp": 0,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 0,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "gyZoLeWRL3GCApEM",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

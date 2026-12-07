@@ -311,6 +311,8 @@ def parse_weapons(text):
         if "2H" in codes and "two_handed" not in entry and "one_handed" in entry:
             entry["two_handed"] = entry.pop("one_handed")
         entry["props"] = _properties(codes, legend, "weapon", warnings, entry["name"])
+        if entry["name"].lower() == "pseudopod":
+            entry.setdefault("slots", 0)  # a body part (like Strikes), not carried gear
         if entry["name"].lower() == "shuriken":
             entry["props"].append({"code": "", "name": "Shuriken", "text": "",
                                    "system": "Shuriken"})
