@@ -41,12 +41,59 @@
       "flags": {}
     },
     {
-      "_id": "AhiszgTGLHzqcLwo",
-      "_key": "!tables.results!J4SvOlwnqExs4bQI.AhiszgTGLHzqcLwo",
+      "_id": "1WOakrQntDq6W11A",
+      "_key": "!tables.results!J4SvOlwnqExs4bQI.1WOakrQntDq6W11A",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0gbyTR73f6jNn0nJ",
+      "_key": "!tables.results!J4SvOlwnqExs4bQI.0gbyTR73f6jNn0nJ",
       "type": "document",
-      "name": "+2 to Strength, Constitution, or Charisma stat",
+      "name": "+2 to Strength",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.bz5FbRS8KnkngL7Y",
+      "documentUuid": "Compendium.shadowdark.talents.Item.6t06nSjj1hd6o5SV",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "no5UxWfLYGGPQzXp",
+      "_key": "!tables.results!J4SvOlwnqExs4bQI.no5UxWfLYGGPQzXp",
+      "type": "document",
+      "name": "+2 to Constitution",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.ZfaFn8TDum3NXYZN",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cSakZXKGQSqlyIY5",
+      "_key": "!tables.results!J4SvOlwnqExs4bQI.cSakZXKGQSqlyIY5",
+      "type": "document",
+      "name": "+2 to Charisma",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.UE2xABVKD0oCDtdx",
       "img": "icons/svg/d20-black.svg",
       "range": [
         7,

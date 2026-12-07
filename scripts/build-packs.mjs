@@ -55,6 +55,12 @@ function prepareDocument(doc) {
       if (item.system) item.system.source = { ...item.system.source, title: SOURCE };
     }
   }
+  // An item's Active Effects are stored under their own keys too.
+  if (doc._key?.startsWith("!items!") && Array.isArray(doc.effects)) {
+    for (const effect of doc.effects) {
+      effect._key ??= `!items.effects!${doc._id}.${effect._id}`;
+    }
+  }
   if (doc._key?.startsWith("!tables!") && Array.isArray(doc.results)) {
     for (const result of doc.results) {
       result._key ??= `!tables.results!${doc._id}.${result._id}`;

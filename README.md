@@ -122,8 +122,14 @@ its own roll table (`Corruption Talents`, also in "Class Talents") with a
 Talent per row under `Class/<class>`; the features and talent-table rows that
 tell you to roll on it link to it.
 
-Talents are descriptions only; the system's own talents also carry Active
-Effects for their numeric bonuses, which aren't generated. Import gear before
+Talent-table rows that are plain stat or roll bonuses ("+2 to Strength,
+Dexterity, or Constitution", "+1 to melee attacks and damage", "+1 to
+spellcasting checks") link the system's own generic talents instead of making
+new ones, since those carry the Active Effects that adjust the character
+automatically; several options become a "Choose 1" group like the system's
+tables. This needs `--system-packs`. Our own talents are descriptions only,
+except for a few simple patterns (currently "+N to your armor class") that get
+an Active Effect. Import gear before
 classes so module-only weapons (Rapier, Strikes...) can be linked.
 
 ### Spell classes

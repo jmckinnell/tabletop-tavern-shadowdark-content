@@ -25,12 +25,43 @@
       "flags": {}
     },
     {
-      "_id": "KcPXGd7xG51LlgtT",
-      "_key": "!tables.results!udIHqUVjEl1rj0he.KcPXGd7xG51LlgtT",
+      "_id": "3m9EyJtcFwmnNCb3",
+      "_key": "!tables.results!udIHqUVjEl1rj0he.3m9EyJtcFwmnNCb3",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9PhH5Re7BxNwjV8x",
+      "_key": "!tables.results!udIHqUVjEl1rj0he.9PhH5Re7BxNwjV8x",
       "type": "document",
-      "name": "+1 to melee and ranged attacks or +1 to Fascinate rolls",
+      "name": "+1 to Melee and Ranged Attacks",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.wu4j98IR7VT0O8XD",
+      "documentUuid": "Compendium.shadowdark.talents.Item.WSm6JESNoyFBnkW2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "h2fBPh3XbI2Kj97k",
+      "_key": "!tables.results!udIHqUVjEl1rj0he.h2fBPh3XbI2Kj97k",
+      "type": "document",
+      "name": "+1 to Fascinate rolls",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.b50fNGdpd2VBNGMT",
       "img": "icons/svg/d20-black.svg",
       "range": [
         3,

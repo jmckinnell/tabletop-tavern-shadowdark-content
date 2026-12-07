@@ -1,11 +1,11 @@
 {
-  "_id": "o9tF2qaPiji7uKNd",
-  "_key": "!items!o9tF2qaPiji7uKNd",
-  "name": "+2 to Strength, Constitution, or Charisma stat",
+  "_id": "b50fNGdpd2VBNGMT",
+  "_key": "!items!b50fNGdpd2VBNGMT",
+  "name": "+1 to Fascinate rolls",
   "type": "Talent",
   "img": "icons/svg/aura.svg",
   "system": {
-    "description": "<p>+2 to Strength, Constitution, or Charisma stat</p>",
+    "description": "<p>+1 to Fascinate rolls</p>",
     "level": 0,
     "properties": [],
     "talentClass": "level",
@@ -14,7 +14,7 @@
     }
   },
   "effects": [],
-  "folder": "XPcCmZoTeT6QERNW",
+  "folder": "Fm1uuxm6xFzpinab",
   "sort": 0,
   "ownership": {
     "default": 0

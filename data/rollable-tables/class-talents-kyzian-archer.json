@@ -25,12 +25,12 @@
       "flags": {}
     },
     {
-      "_id": "bckjPNK6AGcBF5dr",
-      "_key": "!tables.results!7iumMbH6xrH1Owc2.bckjPNK6AGcBF5dr",
+      "_id": "73UTBLUoesgnj72c",
+      "_key": "!tables.results!7iumMbH6xrH1Owc2.73UTBLUoesgnj72c",
       "type": "document",
-      "name": "+1 to ranged attacks and damage",
+      "name": "+1 to Ranged Attacks and Damage",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.zciZTGY9lH6Nxnb8",
+      "documentUuid": "Compendium.shadowdark.talents.Item.2IfYKGhWxyd3Ldr5",
       "img": "icons/svg/d20-black.svg",
       "range": [
         3,
@@ -41,12 +41,59 @@
       "flags": {}
     },
     {
-      "_id": "EnlnvnI6suzv7T2V",
-      "_key": "!tables.results!7iumMbH6xrH1Owc2.EnlnvnI6suzv7T2V",
+      "_id": "dUkigqQOU0sznyfD",
+      "_key": "!tables.results!7iumMbH6xrH1Owc2.dUkigqQOU0sznyfD",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "XMCq1nRGMJjtd6pq",
+      "_key": "!tables.results!7iumMbH6xrH1Owc2.XMCq1nRGMJjtd6pq",
       "type": "document",
-      "name": "+2 to Strength, Dexterity, or Constitution stat",
+      "name": "+2 to Strength",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.LVmO8fpPfjqtrAAV",
+      "documentUuid": "Compendium.shadowdark.talents.Item.6t06nSjj1hd6o5SV",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "k1v5U89HUOtuPufK",
+      "_key": "!tables.results!7iumMbH6xrH1Owc2.k1v5U89HUOtuPufK",
+      "type": "document",
+      "name": "+2 to Dexterity",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.vIbwotCa1eqCVZMU",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f2qO64w9eHVp8O92",
+      "_key": "!tables.results!7iumMbH6xrH1Owc2.f2qO64w9eHVp8O92",
+      "type": "document",
+      "name": "+2 to Constitution",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.ZfaFn8TDum3NXYZN",
       "img": "icons/svg/d20-black.svg",
       "range": [
         7,

@@ -25,12 +25,12 @@
       "flags": {}
     },
     {
-      "_id": "MbwH77MVHWN0Va5u",
-      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.MbwH77MVHWN0Va5u",
+      "_id": "SkST3YBYvXBmn1qn",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.SkST3YBYvXBmn1qn",
       "type": "document",
-      "name": "+1 to melee attacks and damage",
+      "name": "+1 to Melee Attacks and Damage",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.5WSXwu9KlzF4rPE9",
+      "documentUuid": "Compendium.shadowdark.talents.Item.0yk16c9qcJ9vCekD",
       "img": "icons/svg/d20-black.svg",
       "range": [
         3,
@@ -41,12 +41,59 @@
       "flags": {}
     },
     {
-      "_id": "jQgEdrcvZHNRFJEE",
-      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.jQgEdrcvZHNRFJEE",
+      "_id": "V03JVzhsDbBRGPSg",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.V03JVzhsDbBRGPSg",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "tsuO36RP8qPlqYdN",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.tsuO36RP8qPlqYdN",
       "type": "document",
-      "name": "+2 to Strength, Dexterity or Wisdom stat",
+      "name": "+2 to Strength",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.AoAJ0mcaZdUfzSVb",
+      "documentUuid": "Compendium.shadowdark.talents.Item.6t06nSjj1hd6o5SV",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Q19jDGPRtFv4VcLO",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.Q19jDGPRtFv4VcLO",
+      "type": "document",
+      "name": "+2 to Dexterity",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.vIbwotCa1eqCVZMU",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "MwfPNrkie2al3O2n",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.MwfPNrkie2al3O2n",
+      "type": "document",
+      "name": "+2 to Wisdom",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.excvhYcpm1qd09IV",
       "img": "icons/svg/d20-black.svg",
       "range": [
         7,

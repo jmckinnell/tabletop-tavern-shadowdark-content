@@ -13,7 +13,42 @@
       "title": "shadowdark-custom-content"
     }
   },
-  "effects": [],
+  "effects": [
+    {
+      "_id": "MYGWzmJucLoYSaRj",
+      "_key": "!items.effects!wWn6Hur91zrTzLfQ.MYGWzmJucLoYSaRj",
+      "name": "Armor Class Bonus",
+      "img": "icons/svg/aura.svg",
+      "description": "",
+      "disabled": false,
+      "duration": {
+        "expired": false,
+        "expiry": null,
+        "units": "seconds",
+        "value": null
+      },
+      "flags": {},
+      "folder": null,
+      "origin": null,
+      "showIcon": 1,
+      "start": null,
+      "statuses": [],
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.ac.value",
+            "phase": "initial",
+            "priority": null,
+            "type": "add",
+            "value": 1
+          }
+        ]
+      },
+      "tint": "#ffffff",
+      "transfer": true,
+      "type": "base"
+    }
+  ],
   "folder": "MAaffOgVxd8osPoI",
   "sort": 0,
   "ownership": {
