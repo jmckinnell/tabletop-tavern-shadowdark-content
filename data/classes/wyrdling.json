@@ -20,7 +20,7 @@
     "classAbilityChoiceCount": 0,
     "classAbilityChoices": [],
     "classTalentTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.FVyFRhwO47exAmY6",
-    "description": "<p>Those who have been called down into the dark, have listened to the gibbering of vile abominations, and have felt the rapturous presence of The Lost walking with them in the abyss.</p><h3>Pseudopod</h3><p>Weapon Cost Type Range Damage Properties Pseudopod - M N 1d6 F Finesse (F). You may use your STR or DEX when attacking with this weapon.</p>",
+    "description": "<p>Those who have been called down into the dark, have listened to the gibbering of vile abominations, and have felt the rapturous presence of The Lost walking with them in the abyss.</p><p>@UUID[Compendium.shadowdark-custom-content.rollable-tables.RollTable.xGqwusz7CJcnoBt4]{Corruption Talents}</p><h3>Pseudopod</h3><p>Weapon Cost Type Range Damage Properties Pseudopod - M N 1d6 F Finesse (F). You may use your STR or DEX when attacking with this weapon.</p>",
     "hitPoints": "d6",
     "languages": {
       "common": 0,

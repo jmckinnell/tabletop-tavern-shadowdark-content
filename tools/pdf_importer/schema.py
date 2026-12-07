@@ -369,8 +369,15 @@ def _spells_known(known):
 
 def class_doc(entry):
     name = entry["name"]
-    description = paragraphs_to_html(entry.get("description", [])) + "".join(
-        _table_html(t) for t in entry.get("tables", []))
+    # Extra talent tables (Corruption) are linked from the description, so they
+    # can be opened from the class.
+    table_links = [
+        f"@UUID[{_uuid('rollable-tables', extra_table_id(name, t['title']), 'RollTable')}]"
+        f"{{{_extra_table_name(t['title'])}}}" for t in entry.get("extra_tables", [])]
+    description = (
+        paragraphs_to_html(entry.get("description", []))
+        + "".join(f"<p>{link}</p>" for link in table_links)
+        + "".join(_table_html(t) for t in entry.get("tables", [])))
     sc = entry.get("spellcasting")
     talents = [_uuid("talents", talent_id(name, "class", f["name"]))
                for f in entry.get("features", [])]
