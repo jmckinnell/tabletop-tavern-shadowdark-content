@@ -25,12 +25,11 @@
       "flags": {}
     },
     {
-      "_id": "4AGpabLzW5dvZua9",
-      "_key": "!tables.results!XVRZA8t0sJ3UDLH1.4AGpabLzW5dvZua9",
-      "type": "document",
-      "name": "+1 to melee or ranged attacks and damage",
-      "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.A09UHe82evFkxrEN",
+      "_id": "k1eK29rPjKvMzxFh",
+      "_key": "!tables.results!XVRZA8t0sJ3UDLH1.k1eK29rPjKvMzxFh",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
       "img": "icons/svg/d20-black.svg",
       "range": [
         3,
@@ -41,12 +40,91 @@
       "flags": {}
     },
     {
-      "_id": "IkHA4qigbv85J71x",
-      "_key": "!tables.results!XVRZA8t0sJ3UDLH1.IkHA4qigbv85J71x",
+      "_id": "PVAFGHBTS7jFkPxr",
+      "_key": "!tables.results!XVRZA8t0sJ3UDLH1.PVAFGHBTS7jFkPxr",
       "type": "document",
-      "name": "+2 to Strength, Dexterity, or Constitution stat",
+      "name": "+1 to Melee Attacks and Damage",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.JIDkLQ2B2yqpX2vo",
+      "documentUuid": "Compendium.shadowdark.talents.Item.0yk16c9qcJ9vCekD",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Rrj3gOaDgMwnIvYf",
+      "_key": "!tables.results!XVRZA8t0sJ3UDLH1.Rrj3gOaDgMwnIvYf",
+      "type": "document",
+      "name": "+1 to Ranged Attacks and Damage",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.2IfYKGhWxyd3Ldr5",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ntQqiHhaefouChKK",
+      "_key": "!tables.results!XVRZA8t0sJ3UDLH1.ntQqiHhaefouChKK",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "q0w5vjBgUByntu8J",
+      "_key": "!tables.results!XVRZA8t0sJ3UDLH1.q0w5vjBgUByntu8J",
+      "type": "document",
+      "name": "+2 to Strength",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.6t06nSjj1hd6o5SV",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "gBq2vxEjBguwfu4V",
+      "_key": "!tables.results!XVRZA8t0sJ3UDLH1.gBq2vxEjBguwfu4V",
+      "type": "document",
+      "name": "+2 to Dexterity",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.vIbwotCa1eqCVZMU",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fY2DTEDei4AlIlrO",
+      "_key": "!tables.results!XVRZA8t0sJ3UDLH1.fY2DTEDei4AlIlrO",
+      "type": "document",
+      "name": "+2 to Constitution",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.ZfaFn8TDum3NXYZN",
       "img": "icons/svg/d20-black.svg",
       "range": [
         7,

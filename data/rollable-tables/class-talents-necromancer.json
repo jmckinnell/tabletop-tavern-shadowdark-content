@@ -25,12 +25,11 @@
       "flags": {}
     },
     {
-      "_id": "K7VacWhtK1ZFe99n",
-      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.K7VacWhtK1ZFe99n",
-      "type": "document",
-      "name": "+1 to your spellcasting checks or +1 to melee attacks",
-      "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.DtvWLEKxMB16yrSX",
+      "_id": "mU631oICdlxmHX4z",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.mU631oICdlxmHX4z",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
       "img": "icons/svg/d20-black.svg",
       "range": [
         3,
@@ -41,12 +40,91 @@
       "flags": {}
     },
     {
-      "_id": "GGRbbkvHGkKYPYS1",
-      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.GGRbbkvHGkKYPYS1",
+      "_id": "IRO0qzw718ioMkm5",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.IRO0qzw718ioMkm5",
       "type": "document",
-      "name": "+2 to Strength, Constitution, or Charisma stat",
+      "name": "+1 on Spellcasting Checks",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.o9tF2qaPiji7uKNd",
+      "documentUuid": "Compendium.shadowdark.talents.Item.0WmG5j0Wv685YTqO",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8TzRVrvZMdRPUqp3",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.8TzRVrvZMdRPUqp3",
+      "type": "document",
+      "name": "+1 to Melee Attacks",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.93QoQQ6cI7xa4TCm",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bhb3frq75u1wKYM4",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.bhb3frq75u1wKYM4",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "rATv4nH2ISLMdEGa",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.rATv4nH2ISLMdEGa",
+      "type": "document",
+      "name": "+2 to Strength",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.6t06nSjj1hd6o5SV",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "27ffgb7ROgDOOVLz",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.27ffgb7ROgDOOVLz",
+      "type": "document",
+      "name": "+2 to Constitution",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.ZfaFn8TDum3NXYZN",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "W35mUqGawum3VSSg",
+      "_key": "!tables.results!HRcPJBZ4xIzZVXuf.W35mUqGawum3VSSg",
+      "type": "document",
+      "name": "+2 to Charisma",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.UE2xABVKD0oCDtdx",
       "img": "icons/svg/d20-black.svg",
       "range": [
         8,

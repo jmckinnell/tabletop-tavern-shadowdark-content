@@ -427,6 +427,46 @@ def _talent_doc(class_name, kind, name, text, talent_class, top, entry_name):
     return doc
 
 
+def _effect(item_id, name, key, value, img="icons/svg/aura.svg"):
+    """A transferred Active Effect that adds `value` to an actor data path,
+    in the shape the system's own talents use."""
+    effect_id = stable_id(f"effect:{item_id}:{key}")
+    return {
+        "_id": effect_id,
+        "_key": f"!items.effects!{item_id}.{effect_id}",
+        "name": name,
+        "img": img,
+        "description": "",
+        "disabled": False,
+        "duration": {"expired": False, "expiry": None, "units": "seconds", "value": None},
+        "flags": {},
+        "folder": None,
+        "origin": None,
+        "showIcon": 1,
+        "start": None,
+        "statuses": [],
+        "system": {"changes": [{"key": key, "phase": "initial", "priority": None,
+                                "type": "add", "value": value}]},
+        "tint": "#ffffff",
+        "transfer": True,
+        "type": "base",
+    }
+
+
+# Simple stat bonuses stated in a talent's text that can be automated.
+_AUTO_EFFECTS = [
+    (re.compile(r"\+(\d+) to your armor class", re.IGNORECASE),
+     "Armor Class Bonus", "system.attributes.ac.value"),
+]
+
+
+def _add_effects(talent, text):
+    for pattern, label, key in _AUTO_EFFECTS:
+        m = pattern.search(text)
+        if m:
+            talent["effects"].append(_effect(talent["_id"], label, key, int(m.group(1))))
+
+
 def class_extras(entry):
     """Documents a class page produces besides the Class itself:
     {"talents": [...], "class-abilities": [...], "rollable-tables": [...]}."""
@@ -476,32 +516,47 @@ def class_extras(entry):
             doc["_key"] = f"!items!{doc['_id']}"
             out["class-abilities"].append(_with_folder(doc, "class-abilities", name))
 
-    # Talent table -> one Talent per row + the RollTable linking them.
+    # Talent table -> the RollTable. A row that maps onto the system's own
+    # generic talents (which carry Active Effects) links those, offering
+    # "Choose 1" when there are several; other rows get a Talent of their own.
     rows = _row_talents(entry)
     if rows:
         table_id = class_talent_table_id(name)
+        row_options = entry.get("row_options") or [None] * len(rows)
         results = []
+
+        def result(rid, rtype, rname, low, high, uuid=None, text=""):
+            return {"_id": rid, "_key": f"!tables.results!{table_id}.{rid}", "type": rtype,
+                    "name": rname, "description": text,
+                    **({"documentUuid": uuid} if uuid else {}),
+                    "img": "icons/svg/d20-black.svg", "range": [low, high],
+                    "weight": 1, "drawn": False, "flags": {}}
+
         for i, (low, high, tname, text) in enumerate(rows):
-            paragraphs = [text]
-            for title, (uuid, label) in table_links.items():
-                if re.search(rf"(?i)\b{re.escape(title)} talents?\b", text):
-                    paragraphs.append(f"Roll on @UUID[{uuid}]{{{label}}}.")
-            talent = _talent_doc(name, "row", tname, paragraphs, "level", "Level", name)
-            out["talents"].append(talent)
-            result_id = stable_id(f"{table_id}:{i}")
-            results.append({
-                "_id": result_id,
-                "_key": f"!tables.results!{table_id}.{result_id}",
-                "type": "document",
-                "name": tname,
-                "description": "",
-                "documentUuid": _uuid("talents", talent["_id"]),
-                "img": "icons/svg/d20-black.svg",
-                "range": [low, high],
-                "weight": 1,
-                "drawn": False,
-                "flags": {},
-            })
+            opts = row_options[i]
+            if opts is None:
+                paragraphs = [text]
+                for title, (uuid, label) in table_links.items():
+                    if re.search(rf"(?i)\b{re.escape(title)} talents?\b", text):
+                        paragraphs.append(f"Roll on @UUID[{uuid}]{{{label}}}.")
+                talent = _talent_doc(name, "row", tname, paragraphs, "level", "Level", name)
+                out["talents"].append(talent)
+                results.append(result(stable_id(f"{table_id}:{i}"), "document", tname,
+                                      low, high, _uuid("talents", talent["_id"])))
+                continue
+            if len(opts) > 1:
+                results.append(result(stable_id(f"{table_id}:{i}:choose"), "text", "",
+                                      low, high, text="Choose 1"))
+            for j, opt in enumerate(opts):
+                rid = stable_id(f"{table_id}:{i}:{j}")
+                if "system" in opt:
+                    results.append(result(rid, "document", opt["name"], low, high, opt["system"]))
+                else:
+                    oname = _row_talent_name(opt["own"])
+                    talent = _talent_doc(name, "row", oname, opt["own"], "level", "Level", name)
+                    out["talents"].append(talent)
+                    results.append(result(rid, "document", oname, low, high,
+                                          _uuid("talents", talent["_id"])))
         out["rollable-tables"].append({
             "_id": table_id,
             "_key": f"!tables!{table_id}",
@@ -528,6 +583,7 @@ def class_extras(entry):
             talent = _talent_doc(name, f"extra:{extra['title'].lower()}", tname, body,
                                  "class", "Class", name)
             talent["system"]["level"] = 0
+            _add_effects(talent, body)
             out["talents"].append(talent)
             result_id = stable_id(f"{table_id}:{i}")
             results.append({

@@ -20,7 +20,7 @@ from .extract import (extract_ancestry_text, extract_class_text,
                       extract_god_text, extract_item_table_text,
                       extract_text, extract_title_text)
 from .parsers import ancestries, backgrounds, classes, gods, gear, monsters, prose, spells
-from .class_links import resolve_class_links
+from .class_links import resolve_class_links, resolve_talent_rows
 from .dedupe import differences
 from .ids import module_id
 from .system_index import SystemIndex
@@ -118,6 +118,7 @@ def main(argv=None):
         resolver.add_module_classes(REPO_ROOT / "data" / "classes", module_id())
         for entry in entries:
             resolve_class_links(entry, resolver, warnings)
+            resolve_talent_rows(entry, index, warnings)
     if args.type == "spells":
         # Spells link to their classes by UUID: the system's class if it has
         # one (needs --system-packs), otherwise the module's own.

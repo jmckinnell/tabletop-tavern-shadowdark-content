@@ -25,12 +25,11 @@
       "flags": {}
     },
     {
-      "_id": "yu1az7wsaUMrXb9p",
-      "_key": "!tables.results!aipl8AnkcGGuB1r8.yu1az7wsaUMrXb9p",
-      "type": "document",
-      "name": "+1 to melee attacks and damage or +1 Parry per day",
-      "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.mQjDNlxF0ztKCQYv",
+      "_id": "cpOS4jBRh2KTanA8",
+      "_key": "!tables.results!aipl8AnkcGGuB1r8.cpOS4jBRh2KTanA8",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
       "img": "icons/svg/d20-black.svg",
       "range": [
         3,
@@ -41,12 +40,91 @@
       "flags": {}
     },
     {
-      "_id": "Ceo04zJ7h4LtzDuS",
-      "_key": "!tables.results!aipl8AnkcGGuB1r8.Ceo04zJ7h4LtzDuS",
+      "_id": "hYwIfXpSqH2ccxUW",
+      "_key": "!tables.results!aipl8AnkcGGuB1r8.hYwIfXpSqH2ccxUW",
       "type": "document",
-      "name": "+2 to Strength, Dexterity, or Charisma stat",
+      "name": "+1 to Melee Attacks and Damage",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.UMTqstteDVa5zVxq",
+      "documentUuid": "Compendium.shadowdark.talents.Item.0yk16c9qcJ9vCekD",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7Izfalo2KXlwxVrY",
+      "_key": "!tables.results!aipl8AnkcGGuB1r8.7Izfalo2KXlwxVrY",
+      "type": "document",
+      "name": "+1 Parry per day",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.rdVyUjeJJqU3w0oz",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "nC4RtsVMQusoct0m",
+      "_key": "!tables.results!aipl8AnkcGGuB1r8.nC4RtsVMQusoct0m",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "jkjZ6WRfpfI5ochl",
+      "_key": "!tables.results!aipl8AnkcGGuB1r8.jkjZ6WRfpfI5ochl",
+      "type": "document",
+      "name": "+2 to Strength",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.6t06nSjj1hd6o5SV",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "WHYRdEHG5CDcfxkb",
+      "_key": "!tables.results!aipl8AnkcGGuB1r8.WHYRdEHG5CDcfxkb",
+      "type": "document",
+      "name": "+2 to Dexterity",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.vIbwotCa1eqCVZMU",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "alXyPtpmV6qjlQsz",
+      "_key": "!tables.results!aipl8AnkcGGuB1r8.alXyPtpmV6qjlQsz",
+      "type": "document",
+      "name": "+2 to Charisma",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.UE2xABVKD0oCDtdx",
       "img": "icons/svg/d20-black.svg",
       "range": [
         7,

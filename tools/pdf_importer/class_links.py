@@ -83,3 +83,62 @@ def link_languages(names, index, warnings, who):
         else:
             warnings.append(f"{who}: no language document for '{name}' - not linked")
     return uuids
+
+
+_STATS = ("Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma")
+# Whole-row phrasing -> the system's generic Level talents (which carry the
+# Active Effects that adjust the character automatically).
+_WHOLE = {
+    "+1 to melee or ranged attacks and damage":
+        ["+1 to Melee Attacks and Damage", "+1 to Ranged Attacks and Damage"],
+}
+_PART = {
+    "+1 to melee attacks and damage": "+1 to Melee Attacks and Damage",
+    "+1 to ranged attacks and damage": "+1 to Ranged Attacks and Damage",
+    "+1 to melee and ranged attacks": "+1 to Melee and Ranged Attacks",
+    "+1 to melee attacks": "+1 to Melee Attacks",
+    "+1 to ranged attacks": "+1 to Ranged Attacks",
+}
+_SPELL = re.compile(r"^\+1 to (?:your |\w+ )?spellcasting checks$", re.IGNORECASE)
+_STAT_LIST = re.compile(r"^\+2 to ((?:[A-Z][a-z]+)(?:,? (?:or )?[A-Z][a-z]+)*) stats?$")
+
+
+def _system_names(part):
+    """System talent names matching one clause of a talent-table row."""
+    part = part.strip().rstrip(".")
+    if part.lower() in _PART:
+        return [_PART[part.lower()]]
+    if _SPELL.match(part):
+        return ["+1 on Spellcasting Checks"]
+    m = _STAT_LIST.match(part)
+    if m:
+        return [f"+2 to {s}" for s in re.findall(r"[A-Z][a-z]+", m.group(1)) if s in _STATS]
+    return []
+
+
+def resolve_talent_rows(entry, index, warnings):
+    """For each talent-table row, the options that map onto the system's own
+    talents, plus any leftover clause as the module's own talent.
+
+    entry["row_options"][i] is None (no mapping: the row becomes a talent of
+    its own) or a list of {"system": uuid, "name": name} / {"own": text}.
+    """
+    options = []
+    for low, high, text in entry.get("talent_table", {}).get("rows", []):
+        clauses = ([text.strip().rstrip(".")] if text.strip().rstrip(".").lower() in _WHOLE
+                   else re.split(r"\s+or\s+(?=\+)", text.strip()))
+        found = []
+        for clause in clauses:
+            names = (_WHOLE.get(clause.lower()) or _system_names(clause))
+            if names:
+                for name in names:
+                    uuid = index.uuid_for("Talent", name) if index else None
+                    found.append({"system": uuid, "name": name} if uuid
+                                 else {"own": clause})
+            else:
+                found.append({"own": clause})
+        if any("system" in f for f in found):
+            options.append(found)
+        else:
+            options.append(None)
+    entry["row_options"] = options

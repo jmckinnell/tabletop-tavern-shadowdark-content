@@ -25,12 +25,59 @@
       "flags": {}
     },
     {
-      "_id": "MTxI5DrczoT1R6ay",
-      "_key": "!tables.results!FVyFRhwO47exAmY6.MTxI5DrczoT1R6ay",
+      "_id": "48G8cUkotelVv78s",
+      "_key": "!tables.results!FVyFRhwO47exAmY6.48G8cUkotelVv78s",
+      "type": "text",
+      "name": "",
+      "description": "Choose 1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "FAcAP6sahZugiZqW",
+      "_key": "!tables.results!FVyFRhwO47exAmY6.FAcAP6sahZugiZqW",
       "type": "document",
-      "name": "+2 to Strength, Dexterity, or Charisma stats",
+      "name": "+2 to Strength",
       "description": "",
-      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.AIqtTwYZavUVInXK",
+      "documentUuid": "Compendium.shadowdark.talents.Item.6t06nSjj1hd6o5SV",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "aZk5KQMWibARMrEX",
+      "_key": "!tables.results!FVyFRhwO47exAmY6.aZk5KQMWibARMrEX",
+      "type": "document",
+      "name": "+2 to Dexterity",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.vIbwotCa1eqCVZMU",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "qfdgcakXSysZlwWL",
+      "_key": "!tables.results!FVyFRhwO47exAmY6.qfdgcakXSysZlwWL",
+      "type": "document",
+      "name": "+2 to Charisma",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark.talents.Item.UE2xABVKD0oCDtdx",
       "img": "icons/svg/d20-black.svg",
       "range": [
         3,

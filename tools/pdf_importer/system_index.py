@@ -23,6 +23,7 @@ PACKS = {
     "NPC": ["monsters"],
     "Property": ["properties"],
     "Language": ["languages"],
+    "Talent": ["talents"],
 }
 
 

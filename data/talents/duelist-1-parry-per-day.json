@@ -1,11 +1,11 @@
 {
-  "_id": "AoAJ0mcaZdUfzSVb",
-  "_key": "!items!AoAJ0mcaZdUfzSVb",
-  "name": "+2 to Strength, Dexterity or Wisdom stat",
+  "_id": "rdVyUjeJJqU3w0oz",
+  "_key": "!items!rdVyUjeJJqU3w0oz",
+  "name": "+1 Parry per day",
   "type": "Talent",
   "img": "icons/svg/aura.svg",
   "system": {
-    "description": "<p>+2 to Strength, Dexterity or Wisdom stat</p>",
+    "description": "<p>+1 Parry per day</p>",
     "level": 0,
     "properties": [],
     "talentClass": "level",
@@ -14,7 +14,7 @@
     }
   },
   "effects": [],
-  "folder": "nLrZBcvDqDEBEogO",
+  "folder": "X65NxcOxD4T24kqJ",
   "sort": 0,
   "ownership": {
     "default": 0
