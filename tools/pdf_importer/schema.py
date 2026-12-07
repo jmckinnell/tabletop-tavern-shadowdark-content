@@ -451,7 +451,7 @@ def class_extras(entry):
     def link_tables(paragraphs):
         for title, (uuid, label) in table_links.items():
             paragraphs = [re.sub(rf"(?i)\b{re.escape(title)} table\b",
-                                 f"@UUID[{uuid}]{{{label}}}", p) for p in paragraphs]
+                                 f"@UUID[{uuid}]{{{label}}} table", p) for p in paragraphs]
         return paragraphs
 
     # Class features -> Talents (talentClass "class"); active ones also Abilities.
