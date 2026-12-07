@@ -1,0 +1,82 @@
+{
+  "id": "shadowdark-custom-content",
+  "title": "Shadowdark Custom Content",
+  "description": "Custom compendium content for the Shadowdark RPG system, built from a JSON source library.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Jonathan"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "shadowdark",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "classes",
+      "label": "SDCC Classes",
+      "path": "packs/classes",
+      "type": "Item",
+      "system": "shadowdark"
+    },
+    {
+      "name": "ancestries",
+      "label": "SDCC Ancestries",
+      "path": "packs/ancestries",
+      "type": "Item",
+      "system": "shadowdark"
+    },
+    {
+      "name": "backgrounds",
+      "label": "SDCC Backgrounds",
+      "path": "packs/backgrounds",
+      "type": "Item",
+      "system": "shadowdark"
+    },
+    {
+      "name": "spells",
+      "label": "SDCC Spells",
+      "path": "packs/spells",
+      "type": "Item",
+      "system": "shadowdark"
+    },
+    {
+      "name": "monsters",
+      "label": "SDCC Monsters",
+      "path": "packs/monsters",
+      "type": "Actor",
+      "system": "shadowdark"
+    },
+    {
+      "name": "gear",
+      "label": "SDCC Gear",
+      "path": "packs/gear",
+      "type": "Item",
+      "system": "shadowdark"
+    },
+    {
+      "name": "magic-items",
+      "label": "SDCC Magic Items",
+      "path": "packs/magic-items",
+      "type": "Item",
+      "system": "shadowdark"
+    },
+    {
+      "name": "deities",
+      "label": "SDCC Gods & Patrons",
+      "path": "packs/deities",
+      "type": "Item",
+      "system": "shadowdark"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "_id": "S7FLRzmcW8sElx0g",
+  "_key": "!actors!S7FLRzmcW8sElx0g",
+  "name": "Cave Brute",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "alignment": "neutral",
+    "attributes": {
+      "ac": {
+        "value": 14
+      },
+      "hp": {
+        "value": 38,
+        "max": 38,
+        "base": 38
+      }
+    },
+    "level": {
+      "value": 8
+    },
+    "move": "near",
+    "moveNote": "burrow",
+    "abilities": {
+      "str": {
+        "mod": 4
+      },
+      "dex": {
+        "mod": 0
+      },
+      "con": {
+        "mod": 2
+      },
+      "int": {
+        "mod": -2
+      },
+      "wis": {
+        "mod": 1
+      },
+      "cha": {
+        "mod": -3
+      }
+    },
+    "notes": "<p>A hulking, chitinous beast with one milky eye and crushing pincers.</p>",
+    "spellcastingAbility": "",
+    "darkAdapted": true
+  },
+  "items": [
+    {
+      "_id": "yapBggnMvG4GBKeX",
+      "name": "Pincer",
+      "type": "NPC Attack",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "",
+        "attack": {
+          "num": 2,
+          "bonus": 6
+        },
+        "attackType": "physical",
+        "damage": {
+          "numDice": 1,
+          "value": "d10",
+          "bonus": 0,
+          "special": ""
+        },
+        "ranges": [
+          "close"
+        ]
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "5Kmcs4RnkQBxVlpi",
+      "name": "Bite",
+      "type": "NPC Attack",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "",
+        "attack": {
+          "num": 1,
+          "bonus": 4
+        },
+        "attackType": "physical",
+        "damage": {
+          "numDice": 2,
+          "value": "d6",
+          "bonus": 0,
+          "special": "poison"
+        },
+        "ranges": [
+          "close"
+        ]
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "E0VMLNLzo1J8rWaQ",
+      "name": "Dark Dweller",
+      "type": "NPC Feature",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Blinded in sunlight.</p>"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "f6OkstdwKRmKQdbH",
+      "name": "Poison",
+      "type": "NPC Feature",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>DC 15 CON or paralyzed 1d4 rounds.</p>"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Cave Brute"
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

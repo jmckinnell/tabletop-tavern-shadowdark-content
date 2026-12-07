@@ -1,0 +1,18 @@
+{
+  "_id": "6LGO6Cz3mwkktpd4",
+  "_key": "!items!6LGO6Cz3mwkktpd4",
+  "name": "Example Duskborn",
+  "type": "Ancestry",
+  "img": "icons/svg/oak.svg",
+  "system": {
+    "description": "<p>A placeholder ancestry showing the library format.</p><p>Gloom Sight. You can see in dim light as though it were bright light.</p>",
+    "talents": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

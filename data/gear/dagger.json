@@ -1,0 +1,38 @@
+{
+  "_id": "J5P5hyv7FuWsLc0l",
+  "_key": "!items!J5P5hyv7FuWsLc0l",
+  "name": "Dagger",
+  "type": "Weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p>Properties: finesse, thrown</p>",
+    "type": "melee",
+    "range": "close",
+    "damage": {
+      "numDice": 1,
+      "oneHanded": "d4",
+      "twoHanded": "",
+      "bonus": 0
+    },
+    "baseWeapon": "",
+    "properties": [],
+    "cost": {
+      "gp": 1,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

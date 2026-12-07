@@ -1,0 +1,38 @@
+{
+  "_id": "3tqEoNhkiZidOltD",
+  "_key": "!items!3tqEoNhkiZidOltD",
+  "name": "Greataxe",
+  "type": "Weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p>Properties: versatile</p>",
+    "type": "melee",
+    "range": "close",
+    "damage": {
+      "numDice": 1,
+      "oneHanded": "d8",
+      "twoHanded": "d10",
+      "bonus": 0
+    },
+    "baseWeapon": "",
+    "properties": [],
+    "cost": {
+      "gp": 10,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

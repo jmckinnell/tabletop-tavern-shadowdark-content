@@ -1,0 +1,4 @@
+Dagger 1 gp M C 1d4 F, Th
+Longsword 9 gp M C 1d8/1d10 V
+Longbow 8 gp R F 1d8 2H
+Greataxe 10 gp M C 1d8/1d10 V

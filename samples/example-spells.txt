@@ -1,0 +1,15 @@
+BURNING HANDS
+Tier 1, wizard
+Duration: Instant
+Range: Close
+You spread your fingers and
+scorching flames fill a close area
+around you. Creatures within take
+1d6 damage.
+LIGHT OF HOPE
+Tier 2, priest
+Duration: 5 rounds
+Range: Near
+A warm radiance surrounds one
+ally, healing 1d4 hit points at the
+start of each of its turns.

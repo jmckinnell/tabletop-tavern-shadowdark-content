@@ -1,0 +1,26 @@
+{
+  "_id": "6TGJ8EYn6OSRiK2V",
+  "_key": "!items!6TGJ8EYn6OSRiK2V",
+  "name": "Light of Hope",
+  "type": "Spell",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "description": "<p>A warm radiance surrounds one ally, healing 1d4 hit points at the start of each of its turns.</p>",
+    "tier": 2,
+    "class": [
+      "priest"
+    ],
+    "duration": {
+      "type": "rounds",
+      "value": 5
+    },
+    "range": "near"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

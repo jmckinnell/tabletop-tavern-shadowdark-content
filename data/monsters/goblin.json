@@ -1,0 +1,104 @@
+{
+  "_id": "mXtA2zGJokwrFxq3",
+  "_key": "!actors!mXtA2zGJokwrFxq3",
+  "name": "Goblin",
+  "type": "NPC",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "alignment": "chaotic",
+    "attributes": {
+      "ac": {
+        "value": 11
+      },
+      "hp": {
+        "value": 9,
+        "max": 9,
+        "base": 9
+      }
+    },
+    "level": {
+      "value": 2
+    },
+    "move": "near",
+    "moveNote": "",
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 1
+      },
+      "con": {
+        "mod": 1
+      },
+      "int": {
+        "mod": -1
+      },
+      "wis": {
+        "mod": 0
+      },
+      "cha": {
+        "mod": -2
+      }
+    },
+    "notes": "<p>Craven, big-eared humanoids that lurk in dark caves.</p>",
+    "spellcastingAbility": "",
+    "darkAdapted": true
+  },
+  "items": [
+    {
+      "_id": "9SeWYmNsrKdT5D0w",
+      "name": "Club",
+      "type": "NPC Attack",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "description": "",
+        "attack": {
+          "num": 1,
+          "bonus": 2
+        },
+        "attackType": "physical",
+        "damage": {
+          "numDice": 1,
+          "value": "d4",
+          "bonus": 0,
+          "special": ""
+        },
+        "ranges": [
+          "close"
+        ]
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "u66AtP8wEJl8NwWS",
+      "name": "Keen Senses",
+      "type": "NPC Feature",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": "<p>Can&#x27;t be surprised.</p>"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Goblin"
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,17 @@
+GOBLIN
+Craven, big-eared humanoids that
+lurk in dark caves.
+AC 11, HP 9, ATK 1 club +2 (1d4),
+MV near, S +0, D +1, C +1, I -1,
+W +0, Ch -2, AL C, LV 2
+Keen Senses. Can't be surprised.
+CAVE BRUTE
+A hulking, chitinous beast with one
+milky eye and crushing pincers.
+AC 14, HP 38, ATK 2 pincer +6 (1d10)
+and 1 bite +4 (2d6 + poison), MV near
+(burrow), S +4, D +0, C +2, I -2,
+W +1, Ch -3, AL N, LV 8
+Dark Dweller. Blinded in sunlight.
+Poison. DC 15 CON or paralyzed
+1d4 rounds.

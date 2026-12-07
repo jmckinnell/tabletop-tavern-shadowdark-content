@@ -1,0 +1,22 @@
+{
+  "_id": "YeQLcsE2PuQmZCa7",
+  "_key": "!items!YeQLcsE2PuQmZCa7",
+  "name": "Example Knave",
+  "type": "Class",
+  "img": "icons/svg/combat.svg",
+  "system": {
+    "description": "<p>A placeholder class showing the library format.</p><p>Weapons: Dagger, shortsword, club.</p><p>Armor: Leather armor.</p><p>Talents, titles, and weapon/armor links must be connected to the matching documents inside Foundry after import.</p>",
+    "hitPoints": "1d6",
+    "armor": [],
+    "weapons": [],
+    "talents": [],
+    "titles": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

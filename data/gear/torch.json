@@ -1,0 +1,29 @@
+{
+  "_id": "HPbqcuJTFi9QFY2X",
+  "_key": "!items!HPbqcuJTFi9QFY2X",
+  "name": "Torch",
+  "type": "Basic",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Casts light to a near radius for 1 hour of real time.</p>",
+    "cost": {
+      "gp": 0,
+      "sp": 5,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1,
+    "treasure": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

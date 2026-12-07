@@ -1,0 +1,38 @@
+{
+  "_id": "zgZIEZpHGxnDKcj2",
+  "_key": "!items!zgZIEZpHGxnDKcj2",
+  "name": "Longbow",
+  "type": "Weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "<p>Properties: two-handed</p>",
+    "type": "ranged",
+    "range": "far",
+    "damage": {
+      "numDice": 1,
+      "oneHanded": "",
+      "twoHanded": "d8",
+      "bonus": 0
+    },
+    "baseWeapon": "",
+    "properties": [],
+    "cost": {
+      "gp": 8,
+      "sp": 0,
+      "cp": 0
+    },
+    "slots": {
+      "slots_used": 1,
+      "per_slot": 1,
+      "free_carry": 0
+    },
+    "quantity": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}
