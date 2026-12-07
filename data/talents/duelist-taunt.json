@@ -1,0 +1,23 @@
+{
+  "_id": "GqVguaEtgV7LZVjs",
+  "_key": "!items!GqVguaEtgV7LZVjs",
+  "name": "Taunt",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>When an enemy misses you with an attack, you have advantage on attacks against that enemy next round.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "UWYoMulYXN3DHP3c",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

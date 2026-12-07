@@ -1,0 +1,23 @@
+{
+  "_id": "qO5lHLP1sjHN6Sfb",
+  "_key": "!items!qO5lHLP1sjHN6Sfb",
+  "name": "Fist Of The Moon God",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Your strikes are +0 magic weapons that deal a d8 damage. They become +1 at 2nd level, +2 at 4th level, and +3 at 8th level.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "kCW3U9lR76vPOHf7",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

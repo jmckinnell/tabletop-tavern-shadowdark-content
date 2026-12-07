@@ -1,0 +1,23 @@
+{
+  "_id": "jP1FHExHjKiScgTj",
+  "_key": "!items!jP1FHExHjKiScgTj",
+  "name": "Scavenger",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>When you expend the last of a consumable item you&#x27;ve carried since your last rest, roll a d6. On a 5 or 6, you regain one use of that item.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "fR6ZvHDBHRXDpeCX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

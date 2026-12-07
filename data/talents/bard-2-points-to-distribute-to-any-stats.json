@@ -1,0 +1,23 @@
+{
+  "_id": "VZOodwBnuGEbhzzl",
+  "_key": "!items!VZOodwBnuGEbhzzl",
+  "name": "+2 points to distribute to any stats",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+2 points to distribute to any stats</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "Fm1uuxm6xFzpinab",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

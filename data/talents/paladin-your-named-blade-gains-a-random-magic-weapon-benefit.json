@@ -1,0 +1,23 @@
+{
+  "_id": "eyyGmfrxwmY74k64",
+  "_key": "!items!eyyGmfrxwmY74k64",
+  "name": "Your Named Blade gains a random magic weapon benefit",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Your Named Blade gains a random magic weapon benefit</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "QZqlshynjod0xQak",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

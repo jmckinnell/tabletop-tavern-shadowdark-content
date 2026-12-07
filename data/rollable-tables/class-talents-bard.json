@@ -1,0 +1,98 @@
+{
+  "_id": "udIHqUVjEl1rj0he",
+  "_key": "!tables!udIHqUVjEl1rj0he",
+  "name": "Class Talents: Bard",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 duplicate = reroll",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "Rwc3jn92JB3hk5Mz",
+      "_key": "!tables.results!udIHqUVjEl1rj0he.Rwc3jn92JB3hk5Mz",
+      "type": "document",
+      "name": "You have ADV on downtime checks (excluding carousing)",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.rvEpNoX8mr93kDit",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "KcPXGd7xG51LlgtT",
+      "_key": "!tables.results!udIHqUVjEl1rj0he.KcPXGd7xG51LlgtT",
+      "type": "document",
+      "name": "+1 to melee and ranged attacks or +1 to Fascinate rolls",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.wu4j98IR7VT0O8XD",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "laueWz3yLCb1hcD0",
+      "_key": "!tables.results!udIHqUVjEl1rj0he.laueWz3yLCb1hcD0",
+      "type": "document",
+      "name": "+2 points to distribute to any stats",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.VZOodwBnuGEbhzzl",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "RWFCX84YrlMV2Tz8",
+      "_key": "!tables.results!udIHqUVjEl1rj0he.RWFCX84YrlMV2Tz8",
+      "type": "document",
+      "name": "Add +2 to your group's carousing event rolls",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.4NNGYDq3qEYIGU8x",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eYzYIlEIRemfXm02",
+      "_key": "!tables.results!udIHqUVjEl1rj0he.eYzYIlEIRemfXm02",
+      "type": "document",
+      "name": "Choose a talent",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.6iNq8NrokwTpeL1Y",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "4RxxTkkR3iacQN9k",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

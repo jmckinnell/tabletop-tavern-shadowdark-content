@@ -5,12 +5,166 @@
   "type": "Class",
   "img": "icons/svg/combat.svg",
   "system": {
-    "description": "<p>Those who have been called down into the dark, have listened to the gibbering of vile abominations, and have felt the rapturous presence of The Lost walking with them in the abyss.</p><p>Weapons: Club, crossbow, dagger, pseudopod, shortbow, shortsword, spear</p><p>Armor: Leather armor, chainmail, shields</p><p>Hit Points: 1d6 per level</p><p>Languages. You know Primordial.</p><p>Corruption. Roll one talent on the Corruption Table.</p><p>Hideous Biology. You can hideously stretch your body to fit through inch-wide cracks.</p><p>It takes you 3 rounds to pass through an obstacle in this way.</p><p>Pseudopod. You can sprout a clawed, horrid pseudopod from your body. See its details below.</p><h3>Wyrdling Talents</h3><p>2d6 Effect</p><table><tr><td>2</td><td>Gain two new Corruption talents</td></tr><tr><td>3-6</td><td>+2 to Strength, Dexterity, or Charisma stats</td></tr><tr><td>7-9</td><td>Gain a new Corruption talent</td></tr><tr><td>10-11</td><td>Gain +1 to attacks and damage rolls with your pseudopod</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table><h3>Pseudopod</h3><p>Weapon Cost Type Range Damage Properties Pseudopod - M N 1d6 F Finesse (F). You may use your STR or DEX when attacking with this weapon.</p><h3>Corruption</h3><p>d10 Effect (you may reroll duplicates)</p><p>Mad Certainty. You are immune to effects that target your</p><p>1</p><p>mind or spirit, including The Chittering (GMWR pg. 70).</p><p>Vicious Pseudopod. Your pseudopod sprouts barbs.</p><p>2</p><p>Increase its damage die by one step (reroll if its die is d12).</p><p>Segmented Pseudopod. Your pseudopod&#x27;s range</p><p>3</p><p>increases to double near.</p><table><tr><td>4</td><td>Fish Gills. You can breathe underwater.</td></tr><tr><td>5</td><td>Dorsal Hump. You permanently gain 1d6 hit points.</td></tr><tr><td>6</td><td>Thickened Skin. You gain +1 to your armor class.</td></tr><tr><td>7</td><td>Fish Eyes. You cannot be surprised (goblins reroll). Abominable Hunger. Once a day, regain 2d6 HP by 8 devouring humanoid flesh. +1 use each time rolled. Creepy Stillness. You gain ADV on DEX checks to hide and 9 sneak.</td></tr><tr><td>10</td><td>Evolution. Distribute +3 points between your stats and HP.</td></tr></table>",
-    "hitPoints": "1d6",
-    "armor": [],
-    "weapons": [],
-    "talents": [],
-    "titles": [],
+    "alignment": "",
+    "allArmor": false,
+    "allMeleeWeapons": false,
+    "allRangedWeapons": false,
+    "allWeapons": false,
+    "armor": [
+      "Compendium.shadowdark.gear.Item.EoTEHXApVDS7rHfw",
+      "Compendium.shadowdark.gear.Item.DeqtKQQzI6HTYvV0",
+      "Compendium.shadowdark.gear.Item.UWp4WkkiaBMSXYPE",
+      "Compendium.shadowdark.gear.Item.RSNMsNqyV39N9C29"
+    ],
+    "classAbilities": [],
+    "classAbilityChoiceCount": 0,
+    "classAbilityChoices": [],
+    "classTalentTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.FVyFRhwO47exAmY6",
+    "description": "<p>Those who have been called down into the dark, have listened to the gibbering of vile abominations, and have felt the rapturous presence of The Lost walking with them in the abyss.</p><h3>Pseudopod</h3><p>Weapon Cost Type Range Damage Properties Pseudopod - M N 1d6 F Finesse (F). You may use your STR or DEX when attacking with this weapon.</p><h3>Corruption</h3><p>d10 Effect (you may reroll duplicates)</p><p>Mad Certainty. You are immune to effects that target your</p><table><tr><td>1</td><td></td></tr><tr><td>2</td><td></td></tr><tr><td>3</td><td>mind or spirit, including The Chittering (GMWR pg. 70). Vicious Pseudopod. Your pseudopod sprouts barbs. Increase its damage die by one step (reroll if its die is d12). Segmented Pseudopod. Your pseudopod&#x27;s range increases to double near.</td></tr><tr><td>4</td><td>Fish Gills. You can breathe underwater.</td></tr><tr><td>5</td><td>Dorsal Hump. You permanently gain 1d6 hit points.</td></tr><tr><td>6</td><td>Thickened Skin. You gain +1 to your armor class.</td></tr><tr><td>7</td><td>Fish Eyes. You cannot be surprised (goblins reroll).</td></tr><tr><td>8</td><td></td></tr><tr><td>9</td><td>Abominable Hunger. Once a day, regain 2d6 HP by devouring humanoid flesh. +1 use each time rolled. Creepy Stillness. You gain ADV on DEX checks to hide and sneak.</td></tr><tr><td>10</td><td>Evolution. Distribute +3 points between your stats and HP.</td></tr></table>",
+    "hitPoints": "d6",
+    "languages": {
+      "common": 0,
+      "fixed": [
+        "Compendium.shadowdark.languages.Item.ufwua5RXnJXlA0St"
+      ],
+      "rare": 0,
+      "select": 0,
+      "selectOptions": []
+    },
+    "patron": {
+      "required": false,
+      "startingBoons": 0
+    },
+    "properties": [],
+    "spellcasting": {
+      "ability": "",
+      "baseDifficulty": 10,
+      "class": "__not_spellcaster__",
+      "spellsknown": {
+        "1": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "2": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "3": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "4": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "5": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "6": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "7": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "8": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "9": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "10": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        }
+      }
+    },
+    "talentChoiceCount": 0,
+    "talentChoices": [],
+    "talents": [
+      "Compendium.shadowdark-custom-content.talents.Item.QxyuoTsF9IcKFH68",
+      "Compendium.shadowdark-custom-content.talents.Item.6IuOnWh57hZAsEHn",
+      "Compendium.shadowdark-custom-content.talents.Item.xoHBvEXTXiUkDpWh"
+    ],
+    "titles": [
+      {
+        "from": 1,
+        "to": 2,
+        "lawful": "Chosen One",
+        "chaotic": "Chosen One",
+        "neutral": "Chosen One"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "lawful": "Cursed",
+        "chaotic": "Blessed",
+        "neutral": "Seeker"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "lawful": "Haunted",
+        "chaotic": "Consecrated",
+        "neutral": "Listener"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "lawful": "Tortured",
+        "chaotic": "Revered",
+        "neutral": "Watcher"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "lawful": "Crazed One",
+        "chaotic": "Exalted One",
+        "neutral": "Learned One"
+      }
+    ],
+    "weapons": [
+      "Compendium.shadowdark.gear.Item.JM2XN855QYNhgtre",
+      "Compendium.shadowdark.gear.Item.eeVEJexfirwWzOVu",
+      "Compendium.shadowdark.gear.Item.C3mc5OlKPSJNMrng",
+      "Compendium.shadowdark.gear.Item.UfHAWj5weH111Bea",
+      "Compendium.shadowdark.gear.Item.KQTWQwznjK80gVEU",
+      "Compendium.shadowdark.gear.Item.brIFMH0sOVmqX02N"
+    ],
     "source": {
       "title": "shadowdark-custom-content"
     }

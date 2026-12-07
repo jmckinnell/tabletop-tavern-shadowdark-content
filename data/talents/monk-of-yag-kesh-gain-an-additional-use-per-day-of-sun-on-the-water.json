@@ -1,0 +1,23 @@
+{
+  "_id": "rDNM0rVEaOFoiw4p",
+  "_key": "!items!rDNM0rVEaOFoiw4p",
+  "name": "Gain an additional use per day of Sun On The Water",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Gain an additional use per day of Sun On The Water</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "nLrZBcvDqDEBEogO",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

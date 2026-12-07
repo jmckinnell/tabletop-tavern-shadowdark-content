@@ -1,0 +1,23 @@
+{
+  "_id": "ExO4PQRirYoBrQnh",
+  "_key": "!items!ExO4PQRirYoBrQnh",
+  "name": "The next time you die, you may return to life with full HP",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>The next time you die, you may return to life with full HP</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "XPcCmZoTeT6QERNW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

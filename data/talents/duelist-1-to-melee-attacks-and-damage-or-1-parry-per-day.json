@@ -1,0 +1,23 @@
+{
+  "_id": "mQjDNlxF0ztKCQYv",
+  "_key": "!items!mQjDNlxF0ztKCQYv",
+  "name": "+1 to melee attacks and damage or +1 Parry per day",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+1 to melee attacks and damage or +1 Parry per day</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "X65NxcOxD4T24kqJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

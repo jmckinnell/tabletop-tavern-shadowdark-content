@@ -1,0 +1,98 @@
+{
+  "_id": "Tf4bK0rFHVkMFKtd",
+  "_key": "!tables!Tf4bK0rFHVkMFKtd",
+  "name": "Class Talents: Monk of Yag-Kesh",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 duplicate = +1 use per day",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "xPirMD4lDrV8NFx1",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.xPirMD4lDrV8NFx1",
+      "type": "document",
+      "name": "Once per day, double your movement speed for 3 rounds",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.3Ljs5aj3lebYEn0G",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "MbwH77MVHWN0Va5u",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.MbwH77MVHWN0Va5u",
+      "type": "document",
+      "name": "+1 to melee attacks and damage",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.5WSXwu9KlzF4rPE9",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "jQgEdrcvZHNRFJEE",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.jQgEdrcvZHNRFJEE",
+      "type": "document",
+      "name": "+2 to Strength, Dexterity or Wisdom stat",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.AoAJ0mcaZdUfzSVb",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "XytrymTlE68gMd33",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.XytrymTlE68gMd33",
+      "type": "document",
+      "name": "Gain an additional use per day of Sun On The Water",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.rDNM0rVEaOFoiw4p",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "jTq8iSJ5alvYZvIk",
+      "_key": "!tables.results!Tf4bK0rFHVkMFKtd.jTq8iSJ5alvYZvIk",
+      "type": "document",
+      "name": "Choose a talent or +2 points to distribute to stats",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.zSIrHuGB8af5T0qr",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "4RxxTkkR3iacQN9k",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

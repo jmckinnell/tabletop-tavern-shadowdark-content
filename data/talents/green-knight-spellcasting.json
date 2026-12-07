@@ -1,0 +1,23 @@
+{
+  "_id": "QFg2qzvWOba6l4rp",
+  "_key": "!items!QFg2qzvWOba6l4rp",
+  "name": "Spellcasting",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You can cast druid spells you know (see pg. 166).</p><p>Each time you gain a level, you choose new druid spells to learn according to the Druid Spells Known table.</p><p>You use your Wisdom modifier to cast druid spells. The DC is 10 + the spell&#x27;s tier.</p><p>If you fail a spellcasting check, you can&#x27;t cast that spell again until you complete a rest. If you roll a natural 1 on a spellcasting check, you can&#x27;t cast that spell again until you complete penance in accordance with Gede&#x27;s demands (see pg. 194).</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "1fvwl56Hkk6aotEW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

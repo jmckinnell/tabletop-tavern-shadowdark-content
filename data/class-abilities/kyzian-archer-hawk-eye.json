@@ -1,0 +1,31 @@
+{
+  "_id": "m5zLkELKrIINFYiT",
+  "_key": "!items!m5zLkELKrIINFYiT",
+  "name": "Hawk Eye",
+  "type": "Class Ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "ability": "",
+    "dc": 0,
+    "description": "<p>Three times per day, add 1 + half your level (round down) to your next ranged attack and its damage roll.</p>",
+    "group": "",
+    "limitedUses": true,
+    "loseOnFailure": false,
+    "lost": false,
+    "properties": [],
+    "uses": {
+      "available": 0,
+      "max": 0
+    },
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "HjWK8M1NwH2hMMeM",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

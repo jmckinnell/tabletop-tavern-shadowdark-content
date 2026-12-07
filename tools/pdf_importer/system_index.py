@@ -22,6 +22,7 @@ PACKS = {
     "Patron": ["patrons-and-deities"],
     "NPC": ["monsters"],
     "Property": ["properties"],
+    "Language": ["languages"],
 }
 
 
@@ -82,6 +83,35 @@ class SystemIndex:
                 self.class_names[doc["_id"]] = doc["name"].lower()
                 self.module_class_uuids[doc["name"].lower()] = (
                     f"Compendium.{module_id}.classes.Item.{doc['_id']}")
+
+    def add_module_gear(self, gear_dir, module_id):
+        """Register the module's own weapons/armor so classes can link them."""
+        self.module_gear = {}
+        for f in Path(gear_dir).glob("*.json"):
+            doc = json.loads(f.read_text(encoding="utf-8"))
+            if doc["_key"].startswith("!items!") and doc.get("type") in ("Weapon", "Armor"):
+                self.module_gear[(doc["type"], norm_name(doc["name"]))] = (
+                    f"Compendium.{module_id}.gear.Item.{doc['_id']}")
+
+    def uuid_for(self, doc_type, name):
+        """UUID of the system's document of this type and name, else the
+        module's (weapons/armor only); None if neither has it."""
+        key = norm_name(name)
+        for pack in PACKS.get(doc_type, []):
+            hit = self._docs.get((pack, doc_type, key))
+            if hit:
+                return f"Compendium.shadowdark.{pack}.Item.{hit['_id']}"
+        return getattr(self, "module_gear", {}).get((doc_type, key))
+
+    def names_containing(self, doc_type, fragment):
+        """Names of weapons/armor (system and module) containing a word, e.g.
+        'sword' for a class that can use "all swords"."""
+        fragment = fragment.lower()
+        names = {n for (pack, t, n) in self._docs
+                 if pack == "gear" and t == doc_type and fragment in n}
+        names |= {n for (t, n) in getattr(self, "module_gear", {}) if t == doc_type
+                  and fragment in n}
+        return sorted(names)
 
     def class_uuid(self, name):
         """UUID of the class a spell should link to: the system's own class if

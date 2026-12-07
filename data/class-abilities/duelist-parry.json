@@ -1,0 +1,31 @@
+{
+  "_id": "lNLBgnoy7Bix28nv",
+  "_key": "!items!lNLBgnoy7Bix28nv",
+  "name": "Parry",
+  "type": "Class Ability",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "ability": "",
+    "dc": 0,
+    "description": "<p>Once per day, an attack of your choice that would hit you misses instead.</p>",
+    "group": "",
+    "limitedUses": true,
+    "loseOnFailure": false,
+    "lost": false,
+    "properties": [],
+    "uses": {
+      "available": 0,
+      "max": 0
+    },
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "azTpZgKLcpZoyTQO",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

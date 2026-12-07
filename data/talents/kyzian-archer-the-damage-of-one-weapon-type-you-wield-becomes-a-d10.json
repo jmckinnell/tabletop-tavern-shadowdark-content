@@ -1,0 +1,23 @@
+{
+  "_id": "a8mjvGGeXC7PDgMV",
+  "_key": "!items!a8mjvGGeXC7PDgMV",
+  "name": "The damage of one weapon type you wield becomes a d10",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>The damage of one weapon type you wield becomes a d10</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "VEzUoCVivpJOtWko",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

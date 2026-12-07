@@ -1,0 +1,23 @@
+{
+  "_id": "7vCCBvYnosKxBFBt",
+  "_key": "!items!7vCCBvYnosKxBFBt",
+  "name": "Gain +1 to attacks and damage rolls with your pseudopod",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Gain +1 to attacks and damage rolls with your pseudopod</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "8XMjcuQU6TNP16EN",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

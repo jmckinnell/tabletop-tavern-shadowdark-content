@@ -5,12 +5,159 @@
   "type": "Class",
   "img": "icons/svg/combat.svg",
   "system": {
-    "description": "<p>Still, quiet monks in light linen garb. They undergo intense physical and mental training from early childhood in the Monastery of Yag-Kesh.</p><p>Weapons: Staff, strikes</p><p>Armor: None</p><p>Hit Points: 1d8 per level</p><p>Eye Of Yag-Kesh. While unarmored, add your Wisdom modifier (if positive) to your AC.</p><p>Fist Of The Moon God. Your strikes are +0 magic weapons that deal a d8 damage. They become +1 at 2nd level, +2 at 4th level, and +3 at 8th level.</p><p>Still The Heart. You can stop your metabolism for a total number of rounds per day equal to your level.</p><p>You gain the following benefits for the duration:</p><p>• You do not need to breathe.</p><p>• Delay the onset of any poisons until this effect ends.</p><p>• If you drop to 0 HP, you do not fall unconscious or begin dying until this effect ends.</p><p>Sun On The Water. Once per day, when a melee or ranged attack misses you, reflect the attack back at the source using the attacker&#x27;s bonus.</p><h3>Monk of Yag-kesh Talents</h3><p>2d6 Effect (2 duplicate = +1 use per day)</p><table><tr><td>2</td><td>Once per day, double your movement speed for 3 rounds</td></tr><tr><td>3-6</td><td>+1 to melee attacks and damage</td></tr><tr><td>7-9</td><td>+2 to Strength, Dexterity or Wisdom stat</td></tr><tr><td>10-11</td><td>Gain an additional use per day of Sun On The Water</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table>",
-    "hitPoints": "1d8",
+    "alignment": "",
+    "allArmor": false,
+    "allMeleeWeapons": false,
+    "allRangedWeapons": false,
+    "allWeapons": false,
     "armor": [],
-    "weapons": [],
-    "talents": [],
-    "titles": [],
+    "classAbilities": [
+      "Compendium.shadowdark-custom-content.class-abilities.Item.19OHJCxLTZutdmcQ",
+      "Compendium.shadowdark-custom-content.class-abilities.Item.NFMvzvJG0zZdNVUp"
+    ],
+    "classAbilityChoiceCount": 0,
+    "classAbilityChoices": [],
+    "classTalentTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.Tf4bK0rFHVkMFKtd",
+    "description": "<p>Still, quiet monks in light linen garb. They undergo intense physical and mental training from early childhood in the Monastery of Yag-Kesh.</p>",
+    "hitPoints": "d8",
+    "languages": {
+      "common": 0,
+      "fixed": [],
+      "rare": 0,
+      "select": 0,
+      "selectOptions": []
+    },
+    "patron": {
+      "required": false,
+      "startingBoons": 0
+    },
+    "properties": [],
+    "spellcasting": {
+      "ability": "",
+      "baseDifficulty": 10,
+      "class": "__not_spellcaster__",
+      "spellsknown": {
+        "1": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "2": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "3": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "4": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "5": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "6": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "7": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "8": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "9": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "10": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        }
+      }
+    },
+    "talentChoiceCount": 0,
+    "talentChoices": [],
+    "talents": [
+      "Compendium.shadowdark-custom-content.talents.Item.hAF1rKE4Lad8ymBZ",
+      "Compendium.shadowdark-custom-content.talents.Item.qO5lHLP1sjHN6Sfb",
+      "Compendium.shadowdark-custom-content.talents.Item.lnLND9NVdBKqkVpB",
+      "Compendium.shadowdark-custom-content.talents.Item.o9UcteBL3K5E4POb"
+    ],
+    "titles": [
+      {
+        "from": 1,
+        "to": 2,
+        "lawful": "Disciple",
+        "chaotic": "Disciple",
+        "neutral": "Disciple"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "lawful": "Path of Light",
+        "chaotic": "Path of Night",
+        "neutral": "Path of Dream"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "lawful": "Sun Warrior",
+        "chaotic": "Shadow Warrior",
+        "neutral": "Moon Warrior"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "lawful": "Golden Soul",
+        "chaotic": "Dark Soul",
+        "neutral": "Silver Soul"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "lawful": "Sun Master",
+        "chaotic": "Shadow Master",
+        "neutral": "Moon Master"
+      }
+    ],
+    "weapons": [
+      "Compendium.shadowdark.gear.Item.9eTpsuEuzL3Vaxge",
+      "Compendium.shadowdark-custom-content.gear.Item.7QvQS9FBE570jLTf"
+    ],
     "source": {
       "title": "shadowdark-custom-content"
     }

@@ -1,0 +1,23 @@
+{
+  "_id": "FTZNl7sX3PqEye1d",
+  "_key": "!items!FTZNl7sX3PqEye1d",
+  "name": "Spellcasting",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You can cast necromancer spells you know.</p><p>You know two tier 1 spells of your choice from the necromancer spell list (see pg. 122).</p><p>Each time you gain a level, you choose new necromancer spells to learn according to the Necromancer Spells Known Table.</p><p>You use your Charisma modifier to cast necromancer spells. The DC is 10 + the spell&#x27;s tier. If you fail a spellcasting check, you can&#x27;t cast that spell again until you complete a rest.</p><p>If you roll a natural 1 on a spellcasting check, you must also roll on the corresponding Necromancer Mishaps table for the spell&#x27;s tier (see pg. 186).</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "WAJpackwC2b2PByS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

@@ -1,0 +1,98 @@
+{
+  "_id": "N27YLQbleWMnb8sT",
+  "_key": "!tables!N27YLQbleWMnb8sT",
+  "name": "Class Talents: Roustabout",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "BgMc65yhoZFCFY0d",
+      "_key": "!tables.results!N27YLQbleWMnb8sT.BgMc65yhoZFCFY0d",
+      "type": "document",
+      "name": "+1 to any stat and roll another talent",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.Iq9iW42gyib6sx9Y",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ZJf4kyerL9rBhtdR",
+      "_key": "!tables.results!N27YLQbleWMnb8sT.ZJf4kyerL9rBhtdR",
+      "type": "document",
+      "name": "Gain the ability to wield a new weapon or armor",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.ajtxzeFjq4kQHOZp",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ikMi6auATloRrelg",
+      "_key": "!tables.results!N27YLQbleWMnb8sT.ikMi6auATloRrelg",
+      "type": "document",
+      "name": "+1 to any two stats (they can’t be the same)",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.nR9TYkwDstFuFhvE",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "s0121tV9EuCignzT",
+      "_key": "!tables.results!N27YLQbleWMnb8sT.s0121tV9EuCignzT",
+      "type": "document",
+      "name": "Roll an extra hit points die this level",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.sQXiis26WnSbPVqf",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "tuWnXdSd1uYz1yAl",
+      "_key": "!tables.results!N27YLQbleWMnb8sT.tuWnXdSd1uYz1yAl",
+      "type": "document",
+      "name": "Learn any spell of a tier equal to half your level rounded...",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.2H853SLlpxRD8UsX",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "4RxxTkkR3iacQN9k",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

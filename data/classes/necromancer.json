@@ -5,12 +5,162 @@
   "type": "Class",
   "img": "icons/svg/combat.svg",
   "system": {
-    "description": "<p>Feared mystics who see beyond the shores of the living world.</p><p>These warrior-mages guide the dead to their final rest or call them back from its dark waters to walk again in life.</p><p>Weapons: Crossbow, dagger, longsword, scimitar, staff, stave</p><p>Armor: Leather armor, chainmail</p><p>Hit Points: 1d6 per level</p><p>Death Sense. You can sense the location and general nature of undead and dying creatures within near of you.</p><p>River of Death. Your spirit has walked in the eternal river, and you have learned to resist the pull of death. You do not die at 0 CON, and you roll a d6 for your death timer instead of a d4.</p><p>Spellcasting. You can cast necromancer spells you know.</p><p>You know two tier 1 spells of your choice from the necromancer spell list (see pg. 122).</p><p>Each time you gain a level, you choose new necromancer spells to learn according to the Necromancer Spells Known Table.</p><p>You use your Charisma modifier to cast necromancer spells. The DC is 10 + the spell&#x27;s tier. If you fail a spellcasting check, you can&#x27;t cast that spell again until you complete a rest.</p><p>If you roll a natural 1 on a spellcasting check, you must also roll on the corresponding Necromancer Mishaps table for the spell&#x27;s tier (see pg. 186).</p><h3>Necromancer Spells Known</h3><p>Spells Known By Spell Tier</p><p>Level 1 2 3 4 5</p><table><tr><td>1</td><td>2</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>2</td><td>3</td><td>-</td><td>-</td><td>-</td><td>-</td></tr><tr><td>3</td><td>3</td><td>1</td><td>-</td><td>-</td><td>-</td></tr><tr><td>4</td><td>3</td><td>2</td><td>-</td><td>-</td><td>-</td></tr><tr><td>5</td><td>3</td><td>2</td><td>1</td><td>-</td><td>-</td></tr><tr><td>6</td><td>3</td><td>2</td><td>2</td><td>-</td><td>-</td></tr><tr><td>7</td><td>3</td><td>3</td><td>2</td><td>1</td><td>-</td></tr><tr><td>8</td><td>3</td><td>3</td><td>2</td><td>2</td><td>-</td></tr><tr><td>9</td><td>3</td><td>3</td><td>2</td><td>2</td><td>1</td></tr><tr><td>10</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td></tr></table><h3>Necromancer Talents</h3><p>2d6 Effect (2 repeat = additional use)</p><table><tr><td>2</td><td>The next time you die, you may return to life with full HP</td></tr><tr><td>3-7</td><td>+1 to your spellcasting checks or +1 to melee attacks</td></tr><tr><td>8-9</td><td>+2 to Strength, Constitution, or Charisma stat</td></tr><tr><td>10-11</td><td>Gain advantage on casting one spell you know</td></tr><tr><td>12</td><td>Choose a talent or +2 points to distribute to stats</td></tr></table>",
-    "hitPoints": "1d6",
-    "armor": [],
-    "weapons": [],
-    "talents": [],
-    "titles": [],
+    "alignment": "",
+    "allArmor": false,
+    "allMeleeWeapons": false,
+    "allRangedWeapons": false,
+    "allWeapons": false,
+    "armor": [
+      "Compendium.shadowdark.gear.Item.EoTEHXApVDS7rHfw",
+      "Compendium.shadowdark.gear.Item.DeqtKQQzI6HTYvV0"
+    ],
+    "classAbilities": [],
+    "classAbilityChoiceCount": 0,
+    "classAbilityChoices": [],
+    "classTalentTable": "Compendium.shadowdark-custom-content.rollable-tables.RollTable.HRcPJBZ4xIzZVXuf",
+    "description": "<p>Feared mystics who see beyond the shores of the living world.</p><p>These warrior-mages guide the dead to their final rest or call them back from its dark waters to walk again in life.</p>",
+    "hitPoints": "d6",
+    "languages": {
+      "common": 0,
+      "fixed": [],
+      "rare": 0,
+      "select": 0,
+      "selectOptions": []
+    },
+    "patron": {
+      "required": false,
+      "startingBoons": 0
+    },
+    "properties": [],
+    "spellcasting": {
+      "ability": "cha",
+      "baseDifficulty": 10,
+      "class": "",
+      "spellsknown": {
+        "1": {
+          "1": 2,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "2": {
+          "1": 3,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "3": {
+          "1": 3,
+          "2": 1,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "4": {
+          "1": 3,
+          "2": 2,
+          "3": null,
+          "4": null,
+          "5": null
+        },
+        "5": {
+          "1": 3,
+          "2": 2,
+          "3": 1,
+          "4": null,
+          "5": null
+        },
+        "6": {
+          "1": 3,
+          "2": 2,
+          "3": 2,
+          "4": null,
+          "5": null
+        },
+        "7": {
+          "1": 3,
+          "2": 3,
+          "3": 2,
+          "4": 1,
+          "5": null
+        },
+        "8": {
+          "1": 3,
+          "2": 3,
+          "3": 2,
+          "4": 2,
+          "5": null
+        },
+        "9": {
+          "1": 3,
+          "2": 3,
+          "3": 2,
+          "4": 2,
+          "5": 1
+        },
+        "10": {
+          "1": 3,
+          "2": 3,
+          "3": 3,
+          "4": 2,
+          "5": 2
+        }
+      }
+    },
+    "talentChoiceCount": 0,
+    "talentChoices": [],
+    "talents": [
+      "Compendium.shadowdark-custom-content.talents.Item.eQ6KX34p5VO9RboF",
+      "Compendium.shadowdark-custom-content.talents.Item.PNpzZfZTwXQb2aqo",
+      "Compendium.shadowdark-custom-content.talents.Item.FTZNl7sX3PqEye1d"
+    ],
+    "titles": [
+      {
+        "from": 1,
+        "to": 2,
+        "lawful": "Apprentice",
+        "chaotic": "Adept",
+        "neutral": "Seeker"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "lawful": "Walker",
+        "chaotic": "Weeper",
+        "neutral": "Watcher"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "lawful": "Guardian",
+        "chaotic": "Reaper",
+        "neutral": "Guide"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "lawful": "River Master",
+        "chaotic": "Death Master",
+        "neutral": "Gate Master"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "lawful": "Angel of Death",
+        "chaotic": "Undying One",
+        "neutral": "Arbiter of Death"
+      }
+    ],
+    "weapons": [
+      "Compendium.shadowdark.gear.Item.eeVEJexfirwWzOVu",
+      "Compendium.shadowdark.gear.Item.C3mc5OlKPSJNMrng",
+      "Compendium.shadowdark.gear.Item.ZPUhNMmwXXrtbCXi",
+      "Compendium.shadowdark.gear.Item.DKBDkJ3LcRv8scLv",
+      "Compendium.shadowdark.gear.Item.9eTpsuEuzL3Vaxge",
+      "Compendium.shadowdark.gear.Item.P4aAkDkgwR9zcATw"
+    ],
     "source": {
       "title": "shadowdark-custom-content"
     }

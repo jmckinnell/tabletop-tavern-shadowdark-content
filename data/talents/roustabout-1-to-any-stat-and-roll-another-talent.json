@@ -1,0 +1,23 @@
+{
+  "_id": "Iq9iW42gyib6sx9Y",
+  "_key": "!items!Iq9iW42gyib6sx9Y",
+  "name": "+1 to any stat and roll another talent",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+1 to any stat and roll another talent</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "STgtgtzKtarNWaBH",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

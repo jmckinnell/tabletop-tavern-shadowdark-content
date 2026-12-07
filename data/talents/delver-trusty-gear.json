@@ -1,0 +1,23 @@
+{
+  "_id": "Q48x2Cqlbrwp7x94",
+  "_key": "!items!Q48x2Cqlbrwp7x94",
+  "name": "Trusty Gear",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Choose one type of gear or weapon you can wield. You gain 1 + half your level (round down) on checks or attack rolls made with that type of gear or weapon.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "fR6ZvHDBHRXDpeCX",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

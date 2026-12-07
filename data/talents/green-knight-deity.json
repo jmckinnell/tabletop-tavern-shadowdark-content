@@ -1,0 +1,23 @@
+{
+  "_id": "isOQLy0F2qYYY5WI",
+  "_key": "!items!isOQLy0F2qYYY5WI",
+  "name": "Deity",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Your deity is Gede.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "1fvwl56Hkk6aotEW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

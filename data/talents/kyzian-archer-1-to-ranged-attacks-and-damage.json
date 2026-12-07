@@ -1,0 +1,23 @@
+{
+  "_id": "zciZTGY9lH6Nxnb8",
+  "_key": "!items!zciZTGY9lH6Nxnb8",
+  "name": "+1 to ranged attacks and damage",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+1 to ranged attacks and damage</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "VEzUoCVivpJOtWko",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

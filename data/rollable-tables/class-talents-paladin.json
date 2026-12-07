@@ -1,0 +1,98 @@
+{
+  "_id": "J4SvOlwnqExs4bQI",
+  "_key": "!tables!J4SvOlwnqExs4bQI",
+  "name": "Class Talents: Paladin",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "vk8i8xVPGDFIN9hu",
+      "_key": "!tables.results!J4SvOlwnqExs4bQI.vk8i8xVPGDFIN9hu",
+      "type": "document",
+      "name": "Your Named Blade gains a random magic weapon benefit",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.eyyGmfrxwmY74k64",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "Kp5TbUpKeEzTK9fC",
+      "_key": "!tables.results!J4SvOlwnqExs4bQI.Kp5TbUpKeEzTK9fC",
+      "type": "document",
+      "name": "Gain +1 to attacks and damage with your Named Blade",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.IBfmkzSXXutziFAP",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "AhiszgTGLHzqcLwo",
+      "_key": "!tables.results!J4SvOlwnqExs4bQI.AhiszgTGLHzqcLwo",
+      "type": "document",
+      "name": "+2 to Strength, Constitution, or Charisma stat",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.bz5FbRS8KnkngL7Y",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "yecPZxGUD2YVGbOJ",
+      "_key": "!tables.results!J4SvOlwnqExs4bQI.yecPZxGUD2YVGbOJ",
+      "type": "document",
+      "name": "Increase your Inspiring Presence dying roll range by 1",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.TkFtfoRqpVru1Rxb",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9cMEKQ9NfjIA8p6U",
+      "_key": "!tables.results!J4SvOlwnqExs4bQI.9cMEKQ9NfjIA8p6U",
+      "type": "document",
+      "name": "Choose a talent or +2 points to distribute to stats",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.cuBOcoGQCzusrSTD",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "4RxxTkkR3iacQN9k",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

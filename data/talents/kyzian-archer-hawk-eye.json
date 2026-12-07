@@ -1,0 +1,23 @@
+{
+  "_id": "tZJA9cY1hyVNy11K",
+  "_key": "!items!tZJA9cY1hyVNy11K",
+  "name": "Hawk Eye",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Three times per day, add 1 + half your level (round down) to your next ranged attack and its damage roll.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "o4Wku6FqHYlQukUu",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

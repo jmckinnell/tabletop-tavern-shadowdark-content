@@ -1,0 +1,23 @@
+{
+  "_id": "CkJ4okoOvL5D0Nfi",
+  "_key": "!items!CkJ4okoOvL5D0Nfi",
+  "name": "Kyzian Quiver",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>One of your arrow quivers can hold up to 80 arrows while only occupying one gear slot.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "o4Wku6FqHYlQukUu",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

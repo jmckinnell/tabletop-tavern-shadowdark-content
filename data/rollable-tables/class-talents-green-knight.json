@@ -1,0 +1,98 @@
+{
+  "_id": "fDCf4Rux5x2EIqIP",
+  "_key": "!tables!fDCf4Rux5x2EIqIP",
+  "name": "Class Talents: Green Knight",
+  "img": "icons/svg/d20-black.svg",
+  "description": "2 duplicate = +1 use per day",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "9RguPXza2Uj13gLr",
+      "_key": "!tables.results!fDCf4Rux5x2EIqIP.9RguPXza2Uj13gLr",
+      "type": "document",
+      "name": "1/day, step into a tree and exit from another within far",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.8aJLDgZu1ssKNhHw",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2JlE5W83gLlh46BP",
+      "_key": "!tables.results!fDCf4Rux5x2EIqIP.2JlE5W83gLlh46BP",
+      "type": "document",
+      "name": "+1 to melee or ranged attacks and damage",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.mTdjMDAu1oBBUTox",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "jNZ0RXudhIMZ2qmp",
+      "_key": "!tables.results!fDCf4Rux5x2EIqIP.jNZ0RXudhIMZ2qmp",
+      "type": "document",
+      "name": "+2 to Strength, Dexterity, or Constitution stat",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.jCteULDWvC4B0kfk",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "gcU5gfAtfT25OE62",
+      "_key": "!tables.results!fDCf4Rux5x2EIqIP.gcU5gfAtfT25OE62",
+      "type": "document",
+      "name": "+2 to Wisdom stat or +1 to druid spellcasting checks",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.enhvePlZVrluIAvT",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "vrMMaDUrHlA0fDpi",
+      "_key": "!tables.results!fDCf4Rux5x2EIqIP.vrMMaDUrHlA0fDpi",
+      "type": "document",
+      "name": "Choose a talent or +2 points to distribute to stats",
+      "description": "",
+      "documentUuid": "Compendium.shadowdark-custom-content.talents.Item.RPKAxgOkkM35Degg",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "folder": "4RxxTkkR3iacQN9k",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

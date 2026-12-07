@@ -1,0 +1,23 @@
+{
+  "_id": "TkFtfoRqpVru1Rxb",
+  "_key": "!items!TkFtfoRqpVru1Rxb",
+  "name": "Increase your Inspiring Presence dying roll range by 1",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>Increase your Inspiring Presence dying roll range by 1</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "QZqlshynjod0xQak",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

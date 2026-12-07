@@ -1,0 +1,23 @@
+{
+  "_id": "o9tF2qaPiji7uKNd",
+  "_key": "!items!o9tF2qaPiji7uKNd",
+  "name": "+2 to Strength, Constitution, or Charisma stat",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+2 to Strength, Constitution, or Charisma stat</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "XPcCmZoTeT6QERNW",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

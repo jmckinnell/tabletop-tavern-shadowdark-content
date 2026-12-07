@@ -18,8 +18,9 @@ from pathlib import Path
 from . import schema
 from .extract import (extract_ancestry_text, extract_class_text,
                       extract_god_text, extract_item_table_text,
-                      extract_text)
+                      extract_text, extract_title_text)
 from .parsers import ancestries, backgrounds, classes, gods, gear, monsters, prose, spells
+from .class_links import resolve_class_links
 from .dedupe import differences
 from .ids import module_id
 from .system_index import SystemIndex
@@ -67,6 +68,8 @@ def main(argv=None):
                          "system already ships (same type and name, same stats) are "
                          "skipped; same-name entries with different stats are written "
                          "with a warning.")
+    ap.add_argument("--titles-pages", metavar="PAGES",
+                    help="Page range of the class Titles tables (with --type classes)")
     ap.add_argument("--overwrite", action="store_true",
                     help="Replace files that already exist (their IDs are kept)")
     ap.add_argument("--dry-run", action="store_true",
@@ -96,12 +99,25 @@ def main(argv=None):
         print(f"raw text written to {args.dump_text}")
 
     parse, build, subdir = TYPES[args.type]
-    entries, warnings = parse(text)
+    if args.type == "classes":
+        titles = extract_title_text(args.pdf, pages=args.titles_pages) \
+            if args.pdf and args.titles_pages else ""
+        entries, warnings = parse(text, titles)
+    else:
+        entries, warnings = parse(text)
 
     out_dir = Path(args.out) if args.out else REPO_ROOT / "data" / subdir
     out_dir.mkdir(parents=True, exist_ok=True)
 
     index = SystemIndex(args.system_packs) if args.system_packs else None
+    if args.type == "classes":
+        # Weapons, armor, languages and the spell list become UUID links: the
+        # system's documents where it has them, the module's own otherwise.
+        resolver = index or SystemIndex(None)
+        resolver.add_module_gear(REPO_ROOT / "data" / "gear", module_id())
+        resolver.add_module_classes(REPO_ROOT / "data" / "classes", module_id())
+        for entry in entries:
+            resolve_class_links(entry, resolver, warnings)
     if args.type == "spells":
         # Spells link to their classes by UUID: the system's class if it has
         # one (needs --system-packs), otherwise the module's own.
@@ -155,6 +171,20 @@ def main(argv=None):
             name = "_folder-" + slugify(folder["name"])
         emit(folder, directory, name=name)
 
+    def ensure_folders(folders, directory):
+        """Write folder documents; a folder inside another is named
+        '<parent>-<name>' so same-named folders (a class under Class and
+        under Level) don't share a file."""
+        names = {f["_id"]: f["name"] for f in folders}
+        for folder in folders:
+            if folder["_id"] in seen_folders:
+                continue
+            seen_folders.add(folder["_id"])
+            parent = names.get(folder["folder"])
+            emit(folder, directory,
+                 name="_folder-" + slugify(f"{parent} {folder['name']}" if parent
+                                           else folder["name"]))
+
     for entry in entries:
         doc = build(entry)
         if index:
@@ -170,6 +200,17 @@ def main(argv=None):
             continue
         for folder in schema.folder_docs_for(args.type, entry):
             ensure_folder(folder, out_dir, entry if args.type == "spells" else None)
+        if args.type == "classes":
+            extras = schema.class_extras(entry)
+            folders = schema.class_extra_folders(entry)
+            for pack, docs in extras.items():
+                pack_dir = REPO_ROOT / "data" / pack
+                ensure_folders(folders[pack], pack_dir)
+                for extra in docs:
+                    # Many classes share talent wording ("+1 to melee attacks"),
+                    # so class-specific documents are filed under the class name.
+                    prefix = slugify(entry["name"]) + "-" if pack != "rollable-tables" else ""
+                    emit(extra, pack_dir, name=prefix + slugify(extra["name"]))
         if args.type == "patrons":
             table = schema.boon_table_doc(entry)
             if table:

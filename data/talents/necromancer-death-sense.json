@@ -1,0 +1,23 @@
+{
+  "_id": "eQ6KX34p5VO9RboF",
+  "_key": "!items!eQ6KX34p5VO9RboF",
+  "name": "Death Sense",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>You can sense the location and general nature of undead and dying creatures within near of you.</p>",
+    "level": 1,
+    "properties": [],
+    "talentClass": "class",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "WAJpackwC2b2PByS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}

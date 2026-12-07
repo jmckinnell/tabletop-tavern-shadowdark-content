@@ -1,0 +1,23 @@
+{
+  "_id": "LVmO8fpPfjqtrAAV",
+  "_key": "!items!LVmO8fpPfjqtrAAV",
+  "name": "+2 to Strength, Dexterity, or Constitution stat",
+  "type": "Talent",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "description": "<p>+2 to Strength, Dexterity, or Constitution stat</p>",
+    "level": 0,
+    "properties": [],
+    "talentClass": "level",
+    "source": {
+      "title": "shadowdark-custom-content"
+    }
+  },
+  "effects": [],
+  "folder": "VEzUoCVivpJOtWko",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {}
+}
