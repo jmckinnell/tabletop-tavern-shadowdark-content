@@ -8,7 +8,7 @@
     "description": "<p>Your touch drains the life-energy of one target in range, dealing it 1d6 damage.</p><p>The target takes double damage from the next attack or damage- dealing spell that affects it.</p>",
     "tier": 2,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "instant",

@@ -8,7 +8,7 @@
     "description": "<p>One living creature you touch takes 2d6 damage.</p><p>You regain HP equal to half the damage you dealt (round down).</p><p>If you target an undead creature with this spell, you take damage and it regains HP instead.</p>",
     "tier": 3,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "instant",

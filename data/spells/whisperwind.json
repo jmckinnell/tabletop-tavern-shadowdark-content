@@ -8,7 +8,7 @@
     "description": "<p>You send a brief, whispered message that reaches any creature in range.</p>",
     "tier": 1,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "instant",

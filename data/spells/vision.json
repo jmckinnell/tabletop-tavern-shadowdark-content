@@ -8,7 +8,7 @@
     "description": "<p>You can only cast this spell while standing in a river.</p><p>The waters around you become the River of Death itself, and visions dance on its surface.</p><p>For the spell&#x27;s duration, you can see and hear a creature or location you choose.</p><p>Treat a failed spellcasting check for this spell as a critical failure.</p>",
     "tier": 4,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "rounds",

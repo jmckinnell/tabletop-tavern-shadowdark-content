@@ -8,7 +8,7 @@
     "description": "<p>You calm the anger and hostility of all living creatures of LV 4 or less within near range.</p><p>These creatures will not attack you or your allies for the spell&#x27;s duration. This spell ends if the creatures notice any attempts to harm them.</p><p>When this spell ends, the creatures revert to their original dispositions.</p>",
     "tier": 2,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",

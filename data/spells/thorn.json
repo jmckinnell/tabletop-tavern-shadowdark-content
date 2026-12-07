@@ -8,7 +8,7 @@
     "description": "<p>A weapon or suit of armor you touch sprouts dense thorns.</p><p>Weapons become magical and deal +1d4 damage for the spell&#x27;s duration.</p><p>Armor becomes magical and deals 1d4 damage to anyone who hits its wearer with a melee attack for the spell&#x27;s duration.</p><p>If your deity is Gede, cast this spell with ADV.</p>",
     "tier": 1,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",

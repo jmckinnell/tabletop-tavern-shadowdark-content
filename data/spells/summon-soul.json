@@ -8,7 +8,7 @@
     "description": "<p>An undead being comes to your aid. You must know the being&#x27;s name in order to summon it.</p><p>The being appears within near of you. It acts of free will to aid you on your turn, treating you as an ally for the spell&#x27;s duration.</p><p>If you harm the being, the spell ends. After 10 rounds, the being departs.</p><p>You cannot cast this spell again to summon the same being for a year&#x27;s time.</p>",
     "tier": 5,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "rounds",

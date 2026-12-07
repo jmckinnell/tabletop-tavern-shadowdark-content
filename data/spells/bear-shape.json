@@ -8,7 +8,7 @@
     "description": "<p>You and your gear transform into a bear of your choice for the spell&#x27;s duration.</p><p>You assume the bear&#x27;s STR, DEX, CON, HP, AC, speed, attacks, and physical characteristics, but retain your INT, WIS, and CHA.</p><p>You can cast spells in this form.</p><p>If you go to 0 HP, you revert to your true shape at 0 HP.</p>",
     "tier": 4,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",

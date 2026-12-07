@@ -8,7 +8,7 @@
     "description": "<p>You conjure a vengeful undead creature to do your bidding.</p><p>When you cast this spell, you choose to summon either a wight or wraith. It appears next to you and is under your control.</p><p>The undead creature acts on your turn. After 1 day, it melts away into smoke.</p>",
     "tier": 5,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "days",

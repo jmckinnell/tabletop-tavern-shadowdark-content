@@ -8,7 +8,7 @@
     "description": "<p>A near-sized area around where you cast this spell becomes sanctified with a holy blessing.</p><p>Chaotic creatures of LV 4 or less cannot physically enter this area for the spell&#x27;s duration.</p><p>If your deity is Saint Terragnis, cast this spell with ADV.</p>",
     "tier": 2,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "focus",

@@ -8,7 +8,7 @@
     "description": "<p>You rebuke undead creatures, forcing them to flee.</p><p>Undead creatures within near of you must make a CHA check vs.</p><p>your spellcasting check.</p><p>If a creature fails by 10+ points and is equal to or less than your level, it is destroyed.</p><p>Otherwise, on a fail, it flees from you for 5 rounds.</p>",
     "tier": 1,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "instant",

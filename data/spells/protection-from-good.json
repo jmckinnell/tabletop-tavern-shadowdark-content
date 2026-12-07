@@ -8,8 +8,8 @@
     "description": "<p>For the spell’s duration, lawful beings have disadvantage on attack rolls and hostile spellcasting checks against the target. These beings also can’t possess, compel, or beguile it.</p><p>When cast on an already- possessed target, the possessing entity makes a CHA check vs.</p><p>the last spellcasting check. On a failure, the entity is expelled.</p>",
     "tier": 1,
     "class": [
-      "priest",
-      "wizard"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD",
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "focus",

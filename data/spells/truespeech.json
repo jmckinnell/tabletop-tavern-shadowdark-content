@@ -8,7 +8,7 @@
     "description": "<p>A natural creature you touch understands and can communicate with you in the true language of all animals.</p><p>You can ask the creature one yes or no question. The GM truthfully answers &quot;yes&quot; or &quot;no.&quot; If you cast this spell more than once on the same creature in 24 hours, treat a failed spellcasting check for it as a critical failure instead.</p>",
     "tier": 2,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "instant",

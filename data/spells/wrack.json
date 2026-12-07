@@ -8,7 +8,7 @@
     "description": "<p>A creature you can see within range of LV 5 or less is overcome by agonizing pain.</p><p>The target must pass a CON check on its turn equal to your last spellcasting check or it cannot move or act.</p>",
     "tier": 2,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "focus",

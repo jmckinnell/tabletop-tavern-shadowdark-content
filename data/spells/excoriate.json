@@ -8,7 +8,7 @@
     "description": "<p>You burn the life force away from one living creature in range, dealing it 1d10 damage per round. Undead creatures are healed by this spell instead.</p>",
     "tier": 4,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "focus",

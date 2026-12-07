@@ -8,7 +8,7 @@
     "description": "<p>As a part of casting this spell, you must ritually sacrifice a living creature of LV 2 or higher.</p><p>The target you touch gains a bonus to their next check or attack roll equal to the sacrificed creature&#x27;s level.</p>",
     "tier": 2,
     "class": [
-      "seer"
+      "Compendium.shadowdark.classes.Item.xdjod5gPhNPIkLth"
     ],
     "duration": {
       "type": "instant",

@@ -8,7 +8,7 @@
     "description": "<p>A creature you touch is inflicted with a horrible wasting disease.</p><p>Choose a stat. The target must pass a DC 15 CON check each day or lose 1d6 points from this stat that cannot heal with rest.</p><p>The target dies when the stat reaches 0.</p>",
     "tier": 4,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "permanent",

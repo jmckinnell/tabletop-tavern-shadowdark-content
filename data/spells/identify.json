@@ -8,7 +8,7 @@
     "description": "<p>You learn all the magical properties of one item you touch. You cannot cast this spell again until you complete a rest.</p>",
     "tier": 3,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "instant",

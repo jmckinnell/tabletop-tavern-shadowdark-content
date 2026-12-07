@@ -8,7 +8,7 @@
     "description": "<p>The searing light of Law itself blazes out from you, washing over everything in sight.</p><p>All other creatures of LV 15 or less in range must pass a DC 15 CHA check or be permanently rendered mute and blind.</p><p>You cannot cast this spell again until you complete penance.</p>",
     "tier": 5,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "instant",

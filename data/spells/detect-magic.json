@@ -8,7 +8,7 @@
     "description": "<p>You can sense the presence of magic within near range for the spell&#x27;s duration. If you focus for two rounds, you discern its general properties.</p><p>Full barriers block this spell.</p>",
     "tier": 1,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "focus",

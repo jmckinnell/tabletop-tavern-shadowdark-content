@@ -8,8 +8,8 @@
     "description": "<p>A dead body you touch answers your questions in a distant, wheezing voice.</p><p>You can ask the dead body up to three yes or no questions (one at a time). The GM truthfully answers &quot;yes&quot; or &quot;no&quot; to each.</p><p>If you cast this spell more than once in 24 hours, treat a failed spellcasting check for it as a critical failure instead.</p>",
     "tier": 3,
     "class": [
-      "necromancer",
-      "witch"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8",
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "instant",

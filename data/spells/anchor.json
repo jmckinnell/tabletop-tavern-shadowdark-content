@@ -8,7 +8,7 @@
     "description": "<p>One creature you touch of LV 10 or less becomes fixed to its location by a black thread that can only be cut by a silver or magic blade (this spell ends when it is severed).</p><p>The creature becomes comatose and immune to all harm while under the effects of this spell.</p>",
     "tier": 5,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "permanent",

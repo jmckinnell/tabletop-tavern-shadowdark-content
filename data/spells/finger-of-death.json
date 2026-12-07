@@ -8,7 +8,7 @@
     "description": "<p>One creature you touch of LV 9 or less dies.</p><p>Treat a failed spellcasting check for this spell as a critical failure, and roll the mishap with disadvantage.</p>",
     "tier": 5,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "instant",

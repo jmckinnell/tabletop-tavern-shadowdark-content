@@ -8,7 +8,7 @@
     "description": "<p>The roots of the life-giving World Tree wrap around the soul of a creature you touch.</p><p>For the spell&#x27;s duration, the target can&#x27;t be brought below 1 HP.</p><p>Witch</p>",
     "tier": 5,
     "class": [
-      "seer"
+      "Compendium.shadowdark.classes.Item.xdjod5gPhNPIkLth"
     ],
     "duration": {
       "type": "focus",

@@ -8,7 +8,7 @@
     "description": "<p>Duration: 1d8 days.</p><p>You magically beguile one humanoid of level 2 or less within near range, who regards you as a friend for the duration.</p><p>The spell ends if you or your allies do anything to hurt it that it notices.</p><p>The target knows you magically enchanted it after the spell ends.</p>",
     "tier": 1,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "days",

@@ -8,7 +8,7 @@
     "description": "<p>A creature you touch is afflicted by one of the following curses:</p><p>• Hideous boils and warts • All food tastes of ash • Voice becomes shrill • Disturbing nightmares • Always lose at gambling • An ally turns into an enemy • Fear of something ordinary</p>",
     "tier": 4,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "permanent",

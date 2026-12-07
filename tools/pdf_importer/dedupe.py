@@ -22,6 +22,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
+from .ids import module_id
 from .system_index import SystemIndex
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -60,7 +61,9 @@ def differences(index, ours, theirs):
                 else cmp("ac attribute", a["ac"].get(k) or "", b["ac"].get(k) or "")
     if t == "Spell":
         cmp("tier", a.get("tier"), b.get("tier"))
-        cmp("classes", sorted(a.get("class", [])), index.class_list(theirs))
+        ours_names = sorted(index.class_names.get(c.rsplit(".", 1)[-1], c)
+                            for c in a.get("class", []))
+        cmp("classes", ours_names, index.class_list(theirs))
         cmp("duration", a["duration"]["type"], b["duration"]["type"])
         if a["duration"]["type"] in ("rounds", "turns", "hours", "days", "minutes"):
             cmp("duration value", _num(a["duration"]["value"]), _num(b["duration"]["value"]))
@@ -77,6 +80,7 @@ def _tracked(path):
 
 
 def classify(index, data_dir=DATA):
+    index.add_module_classes(data_dir / "classes", module_id())
     rows = []
     for f in sorted(data_dir.glob("*/*.json")):
         doc = json.loads(f.read_text(encoding="utf-8"))

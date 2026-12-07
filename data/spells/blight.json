@@ -8,7 +8,7 @@
     "description": "<p>When you cast this spell, a close- sized patch of earth around you crumbles into lifeless ash.</p><p>You gain +1 to your spellcasting checks for the spell&#x27;s duration.</p>",
     "tier": 1,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",

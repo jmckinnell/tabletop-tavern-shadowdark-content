@@ -8,7 +8,7 @@
     "description": "<p>You summon a blazing wheel of flames and eyes that envelops one creature in holy energy.</p><p>The target takes 3d6 damage.</p><p>If the target is a demon or devil, it must pass a DC 15 CHA check or be paralyzed for 3 rounds.</p>",
     "tier": 4,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "instant",

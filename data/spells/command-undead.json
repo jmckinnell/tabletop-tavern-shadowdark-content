@@ -8,7 +8,7 @@
     "description": "<p>You issue a verbal command to one undead creature of LV 5 or less in range.</p><p>The command must be one word, such as “stop.” The target obeys the command for as long as you focus.</p>",
     "tier": 2,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "focus",

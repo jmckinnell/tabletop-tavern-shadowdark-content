@@ -8,7 +8,7 @@
     "description": "<p>In order to cast this spell, you must sprinkle a powdered diamond on the target.</p><p>Choose one creature in range that is currently under the effects of a dominate, feeblemind, or polymorph spell you have cast. The duration of that spell becomes 1 year.</p>",
     "tier": 5,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "days",

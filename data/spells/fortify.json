@@ -8,7 +8,7 @@
     "description": "<p>One creature you touch gains 1d6 temporary HP for the spell&#x27;s duration.</p><p>You cannot target the same creature with this spell again until its effects end.</p>",
     "tier": 1,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",

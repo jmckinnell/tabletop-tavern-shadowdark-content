@@ -8,7 +8,7 @@
     "description": "<p>You sing a haunting death dirge about one creature in range. The target must be of a level equal to or less than your own.</p><p>The target cannot act on its turn unless it passes a CHA check equal to your last spellcasting check.</p>",
     "tier": 2,
     "class": [
-      "necromancer"
+      "Compendium.shadowdark-custom-content.classes.Item.p2oCs7y5KFN8CjM8"
     ],
     "duration": {
       "type": "focus",

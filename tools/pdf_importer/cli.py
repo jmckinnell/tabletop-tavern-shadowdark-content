@@ -21,6 +21,7 @@ from .extract import (extract_ancestry_text, extract_class_text,
                       extract_text)
 from .parsers import ancestries, backgrounds, classes, gods, gear, monsters, prose, spells
 from .dedupe import differences
+from .ids import module_id
 from .system_index import SystemIndex
 from .textutil import slugify
 
@@ -101,6 +102,19 @@ def main(argv=None):
     out_dir.mkdir(parents=True, exist_ok=True)
 
     index = SystemIndex(args.system_packs) if args.system_packs else None
+    if args.type == "spells":
+        # Spells link to their classes by UUID: the system's class if it has
+        # one (needs --system-packs), otherwise the module's own.
+        resolver = index or SystemIndex(None)
+        resolver.add_module_classes(REPO_ROOT / "data" / "classes", module_id())
+        for entry in entries:
+            uuids = [resolver.class_uuid(c) for c in entry.get("classes", [])]
+            missing = [c for c, u in zip(entry.get("classes", []), uuids) if not u]
+            if missing:
+                warnings.append(f"{entry['name']}: no class document for {missing}; "
+                                "left as plain names")
+            else:
+                entry["class_uuids"] = uuids
     if args.type in ("weapons", "armor"):
         for entry in entries:
             gear.apply_properties(entry, index, args.type.rstrip("s"))

@@ -8,7 +8,7 @@
     "description": "<p>You enter a trance, catching small glimpses of a creature&#x27;s fate. One humanoid creature you touch (you can&#x27;t target yourself) gains a luck token. It can&#x27;t have more than one luck token at once.</p>",
     "tier": 1,
     "class": [
-      "seer"
+      "Compendium.shadowdark.classes.Item.xdjod5gPhNPIkLth"
     ],
     "duration": {
       "type": "instant",

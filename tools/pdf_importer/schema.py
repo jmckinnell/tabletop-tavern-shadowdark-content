@@ -199,7 +199,9 @@ def spell_doc(entry):
     system = {
         "description": paragraphs_to_html(entry.get("description", [])),
         "tier": entry.get("tier", 1),
-        "class": entry.get("classes", []),
+        # The system links a spell's classes by compendium UUID; plain names
+        # are only a fallback when the class couldn't be resolved.
+        "class": entry.get("class_uuids") or entry.get("classes", []),
         "duration": entry.get("duration", {"type": "instant", "value": -1}),
         "range": entry.get("range", ""),
     }

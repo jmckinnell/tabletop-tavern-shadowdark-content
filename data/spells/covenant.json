@@ -8,7 +8,7 @@
     "description": "<p>You become a beacon of cosmic order, banishing the forces of chaos and entropy.</p><p>For the spell&#x27;s duration, you are immune to all spells and magical effects from chaotic sources.</p><p>If your deity is Madeera, cast this spell with ADV.</p>",
     "tier": 3,
     "class": [
-      "priest"
+      "Compendium.shadowdark.classes.Item.oZWzXx1WRLg286zD"
     ],
     "duration": {
       "type": "rounds",

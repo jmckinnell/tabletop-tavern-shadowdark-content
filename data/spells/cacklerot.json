@@ -8,7 +8,7 @@
     "description": "<p>One target you touch of LV 4 or less collapses helplessly with disturbing, pained laughter for the spell&#x27;s duration.</p>",
     "tier": 2,
     "class": [
-      "witch"
+      "Compendium.shadowdark.classes.Item.KGnBAFiTiLHZJUND"
     ],
     "duration": {
       "type": "focus",

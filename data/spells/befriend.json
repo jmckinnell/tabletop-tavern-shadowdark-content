@@ -8,7 +8,7 @@
     "description": "<p>A tiny natural creature you touch (such as a mouse or moth) regards you as a friend for the spell&#x27;s duration.</p><p>You may give the creature one command, which it tries to complete to the best of its ability and intelligence even after the spell ends.</p><p>If the command would directly harm the creature, it abandons the task.</p>",
     "tier": 2,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",

@@ -8,7 +8,7 @@
     "description": "<p>Duration: 1d8 days.</p><p>One creature of LV 10 or less within range has its INT and CHA reduced to 1 for the duration. It can&#x27;t cast spells during this time.</p>",
     "tier": 5,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "days",

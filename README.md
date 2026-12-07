@@ -99,6 +99,14 @@ holding a folder per tier. A spell several classes share goes in the first
 class's folder. Folder IDs are derived from the class and tier, so they are
 stable across re-imports.
 
+### Spell classes
+
+A spell's `class` field links to class documents by UUID, as in the system.
+With `--system-packs`, wizard/priest/witch/seer link to the system's own
+classes and anything else (Necromancer) links to this module's `classes`
+pack, so import classes before spells. Without `--system-packs` only the
+module's classes can be linked; the rest stay as plain names with a warning.
+
 ### Patron boon tables
 
 `--type patrons` also writes each patron's boon table to

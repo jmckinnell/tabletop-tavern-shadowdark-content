@@ -8,7 +8,7 @@
     "description": "<p>Creatures cannot teleport into, out of, or within an area of effect extending out to double near from you. This area of effect moves with you.</p>",
     "tier": 3,
     "class": [
-      "wizard"
+      "Compendium.shadowdark.classes.Item.035nuVkU9q2wtMPs"
     ],
     "duration": {
       "type": "rounds",
