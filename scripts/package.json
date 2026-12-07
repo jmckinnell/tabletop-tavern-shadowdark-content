@@ -1,0 +1,12 @@
+{
+  "name": "shadowdark-content-kit-scripts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-packs.mjs",
+    "deploy": "node build-packs.mjs --deploy"
+  },
+  "dependencies": {
+    "@foundryvtt/foundryvtt-cli": "^1.0.3"
+  }
+}
