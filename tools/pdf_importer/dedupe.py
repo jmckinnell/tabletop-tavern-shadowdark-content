@@ -80,6 +80,8 @@ def classify(index, data_dir=DATA):
     rows = []
     for f in sorted(data_dir.glob("*/*.json")):
         doc = json.loads(f.read_text(encoding="utf-8"))
+        if not doc["_key"].startswith(("!items!", "!actors!")):
+            continue  # folders and roll tables have no system counterpart to compare
         theirs = index.find(doc["type"], doc["name"])
         if not theirs:
             status, diffs = "new", []

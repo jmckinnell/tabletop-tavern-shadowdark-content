@@ -74,6 +74,14 @@ and the links survive re-imports. Properties the system already has
 (Finesse, Thrown, ...) link to the system's documents instead when you
 pass `--system-packs`.
 
+### Spell folders
+
+`--type spells` also writes folder documents (`data/spells/_folder-*.json`)
+so the Spells compendium is organised like the system's: a folder per class,
+holding a folder per tier. A spell several classes share goes in the first
+class's folder. Folder IDs are derived from the class and tier, so they are
+stable across re-imports.
+
 ### Patron boon tables
 
 `--type patrons` also writes each patron's boon table to

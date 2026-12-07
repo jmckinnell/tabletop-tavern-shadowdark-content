@@ -101,6 +101,49 @@ def _slots(entry):
 # item builders
 
 
+_FOLDER_COLORS = {"class": "#22252b", "tier": "#262626"}
+
+
+def _spell_folder_ids(entry):
+    """(class folder id, tier folder id) for a spell, or None without a class.
+
+    Mirrors the system's spell compendium: a folder per class, holding a
+    folder per tier. A spell several classes share goes in the first class's
+    folder (a document can only live in one).
+    """
+    if not entry.get("classes"):
+        return None
+    klass = entry["classes"][0]
+    return (stable_id(f"folder:spells:{klass}"),
+            stable_id(f"folder:spells:{klass}:{entry.get('tier', 1)}"))
+
+
+def _folder_doc(folder_id, name, parent, color):
+    return {
+        "_id": folder_id,
+        "_key": f"!folders!{folder_id}",
+        "color": color,
+        "description": "",
+        "flags": {},
+        "folder": parent,
+        "name": name,
+        "sorting": "a",
+        "type": "Item",
+    }
+
+
+def spell_folder_docs(entry):
+    """The class and tier folder documents a spell needs."""
+    ids = _spell_folder_ids(entry)
+    if not ids:
+        return []
+    klass, tier = ids
+    return [
+        _folder_doc(klass, entry["classes"][0].title(), None, _FOLDER_COLORS["class"]),
+        _folder_doc(tier, f"Tier {entry.get('tier', 1)}", klass, _FOLDER_COLORS["tier"]),
+    ]
+
+
 def spell_doc(entry):
     system = {
         "description": paragraphs_to_html(entry.get("description", [])),
@@ -109,7 +152,11 @@ def spell_doc(entry):
         "duration": entry.get("duration", {"type": "instant", "value": -1}),
         "range": entry.get("range", ""),
     }
-    return _base_item(entry["name"], "Spell", system, "icons/svg/daze.svg")
+    doc = _base_item(entry["name"], "Spell", system, "icons/svg/daze.svg")
+    ids = _spell_folder_ids(entry)
+    if ids:
+        doc["folder"] = ids[1]
+    return doc
 
 
 def property_doc(entry):

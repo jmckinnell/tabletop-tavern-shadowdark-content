@@ -5,7 +5,7 @@
   "type": "Spell",
   "img": "icons/svg/daze.svg",
   "system": {
-    "description": "<p>You summon a blazing wheel of flames and eyes that envelops one creature in holy energy.</p><p>The target takes 3d6 damage.</p><p>If the target is a demon or devil, it must pass a DC 15 CHA check or be paralyzed for 3 rounds.</p><p>Neu Priests who worship a neutral deity can choose from the below spells in addition to standard priest spells.</p>",
+    "description": "<p>You summon a blazing wheel of flames and eyes that envelops one creature in holy energy.</p><p>The target takes 3d6 damage.</p><p>If the target is a demon or devil, it must pass a DC 15 CHA check or be paralyzed for 3 rounds.</p>",
     "tier": 4,
     "class": [
       "priest"
@@ -20,7 +20,7 @@
     }
   },
   "effects": [],
-  "folder": null,
+  "folder": "b6r0W5RenvSthjha",
   "sort": 0,
   "ownership": {
     "default": 0

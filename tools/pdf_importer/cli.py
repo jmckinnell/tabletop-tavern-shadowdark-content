@@ -106,10 +106,12 @@ def main(argv=None):
             gear.apply_properties(entry, index, args.type.rstrip("s"))
     written = []
 
-    def emit(doc, directory):
+    seen_folders = set()
+
+    def emit(doc, directory, name=None):
         """Write one document; returns False if it was skipped."""
         directory.mkdir(parents=True, exist_ok=True)
-        path = directory / f"{slugify(doc['name'])}.json"
+        path = directory / f"{name or slugify(doc['name'])}.json"
         if path.exists():
             if not args.overwrite:
                 warnings.append(f"{doc['name']}: {path.name} already exists - skipped "
@@ -136,7 +138,16 @@ def main(argv=None):
                     continue
                 warnings.append(f"{doc['name']}: also in the system but differs "
                                 f"({'; '.join(diffs)}) - written")
-        emit(doc, out_dir)
+        if not emit(doc, out_dir):
+            continue
+        if args.type == "spells":
+            for folder in schema.spell_folder_docs(entry):
+                # Folder files sort first and can't collide with a spell name.
+                if folder["_id"] not in seen_folders:
+                    seen_folders.add(folder["_id"])
+                    parts = [entry["classes"][0]] + (["tier", str(entry["tier"])]
+                                                     if folder["folder"] else [])
+                    emit(folder, out_dir, name="_folder-" + slugify(" ".join(parts)))
         if args.type == "patrons":
             table = schema.boon_table_doc(entry)
             if table:
